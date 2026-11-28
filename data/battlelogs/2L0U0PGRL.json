@@ -500854,5 +500854,310 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261128T201351.000Z",
+    "event": {
+      "id": 15001083,
+      "mode": "megaBoss",
+      "modeId": 61,
+      "map": "Kizu Kenji"
+    },
+    "battle": {
+      "mode": "lastStand",
+      "result": "victory",
+      "players": [
+        {
+          "tag": "#YR8L09PRC",
+          "name": "JOEL | Mommy",
+          "brawler": {
+            "id": 16000030,
+            "name": "EMZ",
+            "power": 11,
+            "trophies": 2018
+          }
+        },
+        {
+          "tag": "#2L0U0PGRL",
+          "name": "JOEL | FREEED🐸",
+          "brawler": {
+            "id": 16000013,
+            "name": "POCO",
+            "power": 11,
+            "trophies": 1373
+          }
+        },
+        {
+          "tag": "#229G890RVC",
+          "name": "☆ | •°𝓔𝓽𝓱°•",
+          "brawler": {
+            "id": 16000039,
+            "name": "COLETTE",
+            "power": 11,
+            "trophies": 2012
+          }
+        }
+      ],
+      "level": {
+        "name": "Impossible",
+        "id": 5
+      }
+    }
+  },
+  {
+    "battleTime": "20261128T201817.000Z",
+    "event": {
+      "id": 15001202,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Golden Bay"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 133,
+      "trophyChange": -6,
+      "starPlayer": {
+        "tag": "#2L0U0PGRL",
+        "name": "JOEL | FREEED🐸",
+        "brawler": {
+          "id": 16000030,
+          "name": "EMZ",
+          "power": 11,
+          "trophies": 1185
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#JUCQ28CY9",
+            "name": "sniper",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 938
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 7,
+              "damageDealt": 16971,
+              "healing": 4309,
+              "damageTaken": 50509,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 4
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1185
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 4,
+              "damageDealt": 77999,
+              "healing": 17238,
+              "damageTaken": 53962,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 8
+              }
+            }
+          },
+          {
+            "tag": "#RCUCQ2UJ9",
+            "name": "︎︎︎︎︎︎︎︎︎︎",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 2096
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 55869,
+              "healing": 17866,
+              "damageTaken": 29962,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#LUPGU2Q9L",
+            "name": "Rudi",
+            "brawler": {
+              "id": 16000069,
+              "name": "HANK",
+              "power": 11,
+              "trophies": 888
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 54138,
+              "healing": 54624,
+              "damageTaken": 85459,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 23
+              }
+            }
+          },
+          {
+            "tag": "#2QLJ9J8LPV",
+            "name": "CA|Nicolas",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1463
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 5,
+              "damageDealt": 38402,
+              "healing": 11430,
+              "damageTaken": 50430,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 48
+              }
+            }
+          },
+          {
+            "tag": "#V2YRRQR8",
+            "name": "UrsulinoS",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 1088
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 41893,
+              "healing": 8472,
+              "damageTaken": 14950,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 6
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261128T202538.000Z",
+    "event": {
+      "id": 15001083,
+      "mode": "megaBoss",
+      "modeId": 61,
+      "map": "Kizu Kenji"
+    },
+    "battle": {
+      "mode": "lastStand",
+      "result": "defeat",
+      "players": [
+        {
+          "tag": "#PG929Q2R2",
+          "name": "boltyk",
+          "brawler": {
+            "id": 16000091,
+            "name": "LUMI",
+            "power": 11,
+            "trophies": 187
+          }
+        },
+        {
+          "tag": "#28JQYPUCJC",
+          "name": "thiagox 23",
+          "brawler": {
+            "id": 16000003,
+            "name": "BROCK",
+            "power": 11,
+            "trophies": 1120
+          }
+        },
+        {
+          "tag": "#2L0U0PGRL",
+          "name": "JOEL | FREEED🐸",
+          "brawler": {
+            "id": 16000050,
+            "name": "GRIFF",
+            "power": 11,
+            "trophies": 1127
+          }
+        }
+      ],
+      "level": {
+        "name": "Impossible II",
+        "id": 6
+      }
+    }
+  },
+  {
+    "battleTime": "20261128T202907.000Z",
+    "event": {
+      "id": 15001083,
+      "mode": "megaBoss",
+      "modeId": 61,
+      "map": "Kizu Kenji"
+    },
+    "battle": {
+      "mode": "lastStand",
+      "result": "defeat",
+      "players": [
+        {
+          "tag": "#988RY0RGL",
+          "name": "Royalegg67",
+          "brawler": {
+            "id": 16000039,
+            "name": "COLETTE",
+            "power": 11,
+            "trophies": 877
+          }
+        },
+        {
+          "tag": "#2L0U0PGRL",
+          "name": "JOEL | FREEED🐸",
+          "brawler": {
+            "id": 16000105,
+            "name": "STARR NOVA",
+            "power": 11,
+            "trophies": 843
+          }
+        },
+        {
+          "tag": "#2UQ8QJVR2U",
+          "name": "kill",
+          "brawler": {
+            "id": 16000001,
+            "name": "COLT",
+            "power": 11,
+            "trophies": 871
+          }
+        }
+      ],
+      "level": {
+        "name": "Impossible II",
+        "id": 6
+      }
+    }
   }
 ]
