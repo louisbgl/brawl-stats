@@ -501682,5 +501682,764 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261129T160156.000Z",
+    "event": {
+      "id": 15001138,
+      "mode": "duoShowdown",
+      "modeId": 9,
+      "map": "Kroket"
+    },
+    "battle": {
+      "mode": "duoShowdown",
+      "type": "ranked",
+      "rank": 3,
+      "trophyChange": 5,
+      "teams": [
+        [
+          {
+            "tag": "#2CJYURRG2U",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000029,
+              "name": "BEA",
+              "power": 1,
+              "trophies": 50
+            }
+          },
+          {
+            "tag": "#29YPQULGP8",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000005,
+              "name": "SPIKE",
+              "power": 1,
+              "trophies": 33
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GRGCCYJ0Q",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 1,
+              "trophies": 48
+            }
+          },
+          {
+            "tag": "#2UJPUQLLPJ",
+            "name": "tvink",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 1,
+              "trophies": 43
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000093,
+              "name": "JAE-YONG",
+              "power": 1,
+              "trophies": 43
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 1,
+              "trophies": 29
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YJR9QL0G0",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 1,
+              "trophies": 47
+            }
+          },
+          {
+            "tag": "#2R99PVPL2L",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 1,
+              "trophies": 34
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2R0CGG8JUJ",
+            "name": "gg/tsmod",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 1,
+              "trophies": 24
+            }
+          },
+          {
+            "tag": "#29URU8GPLG",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 1,
+              "trophies": 26
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T160422.000Z",
+    "event": {
+      "id": 15000024,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Backyard Bowl"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 97,
+      "trophyChange": 13,
+      "starPlayer": {
+        "tag": "#YR8L09PRC",
+        "name": "JOEL | Mommy",
+        "brawler": {
+          "id": 16000058,
+          "name": "BONNIE",
+          "power": 11,
+          "trophies": 1034
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000058,
+              "name": "BONNIE",
+              "power": 11,
+              "trophies": 1034
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 41740,
+              "healing": 680,
+              "damageTaken": 24160,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 1127
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 57011,
+              "healing": 680,
+              "damageTaken": 10560,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#LRCV82P",
+            "name": "EL PANTERA",
+            "brawler": {
+              "id": 16000005,
+              "name": "SPIKE",
+              "power": 11,
+              "trophies": 1143
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 53517,
+              "healing": 2084,
+              "damageTaken": 10799,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2Y8Y2Y8CVR",
+            "name": "best brawler",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 11,
+              "trophies": 1073
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 19015,
+              "healing": 3000,
+              "damageTaken": 42000,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2PRRCVCCGV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 1066
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 7920,
+              "healing": 22369,
+              "damageTaken": 44429,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2R0GY2QCP0",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 11,
+              "trophies": 1104
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 18584,
+              "healing": 40844,
+              "damageTaken": 65839,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T160826.000Z",
+    "event": {
+      "id": 15000024,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Backyard Bowl"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 209,
+      "trophyChange": 14,
+      "starPlayer": {
+        "tag": "#GRG2V28UP",
+        "name": "BGD | Amir",
+        "brawler": {
+          "id": 16000011,
+          "name": "MORTIS",
+          "power": 11,
+          "trophies": 2020
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#GRG2V28UP",
+            "name": "BGD | Amir",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 2020
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 8,
+              "damageDealt": 53417,
+              "healing": 20794,
+              "damageTaken": 91672,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000058,
+              "name": "BONNIE",
+              "power": 11,
+              "trophies": 1047
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 41981,
+              "healing": 45897,
+              "damageTaken": 69697,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 1140
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 50860,
+              "healing": 16045,
+              "damageTaken": 55313,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#9R9YPGQ0J",
+            "name": "𝐃𝐞𝐚𝐭𝐡𝙽ote",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 9,
+              "trophies": 1105
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 6,
+              "damageDealt": 68895,
+              "healing": 5800,
+              "damageTaken": 39280,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#PJY8GPPJJ",
+            "name": "愛~SebastianZ❖",
+            "brawler": {
+              "id": 16000089,
+              "name": "MEEPLE",
+              "power": 9,
+              "trophies": 846
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 52723,
+              "healing": 15024,
+              "damageTaken": 38784,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#PL0U8PYV8",
+            "name": "FilipZあャ—🤍👅",
+            "brawler": {
+              "id": 16000072,
+              "name": "PEARL",
+              "power": 11,
+              "trophies": 1027
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 3,
+              "damageDealt": 95064,
+              "healing": 36380,
+              "damageTaken": 68194,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T161225.000Z",
+    "event": {
+      "id": 15000024,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Backyard Bowl"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 187,
+      "trophyChange": -6,
+      "starPlayer": {
+        "tag": "#2L0U0PGRL",
+        "name": "JOEL | FREEED🐸",
+        "brawler": {
+          "id": 16000001,
+          "name": "COLT",
+          "power": 11,
+          "trophies": 1114
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#228GL90QP9",
+            "name": "Nizaaar😮‍💨🙈",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 858
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 7,
+              "damageDealt": 17528,
+              "healing": 11278,
+              "damageTaken": 63078,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2RCCVVQPRR",
+            "name": "🤫🧏",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 1684
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 9,
+              "damageDealt": 59040,
+              "healing": 806,
+              "damageTaken": 56606,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#9VC28U8UR",
+            "name": "CKP|MORTİS",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 1753
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 5,
+              "damageDealt": 58740,
+              "healing": 3120,
+              "damageTaken": 38304,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2CQR2VGP",
+            "name": "™〆Cannibal🤍L.™",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 1635
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 4,
+              "damageDealt": 47669,
+              "healing": 9136,
+              "damageTaken": 38210,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 1114
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 4,
+              "damageDealt": 63528,
+              "healing": 4030,
+              "damageTaken": 33470,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000058,
+              "name": "BONNIE",
+              "power": 11,
+              "trophies": 1061
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 3,
+              "damageDealt": 46791,
+              "healing": 25432,
+              "damageTaken": 63628,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T161521.000Z",
+    "event": {
+      "id": 15000024,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Backyard Bowl"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 144,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#8LPJJCPVJ",
+        "name": "SSG|Elie",
+        "brawler": {
+          "id": 16000028,
+          "name": "SANDY",
+          "power": 11,
+          "trophies": 965
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#8R2CY98V0",
+            "name": "桑德羅",
+            "brawler": {
+              "id": 16000081,
+              "name": "LILY",
+              "power": 11,
+              "trophies": 1965
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 21137,
+              "healing": 25887,
+              "damageTaken": 62760,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#J0J8CYVRJ",
+            "name": "Helena",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 11,
+              "trophies": 492
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 30324,
+              "healing": 15351,
+              "damageTaken": 87290,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#LLQP00UJV",
+            "name": "BorZza",
+            "brawler": {
+              "id": 16000072,
+              "name": "PEARL",
+              "power": 11,
+              "trophies": 1138
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 38617,
+              "healing": 18555,
+              "damageTaken": 64393,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#8LPJJCPVJ",
+            "name": "SSG|Elie",
+            "brawler": {
+              "id": 16000028,
+              "name": "SANDY",
+              "power": 11,
+              "trophies": 965
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 1,
+              "damageDealt": 66541,
+              "healing": 31502,
+              "damageTaken": 40745,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 1415
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 71765,
+              "healing": 6514,
+              "damageTaken": 20489,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 1108
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 4,
+              "damageDealt": 76137,
+              "healing": 3224,
+              "damageTaken": 28844,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
