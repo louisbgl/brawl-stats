@@ -779619,5 +779619,321 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261129T184515.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 93,
+      "trophyChange": 12,
+      "starPlayer": {
+        "tag": "#9GYYG2CVV",
+        "name": "jaimaster",
+        "brawler": {
+          "id": 16000069,
+          "name": "HANK",
+          "power": 11,
+          "trophies": 818
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2QUR8J8CJJ",
+            "name": "Alex",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 807
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 56796,
+              "healing": 2670,
+              "damageTaken": 26670,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Y9YQPR9L",
+            "name": "PrO GaMeR",
+            "brawler": {
+              "id": 16000075,
+              "name": "MICO",
+              "power": 9,
+              "trophies": 259
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 20386,
+              "healing": 2260,
+              "damageTaken": 26102,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 41040
+              }
+            }
+          },
+          {
+            "tag": "#29PP92CUL",
+            "name": "KaiAngel",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 11,
+              "trophies": 448
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 37028,
+              "healing": 6240,
+              "damageTaken": 28720,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 30928
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#9GYYG2CVV",
+            "name": "jaimaster",
+            "brawler": {
+              "id": 16000069,
+              "name": "HANK",
+              "power": 11,
+              "trophies": 818
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 36611,
+              "healing": 35440,
+              "damageTaken": 53952,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 54600
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 11,
+              "trophies": 877
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 25976,
+              "healing": 4904,
+              "damageTaken": 44104,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 5400
+              }
+            }
+          },
+          {
+            "tag": "#QP88Q828G",
+            "name": "Barbariska",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": 8,
+              "trophies": 414
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 18905,
+              "healing": 2384,
+              "damageTaken": 16154,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 16000
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T184748.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 102,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000078,
+          "name": "MELODIE",
+          "power": 5,
+          "trophies": 269
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 5,
+              "trophies": 269
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 5,
+              "damageDealt": 23863,
+              "healing": 728,
+              "damageTaken": 30978,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 52534
+              }
+            }
+          },
+          {
+            "tag": "#GVVG2LJY",
+            "name": "Luminouns",
+            "brawler": {
+              "id": 16000106,
+              "name": "BOLT",
+              "power": 8,
+              "trophies": 236
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 16428,
+              "healing": 18610,
+              "damageTaken": 41910,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 7466
+              }
+            }
+          },
+          {
+            "tag": "#2C2PLRUYYR",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000080,
+              "name": "DRACO",
+              "power": 6,
+              "trophies": 240
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 27089,
+              "healing": 6254,
+              "damageTaken": 39854,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2R20V0U0RV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 6,
+              "trophies": 255
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 4,
+              "damageDealt": 50374,
+              "healing": 4587,
+              "damageTaken": 22587,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 6300
+              }
+            }
+          },
+          {
+            "tag": "#2C8Q9GPVQ8",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 5,
+              "trophies": 253
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 20572,
+              "healing": 7093,
+              "damageTaken": 18013,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 16660
+              }
+            }
+          },
+          {
+            "tag": "#2JJURGGR2G",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000024,
+              "name": "ROSA",
+              "power": 6,
+              "trophies": 263
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 41796,
+              "healing": 10580,
+              "damageTaken": 26780,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 18450
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
