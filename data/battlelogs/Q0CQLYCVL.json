@@ -777467,5 +777467,1525 @@
         "id": 6
       }
     }
+  },
+  {
+    "battleTime": "20261129T120307.000Z",
+    "event": {
+      "id": 15001263,
+      "mode": "megaBoss",
+      "modeId": 61,
+      "map": "NANO NORI"
+    },
+    "battle": {
+      "mode": "lastStand",
+      "result": "defeat",
+      "players": [
+        {
+          "tag": "#Q0CQLYCVL",
+          "name": "JOEL | Nexlein",
+          "brawler": {
+            "id": 16000050,
+            "name": "GRIFF",
+            "power": 11,
+            "trophies": 1230
+          }
+        },
+        {
+          "tag": "#2YV82Q8JUU",
+          "name": "Cherry",
+          "brawler": {
+            "id": 16000007,
+            "name": "JESSIE",
+            "power": 11,
+            "trophies": 1260
+          }
+        },
+        {
+          "tag": "#2VJ8UU0YRY",
+          "name": "Я мелстрой",
+          "brawler": {
+            "id": 16000030,
+            "name": "EMZ",
+            "power": 11,
+            "trophies": 1232
+          }
+        }
+      ],
+      "level": {
+        "name": "Impossible III",
+        "id": 7
+      }
+    }
+  },
+  {
+    "battleTime": "20261129T120555.000Z",
+    "event": {
+      "id": 15001263,
+      "mode": "megaBoss",
+      "modeId": 61,
+      "map": "NANO NORI"
+    },
+    "battle": {
+      "mode": "lastStand",
+      "result": "victory",
+      "players": [
+        {
+          "tag": "#QR2LL8LJU",
+          "name": "SM8",
+          "brawler": {
+            "id": 16000050,
+            "name": "GRIFF",
+            "power": 11,
+            "trophies": 1217
+          }
+        },
+        {
+          "tag": "#Q0CQLYCVL",
+          "name": "JOEL | Nexlein",
+          "brawler": {
+            "id": 16000050,
+            "name": "GRIFF",
+            "power": 11,
+            "trophies": 1230
+          }
+        },
+        {
+          "tag": "#YP90V9JCC",
+          "name": "naiserboi",
+          "brawler": {
+            "id": 16000101,
+            "name": "GLOWY",
+            "power": 11,
+            "trophies": 1207
+          }
+        }
+      ],
+      "level": {
+        "name": "Impossible III",
+        "id": 7
+      }
+    }
+  },
+  {
+    "battleTime": "20261129T121350.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 54,
+      "trophyChange": -2,
+      "starPlayer": {
+        "tag": "#YLLLJ2QJY",
+        "name": "Sanek123",
+        "brawler": {
+          "id": 16000078,
+          "name": "MELODIE",
+          "power": 11,
+          "trophies": 731
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2QR098URYY",
+            "name": "Val_37🔥",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 11,
+              "trophies": 250
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 10228,
+              "healing": 1040,
+              "damageTaken": 33040,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000073,
+              "name": "CHUCK",
+              "power": 9,
+              "trophies": 329
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 7296,
+              "healing": 0,
+              "damageTaken": 38484,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2UVUUQYP08",
+            "name": "Manu",
+            "brawler": {
+              "id": 16000085,
+              "name": "KENJI",
+              "power": 11,
+              "trophies": 1640
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 36159,
+              "healing": 22293,
+              "damageTaken": 46293,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2QUYGCVPV2",
+            "name": "dino 027",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 828
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 51301,
+              "healing": 0,
+              "damageTaken": 6600,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 33750
+              }
+            }
+          },
+          {
+            "tag": "#YLLLJ2QJY",
+            "name": "Sanek123",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 11,
+              "trophies": 731
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 1,
+              "damageDealt": 56632,
+              "healing": 1040,
+              "damageTaken": 24408,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 33270
+              }
+            }
+          },
+          {
+            "tag": "#2GLQLG8089",
+            "name": "SK_KIWI",
+            "brawler": {
+              "id": 16000101,
+              "name": "GLOWY",
+              "power": 11,
+              "trophies": 875
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 9884,
+              "healing": 26944,
+              "damageTaken": 22675,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 12980
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T121519.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 46,
+      "trophyChange": 20,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000078,
+          "name": "MELODIE",
+          "power": 5,
+          "trophies": 150
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 5,
+              "trophies": 150
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 20748,
+              "healing": 3388,
+              "damageTaken": 6888,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 56000
+              }
+            }
+          },
+          {
+            "tag": "#2UCUJGRGVC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000037,
+              "name": "SPROUT",
+              "power": 4,
+              "trophies": 156
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 3860,
+              "healing": 0,
+              "damageTaken": 9300,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2CCCPC2CR2",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000024,
+              "name": "ROSA",
+              "power": 4,
+              "trophies": 165
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 7373,
+              "healing": 4560,
+              "damageTaken": 11580,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2R8RL0JQ0P",
+            "name": "gg/tsmod",
+            "brawler": {
+              "id": 16000037,
+              "name": "SPROUT",
+              "power": 4,
+              "trophies": 150
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 9330,
+              "healing": 1620,
+              "damageTaken": 5780,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2QQ0R2YCCY",
+            "name": "safeee",
+            "brawler": {
+              "id": 16000024,
+              "name": "ROSA",
+              "power": 5,
+              "trophies": 153
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 6510,
+              "healing": 1300,
+              "damageTaken": 3230,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 13720
+              }
+            }
+          },
+          {
+            "tag": "#2J290QY9RQ",
+            "name": "🤫 Redor🤫",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 5,
+              "trophies": 154
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 11928,
+              "healing": 5005,
+              "damageTaken": 22971,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T121736.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 112,
+      "trophyChange": 20,
+      "starPlayer": {
+        "tag": "#P920U8JGG",
+        "name": "البطل",
+        "brawler": {
+          "id": 16000099,
+          "name": "PIERCE",
+          "power": 11,
+          "trophies": 277
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#P920U8JGG",
+            "name": "البطل",
+            "brawler": {
+              "id": 16000099,
+              "name": "PIERCE",
+              "power": 11,
+              "trophies": 277
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 2,
+              "damageDealt": 67034,
+              "healing": 8619,
+              "damageTaken": 20619,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 26225
+              }
+            }
+          },
+          {
+            "tag": "#LCLPRVJ0R",
+            "name": "Gilles",
+            "brawler": {
+              "id": 16000041,
+              "name": "LOU",
+              "power": 11,
+              "trophies": 250
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 44200,
+              "healing": 14278,
+              "damageTaken": 28278,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 15320
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 5,
+              "trophies": 170
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 6,
+              "damageDealt": 58884,
+              "healing": 0,
+              "damageTaken": 38210,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 30455
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2QJVVCCJ8L",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000066,
+              "name": "R-T",
+              "power": 8,
+              "trophies": 221
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 27197,
+              "healing": 3200,
+              "damageTaken": 45180,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 5950
+              }
+            }
+          },
+          {
+            "tag": "#2JRGRUUU8Q",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 10,
+              "trophies": 220
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 18711,
+              "healing": 13607,
+              "damageTaken": 65857,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 3648
+              }
+            }
+          },
+          {
+            "tag": "#2GPYC8VL8R",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 9,
+              "trophies": 246
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 4,
+              "damageDealt": 41199,
+              "healing": 31001,
+              "damageTaken": 59081,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 14904
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T122108.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 98,
+      "trophyChange": 20,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000078,
+          "name": "MELODIE",
+          "power": 5,
+          "trophies": 190
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 5,
+              "trophies": 190
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 34400,
+              "healing": 5792,
+              "damageTaken": 31474,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 29400
+              }
+            }
+          },
+          {
+            "tag": "#YC2L0UC0Y",
+            "name": "⸙┊𝘊𝘜𝘗𝘙𝘈 〆┋",
+            "brawler": {
+              "id": 16000108,
+              "name": "WENDY",
+              "power": 10,
+              "trophies": 223
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 28662,
+              "healing": 0,
+              "damageTaken": 2135,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 21280
+              }
+            }
+          },
+          {
+            "tag": "#2C89R9CYRG",
+            "name": "PAUL",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 8,
+              "trophies": 201
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 25953,
+              "healing": 25546,
+              "damageTaken": 38806,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 13320
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2RY2V80UU8",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 7,
+              "trophies": 219
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 21209,
+              "healing": 2328,
+              "damageTaken": 21994,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 24047
+              }
+            }
+          },
+          {
+            "tag": "#2J20U89GU8",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 7,
+              "trophies": 196
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 26710,
+              "healing": 18132,
+              "damageTaken": 31646,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 16410
+              }
+            }
+          },
+          {
+            "tag": "#2QQPP28Q9G",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 6,
+              "trophies": 201
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 24496,
+              "healing": 4095,
+              "damageTaken": 35375,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 4200
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T122225.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 52,
+      "trophyChange": 20,
+      "starPlayer": {
+        "tag": "#JG9PYQ2V9",
+        "name": "thug",
+        "brawler": {
+          "id": 16000052,
+          "name": "MEG",
+          "power": 11,
+          "trophies": 293
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#JG9PYQ2V9",
+            "name": "thug",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 11,
+              "trophies": 293
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 15420,
+              "healing": 11502,
+              "damageTaken": 12060,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 35400
+              }
+            }
+          },
+          {
+            "tag": "#2CJV8CJCV9",
+            "name": "HMB|(0-0)",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 3,
+              "trophies": 283
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 8346,
+              "healing": 4290,
+              "damageTaken": 12702,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 23200
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 5,
+              "trophies": 210
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 20730,
+              "healing": 3640,
+              "damageTaken": 9240,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 1400
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2RC2UVU92J",
+            "name": "チャイニーズ",
+            "brawler": {
+              "id": 16000051,
+              "name": "ASH",
+              "power": 5,
+              "trophies": 253
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 10080,
+              "healing": 5200,
+              "damageTaken": 14860,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 4480
+              }
+            }
+          },
+          {
+            "tag": "#22CYYYG8YC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 6,
+              "trophies": 258
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 19532,
+              "healing": 585,
+              "damageTaken": 14085,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 10170
+              }
+            }
+          },
+          {
+            "tag": "#2RYV9RV8Y2",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 6,
+              "trophies": 268
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 4390,
+              "healing": 6601,
+              "damageTaken": 15551,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T122351.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 59,
+      "trophyChange": 20,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000078,
+          "name": "MELODIE",
+          "power": 5,
+          "trophies": 230
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#JG9PYQ2V9",
+            "name": "thug",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 11,
+              "trophies": 303
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 14045,
+              "healing": 0,
+              "damageTaken": 31800,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 5,
+              "trophies": 230
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 9650,
+              "healing": 2184,
+              "damageTaken": 8904,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 67600
+              }
+            }
+          },
+          {
+            "tag": "#GVC9Y2CUU",
+            "name": "🇹🇷AnuDami",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 1069
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 10300,
+              "healing": 1060,
+              "damageTaken": 1060,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 8400
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2RQ2V22JGQ",
+            "name": "Zak Zak",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 813
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 20104,
+              "healing": 3675,
+              "damageTaken": 5575,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 16960
+              }
+            }
+          },
+          {
+            "tag": "#2J0UVLRJL",
+            "name": "Дан нетт😜",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 10,
+              "trophies": 355
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 11180,
+              "healing": 4320,
+              "damageTaken": 17620,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 22781
+              }
+            }
+          },
+          {
+            "tag": "#VJQG8J29Q",
+            "name": "#Kaniks",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 654
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 10480,
+              "healing": 10800,
+              "damageTaken": 10800,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 11760
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T122527.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 65,
+      "trophyChange": 20,
+      "starPlayer": {
+        "tag": "#JG9PYQ2V9",
+        "name": "thug",
+        "brawler": {
+          "id": 16000052,
+          "name": "MEG",
+          "power": 11,
+          "trophies": 314
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2Q280C89CC",
+            "name": "nelson27moto",
+            "brawler": {
+              "id": 16000047,
+              "name": "SQUEAK",
+              "power": 11,
+              "trophies": 432
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 22404,
+              "healing": 8224,
+              "damageTaken": 23424,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 18120
+              }
+            }
+          },
+          {
+            "tag": "#8PPQ2L9Y9",
+            "name": "7777",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 7,
+              "trophies": 559
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 25303,
+              "healing": 15368,
+              "damageTaken": 31348,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#800R09JLV",
+            "name": "cracktv10205",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 827
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 22381,
+              "healing": 5148,
+              "damageTaken": 18348,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 2490
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 5,
+              "trophies": 250
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 24800,
+              "healing": 2184,
+              "damageTaken": 24584,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 17500
+              }
+            }
+          },
+          {
+            "tag": "#JG9PYQ2V9",
+            "name": "thug",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 11,
+              "trophies": 314
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 16840,
+              "healing": 3120,
+              "damageTaken": 19664,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 37828
+              }
+            }
+          },
+          {
+            "tag": "#2YGRCGG2U",
+            "name": "Angeltae",
+            "brawler": {
+              "id": 16000058,
+              "name": "BONNIE",
+              "power": 11,
+              "trophies": 519
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 31480,
+              "healing": 5200,
+              "damageTaken": 25840,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 16672
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T122748.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 117,
+      "trophyChange": -1,
+      "starPlayer": {
+        "tag": "#2J0QUYPGRV",
+        "name": "𝚁𝙸𝙰𝙳 ツ",
+        "brawler": {
+          "id": 16000026,
+          "name": "BIBI",
+          "power": 11,
+          "trophies": 1032
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#JG9PYQ2V9",
+            "name": "thug",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 11,
+              "trophies": 326
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 49823,
+              "healing": 10632,
+              "damageTaken": 71046,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 8400
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 5,
+              "trophies": 270
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 6,
+              "damageDealt": 25072,
+              "healing": 2168,
+              "damageTaken": 39360,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 23100
+              }
+            }
+          },
+          {
+            "tag": "#YYG89L8VL",
+            "name": "Onur",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 817
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 50216,
+              "healing": 16976,
+              "damageTaken": 53156,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 10070
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2J0QUYPGRV",
+            "name": "𝚁𝙸𝙰𝙳 ツ",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 1032
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 2,
+              "damageDealt": 71938,
+              "healing": 15138,
+              "damageTaken": 39987,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 32090
+              }
+            }
+          },
+          {
+            "tag": "#2RV9CR2JY2",
+            "name": "✨️said☆nabil✨️",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 1023
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 44334,
+              "healing": 28999,
+              "damageTaken": 51618,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 30470
+              }
+            }
+          },
+          {
+            "tag": "#2QUY9QJVJJ",
+            "name": "~əl âləm~",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 599
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 47290,
+              "healing": 8706,
+              "damageTaken": 33506,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 13440
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261129T122906.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 42,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#Q8RV9U0CL",
+        "name": "juan",
+        "brawler": {
+          "id": 16000078,
+          "name": "MELODIE",
+          "power": 9,
+          "trophies": 610
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q8RV9U0CL",
+            "name": "juan",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 9,
+              "trophies": 610
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 15120,
+              "healing": 936,
+              "damageTaken": 8136,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 49500
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 11,
+              "trophies": 839
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 21250,
+              "healing": 7610,
+              "damageTaken": 13830,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 11100
+              }
+            }
+          },
+          {
+            "tag": "#GYGG229RQ",
+            "name": "jemo",
+            "brawler": {
+              "id": 16000037,
+              "name": "SPROUT",
+              "power": 11,
+              "trophies": 1549
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 11840,
+              "healing": 0,
+              "damageTaken": 0,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 15400
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#28VVUP9GPY",
+            "name": "tg: BL4D3_BR34D",
+            "brawler": {
+              "id": 16000031,
+              "name": "MR. P",
+              "power": 9,
+              "trophies": 1009
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 12384,
+              "healing": 0,
+              "damageTaken": 19980,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2JU89C0JC8",
+            "name": "Imagine losing",
+            "brawler": {
+              "id": 16000002,
+              "name": "BULL",
+              "power": 10,
+              "trophies": 994
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 3344,
+              "healing": 8645,
+              "damageTaken": 20540,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2LPPJ2VQJ0",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 10,
+              "trophies": 979
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 5094,
+              "healing": 1800,
+              "damageTaken": 7690,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 18468
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
