@@ -779461,5 +779461,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261129T172452.000Z",
+    "event": {
+      "id": 15000900,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "GG 2.0"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 139,
+      "trophyChange": 11,
+      "starPlayer": {
+        "tag": "#YP8U90JPJ",
+        "name": "JoJo",
+        "brawler": {
+          "id": 16000007,
+          "name": "JESSIE",
+          "power": 11,
+          "trophies": 702
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#200RGQR22Q",
+            "name": "ZELDA/RS",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 11,
+              "trophies": 1002
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 46866,
+              "healing": 38906,
+              "damageTaken": 61726,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 19626
+              }
+            }
+          },
+          {
+            "tag": "#VR0RGUVU2",
+            "name": "TraP007",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 1763
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 3,
+              "damageDealt": 52467,
+              "healing": 26340,
+              "damageTaken": 64720,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#C8P2RY90",
+            "name": "RemolachoHD",
+            "brawler": {
+              "id": 16000084,
+              "name": "MOE",
+              "power": 11,
+              "trophies": 1036
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 5,
+              "damageDealt": 43250,
+              "healing": 9258,
+              "damageTaken": 44658,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 44760
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#YP8U90JPJ",
+            "name": "JoJo",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 702
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 2,
+              "damageDealt": 70447,
+              "healing": 9330,
+              "damageTaken": 22530,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 54080
+              }
+            }
+          },
+          {
+            "tag": "#8VUQCQVVY",
+            "name": "Diomim",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 815
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 5,
+              "damageDealt": 53506,
+              "healing": 10200,
+              "damageTaken": 45200,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 4980
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 11,
+              "trophies": 866
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 47151,
+              "healing": 12120,
+              "damageTaken": 74853,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 20940
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
