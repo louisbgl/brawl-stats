@@ -790744,5 +790744,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261130T155714.000Z",
+    "event": {
+      "id": 15001021,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Spiraling Out"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 135,
+      "trophyChange": 12,
+      "starPlayer": {
+        "tag": "#Y0VYPU80Q",
+        "name": "bankić",
+        "brawler": {
+          "id": 16000107,
+          "name": "NORI",
+          "power": 11,
+          "trophies": 1708
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#888RCVQPC",
+            "name": "MOMOK",
+            "brawler": {
+              "id": 16000067,
+              "name": "WILLOW",
+              "power": 11,
+              "trophies": 425
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 28134,
+              "healing": 24590,
+              "damageTaken": 38990,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2CP02J8JR0",
+            "name": "super fourmis",
+            "brawler": {
+              "id": 16000035,
+              "name": "GALE",
+              "power": 11,
+              "trophies": 820
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 25766,
+              "healing": 19800,
+              "damageTaken": 57093,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2UQ292PJ2C",
+            "name": "PRIME|justBad💫",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 9,
+              "trophies": 1148
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 5,
+              "damageDealt": 41794,
+              "healing": 4800,
+              "damageTaken": 31800,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#89GCY0YVC",
+            "name": "010gーあ🌸",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 321
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 47474,
+              "healing": 13844,
+              "damageTaken": 15544,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000029,
+              "name": "BEA",
+              "power": 11,
+              "trophies": 834
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 32960,
+              "healing": 7624,
+              "damageTaken": 33024,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#Y0VYPU80Q",
+            "name": "bankić",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 1708
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 2,
+              "damageDealt": 47449,
+              "healing": 17726,
+              "damageTaken": 47126,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
