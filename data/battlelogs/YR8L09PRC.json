@@ -547066,5 +547066,860 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261130T094213.000Z",
+    "event": {
+      "id": 15001021,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Spiraling Out"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 22,
+      "trophyChange": 14,
+      "starPlayer": {
+        "tag": "#PR9Y8GQ8V",
+        "name": "Puuki",
+        "brawler": {
+          "id": 16000098,
+          "name": "ZIGGY",
+          "power": 1,
+          "trophies": 49
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#PR9Y8GQ8V",
+            "name": "Puuki",
+            "brawler": {
+              "id": 16000098,
+              "name": "ZIGGY",
+              "power": 1,
+              "trophies": 49
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 1050,
+              "healing": 0,
+              "damageTaken": 0,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#2Q2PLPR0CP",
+            "name": "Рома",
+            "brawler": {
+              "id": 16000109,
+              "name": "COSMO",
+              "power": 9,
+              "trophies": 75
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 5886,
+              "healing": 0,
+              "damageTaken": 0,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000093,
+              "name": "JAE-YONG",
+              "power": 1,
+              "trophies": 48
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 4650,
+              "healing": 750,
+              "damageTaken": 3360,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#J8GLPR2Y2",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 1,
+              "trophies": 51
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 0,
+              "healing": 0,
+              "damageTaken": 4836,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2R0UG9RPYU",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": 1,
+              "trophies": 71
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 2400,
+              "healing": 0,
+              "damageTaken": 1050,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2JPUJVUCGC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 1,
+              "trophies": 51
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 960,
+              "healing": 0,
+              "damageTaken": 5700,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261130T094457.000Z",
+    "event": {
+      "id": 15000958,
+      "mode": "trioShowdown",
+      "modeId": 38,
+      "map": "Acid Lakes"
+    },
+    "battle": {
+      "mode": "duoShowdown",
+      "type": "ranked",
+      "rank": 2,
+      "trophyChange": 10,
+      "teams": [
+        [
+          {
+            "tag": "#2UR8Y08U2G",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 1,
+              "trophies": 49
+            }
+          },
+          {
+            "tag": "#299VC22JPY",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000035,
+              "name": "GALE",
+              "power": 1,
+              "trophies": 72
+            }
+          },
+          {
+            "tag": "#2LU2R0Y90U",
+            "name": "tg: brawlozne",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 1,
+              "trophies": 53
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000093,
+              "name": "JAE-YONG",
+              "power": 1,
+              "trophies": 62
+            }
+          },
+          {
+            "tag": "#2RU0J00JUR",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000081,
+              "name": "LILY",
+              "power": 1,
+              "trophies": 57
+            }
+          },
+          {
+            "tag": "#2QV2Y9G29C",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 1,
+              "trophies": 70
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#C089UV20Y",
+            "name": "tg @SCRE1",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 2,
+              "trophies": 65
+            }
+          },
+          {
+            "tag": "#290GQ2URYC",
+            "name": "tg bladebots_bs",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 1,
+              "trophies": 64
+            }
+          },
+          {
+            "tag": "#2QJR9JG8PV",
+            "name": "りんご",
+            "brawler": {
+              "id": 16000059,
+              "name": "OTIS",
+              "power": 1,
+              "trophies": 70
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#UPCRCPGUR",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 1,
+              "trophies": 56
+            }
+          },
+          {
+            "tag": "#R0YCRGLPP",
+            "name": "Penedoll",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 1,
+              "trophies": 68
+            }
+          },
+          {
+            "tag": "#2JY2L9Q288",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000038,
+              "name": "SURGE",
+              "power": 1,
+              "trophies": 60
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261130T094627.000Z",
+    "event": {
+      "id": 15000958,
+      "mode": "trioShowdown",
+      "modeId": 38,
+      "map": "Acid Lakes"
+    },
+    "battle": {
+      "mode": "duoShowdown",
+      "type": "ranked",
+      "rank": 1,
+      "trophyChange": 17,
+      "teams": [
+        [
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000093,
+              "name": "JAE-YONG",
+              "power": 1,
+              "trophies": 72
+            }
+          },
+          {
+            "tag": "#2JQYQG82RY",
+            "name": "オツカ",
+            "brawler": {
+              "id": 16000101,
+              "name": "GLOWY",
+              "power": 9,
+              "trophies": 60
+            }
+          },
+          {
+            "tag": "#YYJ0VQRLU",
+            "name": "L - G",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 11,
+              "trophies": 56
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2LGV0J0P8Q",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000032,
+              "name": "MAX",
+              "power": 5,
+              "trophies": 48
+            }
+          },
+          {
+            "tag": "#2JGGJCLVYV",
+            "name": "ㅏ어너",
+            "brawler": {
+              "id": 16000005,
+              "name": "SPIKE",
+              "power": 4,
+              "trophies": 72
+            }
+          },
+          {
+            "tag": "#2PRQJCV8G9",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": 4,
+              "trophies": 48
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2CUUPU90UP",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 5,
+              "trophies": 69
+            }
+          },
+          {
+            "tag": "#2YUQPJPG8V",
+            "name": "tg:@pwnedbanned",
+            "brawler": {
+              "id": 16000034,
+              "name": "JACKY",
+              "power": 6,
+              "trophies": 47
+            }
+          },
+          {
+            "tag": "#VJ2C22RGL",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000085,
+              "name": "KENJI",
+              "power": 4,
+              "trophies": 77
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#29UPYQRJ80",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 4,
+              "trophies": 63
+            }
+          },
+          {
+            "tag": "#2QV80LL988",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 5,
+              "trophies": 59
+            }
+          },
+          {
+            "tag": "#2U0JGCYJCG",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 3,
+              "trophies": 63
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261130T094914.000Z",
+    "event": {
+      "id": 15000958,
+      "mode": "trioShowdown",
+      "modeId": 38,
+      "map": "Acid Lakes"
+    },
+    "battle": {
+      "mode": "duoShowdown",
+      "type": "ranked",
+      "rank": 1,
+      "trophyChange": 18,
+      "teams": [
+        [
+          {
+            "tag": "#299RQYUV",
+            "name": "matoufou",
+            "brawler": {
+              "id": 16000028,
+              "name": "SANDY",
+              "power": 11,
+              "trophies": 126
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000093,
+              "name": "JAE-YONG",
+              "power": 1,
+              "trophies": 89
+            }
+          },
+          {
+            "tag": "#2U9YL9LUQR",
+            "name": "melodi",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 8,
+              "trophies": 120
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2JP09JYLCC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 109
+            }
+          },
+          {
+            "tag": "#2CC9GVPP2U",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000081,
+              "name": "LILY",
+              "power": 10,
+              "trophies": 110
+            }
+          },
+          {
+            "tag": "#2URGV2PJCP",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000025,
+              "name": "CARL",
+              "power": 11,
+              "trophies": 106
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2LYCRGQQ09",
+            "name": "coco",
+            "brawler": {
+              "id": 16000023,
+              "name": "LEON",
+              "power": 11,
+              "trophies": 99
+            }
+          },
+          {
+            "tag": "#2CRGJR9R9R",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 11,
+              "trophies": 121
+            }
+          },
+          {
+            "tag": "#U0J2LPU9Q",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000077,
+              "name": "LARRY & LAWRIE",
+              "power": 10,
+              "trophies": 121
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#J0PPLJQJV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 11,
+              "trophies": 109
+            }
+          },
+          {
+            "tag": "#2JU90PRC89",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": 8,
+              "trophies": 92
+            }
+          },
+          {
+            "tag": "#2QLYQVLC8J",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000083,
+              "name": "CLANCY",
+              "power": 9,
+              "trophies": 95
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261130T095128.000Z",
+    "event": {
+      "id": 15000958,
+      "mode": "trioShowdown",
+      "modeId": 38,
+      "map": "Acid Lakes"
+    },
+    "battle": {
+      "mode": "duoShowdown",
+      "type": "ranked",
+      "rank": 1,
+      "trophyChange": 19,
+      "teams": [
+        [
+          {
+            "tag": "#PYQCY08Q2",
+            "name": "кокоджамба",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 2,
+              "trophies": 0
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000093,
+              "name": "JAE-YONG",
+              "power": 1,
+              "trophies": 107
+            }
+          },
+          {
+            "tag": "#98VVY80CC",
+            "name": "gubilikertenkel",
+            "brawler": {
+              "id": 16000104,
+              "name": "DAMIAN",
+              "power": 4,
+              "trophies": 49
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YLJJ80UR9",
+            "name": "TG: GEOXANTES",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 1,
+              "trophies": 48
+            }
+          },
+          {
+            "tag": "#2RCJ0PRU2J",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000083,
+              "name": "CLANCY",
+              "power": 2,
+              "trophies": 47
+            }
+          },
+          {
+            "tag": "#2L8U2U92R8",
+            "name": "Štefan3000",
+            "brawler": {
+              "id": 16000029,
+              "name": "BEA",
+              "power": 3,
+              "trophies": 59
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2Y2890PC2L",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 1,
+              "trophies": 51
+            }
+          },
+          {
+            "tag": "#2QJUGUYCPY",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000012,
+              "name": "CROW",
+              "power": 1,
+              "trophies": 48
+            }
+          },
+          {
+            "tag": "#29C92U9QCV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000005,
+              "name": "SPIKE",
+              "power": 2,
+              "trophies": 60
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2JRUYQ8LUV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": 1,
+              "trophies": 59
+            }
+          },
+          {
+            "tag": "#2QPVLRQJPV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 2,
+              "trophies": 53
+            }
+          },
+          {
+            "tag": "#2V9CYQPRPU",
+            "name": "darimari878",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 1,
+              "trophies": 63
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261130T095419.000Z",
+    "event": {
+      "id": 15000956,
+      "mode": "soloShowdown",
+      "modeId": 6,
+      "map": "Acid Lakes"
+    },
+    "battle": {
+      "mode": "soloShowdown",
+      "type": "ranked",
+      "rank": 1,
+      "trophyChange": 22,
+      "players": [
+        {
+          "tag": "#YR8L09PRC",
+          "name": "JOEL | Mommy",
+          "brawler": {
+            "id": 16000093,
+            "name": "JAE-YONG",
+            "power": 1,
+            "trophies": 126
+          }
+        },
+        {
+          "tag": "#2UVY00UVVC",
+          "name": "Brawler",
+          "brawler": {
+            "id": 16000009,
+            "name": "DYNAMIKE",
+            "power": 3,
+            "trophies": 132
+          }
+        },
+        {
+          "tag": "#2RLP0Q9RC0",
+          "name": "Brawler",
+          "brawler": {
+            "id": 16000027,
+            "name": "8-BIT",
+            "power": 2,
+            "trophies": 110
+          }
+        },
+        {
+          "tag": "#2VPGCJC9CR",
+          "name": "DOUG COMPETENTE",
+          "brawler": {
+            "id": 16000020,
+            "name": "FRANK",
+            "power": 3,
+            "trophies": 126
+          }
+        },
+        {
+          "tag": "#2GCJ909G9Y",
+          "name": "luck",
+          "brawler": {
+            "id": 16000008,
+            "name": "NITA",
+            "power": 4,
+            "trophies": 105
+          }
+        },
+        {
+          "tag": "#2V0QCQYQYJ",
+          "name": "Brawler",
+          "brawler": {
+            "id": 16000004,
+            "name": "RICO",
+            "power": 1,
+            "trophies": 112
+          }
+        },
+        {
+          "tag": "#2U000Y9L0U",
+          "name": "Brawler",
+          "brawler": {
+            "id": 16000070,
+            "name": "CORDELIUS",
+            "power": 2,
+            "trophies": 114
+          }
+        },
+        {
+          "tag": "#L0P0V2PR8",
+          "name": "Ichwill",
+          "brawler": {
+            "id": 16000045,
+            "name": "STU",
+            "power": 4,
+            "trophies": 112
+          }
+        },
+        {
+          "tag": "#2RC02VP2PV",
+          "name": "Brawler",
+          "brawler": {
+            "id": 16000000,
+            "name": "SHELLY",
+            "power": 4,
+            "trophies": 112
+          }
+        },
+        {
+          "tag": "#2U2RUPRV9L",
+          "name": "Brawler",
+          "brawler": {
+            "id": 16000031,
+            "name": "MR. P",
+            "power": 4,
+            "trophies": 115
+          }
+        }
+      ]
+    }
   }
 ]
