@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "timestamp": "2026-12-01T00:15:16.306370+01:00",
+  "date": "2026-12-02",
+  "timestamp": "2026-12-02T00:15:17.332868+01:00",
   "clubs": [
     {
       "tag": "#80QPP8V8P",
@@ -9,7 +9,7 @@
       "type": "inviteOnly",
       "badgeId": 8000010,
       "requiredTrophies": 600,
-      "trophies": 844266,
+      "trophies": 845000,
       "members": [
         {
           "tag": "#98QG0VCJ2",
@@ -6380,7 +6380,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306606+01:00"
+          "timestamp": "2026-12-02T00:15:17.333168+01:00"
         },
         {
           "tag": "#LLJGJQVY",
@@ -6392,7 +6392,7 @@
           "trophies": 145844,
           "highestTrophies": 145846,
           "totalPrestigeLevel": 126,
-          "fame": 169367,
+          "fame": 169382,
           "fameTierName": "ALIEN FAME I",
           "expLevel": 292,
           "expPoints": 435017,
@@ -12412,7 +12412,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306647+01:00"
+          "timestamp": "2026-12-02T00:15:17.333214+01:00"
         },
         {
           "tag": "#R0CUY9PR",
@@ -18770,7 +18770,12 @@
               "gadgets": [],
               "gears": [],
               "starPowers": [],
-              "hyperCharges": [],
+              "hyperCharges": [
+                {
+                  "id": 23001527,
+                  "name": "COSMIC CAPTURE"
+                }
+              ],
               "buffies": {
                 "gadget": false,
                 "starPower": false,
@@ -18778,7 +18783,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306687+01:00"
+          "timestamp": "2026-12-02T00:15:17.333293+01:00"
         },
         {
           "tag": "#2L0U0PGRL",
@@ -18787,15 +18792,15 @@
           "icon": {
             "id": 28000545
           },
-          "trophies": 84124,
-          "highestTrophies": 84124,
-          "totalPrestigeLevel": 44,
-          "fame": 80912,
+          "trophies": 84322,
+          "highestTrophies": 84322,
+          "totalPrestigeLevel": 45,
+          "fame": 80922,
           "fameTierName": "SOLAR FAME III",
           "expLevel": 192,
-          "expPoints": 189407,
+          "expPoints": 189617,
           "isQualifiedFromChampionshipChallenge": false,
-          "3vs3Victories": 8392,
+          "3vs3Victories": 8409,
           "soloVictories": 1483,
           "duoVictories": 1177,
           "bestRoboRumbleTime": 14,
@@ -19255,10 +19260,10 @@
               "id": 16000009,
               "name": "DYNAMIKE",
               "power": 9,
-              "rank": 4,
-              "trophies": 929,
-              "highestTrophies": 929,
-              "prestigeLevel": 0,
+              "rank": 5,
+              "trophies": 1004,
+              "highestTrophies": 1004,
+              "prestigeLevel": 1,
               "currentWinStreak": 1,
               "maxWinStreak": 3,
               "skin": {
@@ -20338,10 +20343,10 @@
               "name": "MAX",
               "power": 11,
               "rank": 3,
-              "trophies": 583,
-              "highestTrophies": 583,
+              "trophies": 599,
+              "highestTrophies": 599,
               "prestigeLevel": 0,
-              "currentWinStreak": 1,
+              "currentWinStreak": 2,
               "maxWinStreak": 5,
               "skin": {
                 "id": 29000998,
@@ -20651,7 +20656,7 @@
             {
               "id": 16000040,
               "name": "AMBER",
-              "power": 7,
+              "power": 8,
               "rank": 2,
               "trophies": 387,
               "highestTrophies": 387,
@@ -20917,7 +20922,7 @@
             {
               "id": 16000046,
               "name": "BELLE",
-              "power": 8,
+              "power": 9,
               "rank": 2,
               "trophies": 307,
               "highestTrophies": 307,
@@ -23018,10 +23023,10 @@
               "name": "MINA",
               "power": 11,
               "rank": 4,
-              "trophies": 933,
-              "highestTrophies": 933,
+              "trophies": 975,
+              "highestTrophies": 975,
               "prestigeLevel": 0,
-              "currentWinStreak": 3,
+              "currentWinStreak": 6,
               "maxWinStreak": 9,
               "skin": {
                 "id": 29001319,
@@ -23392,10 +23397,10 @@
               "name": "STARR NOVA",
               "power": 11,
               "rank": 4,
-              "trophies": 843,
-              "highestTrophies": 851,
+              "trophies": 864,
+              "highestTrophies": 864,
               "prestigeLevel": 0,
-              "currentWinStreak": 0,
+              "currentWinStreak": 2,
               "maxWinStreak": 13,
               "skin": {
                 "id": 29001599,
@@ -23533,11 +23538,11 @@
               "name": "WENDY",
               "power": 11,
               "rank": 1,
-              "trophies": 79,
-              "highestTrophies": 79,
+              "trophies": 94,
+              "highestTrophies": 94,
               "prestigeLevel": 0,
-              "currentWinStreak": 5,
-              "maxWinStreak": 5,
+              "currentWinStreak": 6,
+              "maxWinStreak": 6,
               "skin": {
                 "id": 29001653,
                 "name": "WENDY"
@@ -23628,10 +23633,10 @@
               "name": "THUNDER FROGS",
               "power": 11,
               "rank": 5,
-              "trophies": 1217,
-              "highestTrophies": 1217,
+              "trophies": 1246,
+              "highestTrophies": 1246,
               "prestigeLevel": 1,
-              "currentWinStreak": 4,
+              "currentWinStreak": 6,
               "maxWinStreak": 11,
               "skin": {
                 "id": 29001883,
@@ -23687,7 +23692,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306749+01:00"
+          "timestamp": "2026-12-02T00:15:17.333333+01:00"
         },
         {
           "tag": "#Q0CQLYCVL",
@@ -23696,16 +23701,16 @@
           "icon": {
             "id": 28000210
           },
-          "trophies": 75648,
-          "highestTrophies": 75655,
-          "totalPrestigeLevel": 54,
-          "fame": 64096,
+          "trophies": 76023,
+          "highestTrophies": 76037,
+          "totalPrestigeLevel": 55,
+          "fame": 64741,
           "fameTierName": "SOLAR FAME I",
           "expLevel": 183,
-          "expPoints": 173163,
+          "expPoints": 173595,
           "isQualifiedFromChampionshipChallenge": false,
-          "3vs3Victories": 8947,
-          "soloVictories": 777,
+          "3vs3Victories": 8983,
+          "soloVictories": 778,
           "duoVictories": 1090,
           "bestRoboRumbleTime": 9,
           "bestTimeAsBigBrawler": 0,
@@ -23939,14 +23944,14 @@
               "name": "RICO",
               "power": 11,
               "rank": 5,
-              "trophies": 1286,
+              "trophies": 1279,
               "highestTrophies": 1301,
               "prestigeLevel": 1,
               "currentWinStreak": 0,
               "maxWinStreak": 7,
               "skin": {
-                "id": 29000758,
-                "name": "FINAL BOSS\nRICO"
+                "id": 29001281,
+                "name": "GHOST DIVER RICO"
               },
               "gadgets": [
                 {
@@ -24557,15 +24562,15 @@
               "id": 16000017,
               "name": "TARA",
               "power": 9,
-              "rank": 4,
-              "trophies": 821,
-              "highestTrophies": 829,
-              "prestigeLevel": 0,
-              "currentWinStreak": 0,
+              "rank": 5,
+              "trophies": 1001,
+              "highestTrophies": 1001,
+              "prestigeLevel": 1,
+              "currentWinStreak": 2,
               "maxWinStreak": 7,
               "skin": {
-                "id": 29001673,
-                "name": "TECH TARA"
+                "id": 29001163,
+                "name": "SHUKUTEKI TARA"
               },
               "gadgets": [
                 {
@@ -24754,8 +24759,8 @@
               "name": "GENE",
               "power": 11,
               "rank": 3,
-              "trophies": 526,
-              "highestTrophies": 528,
+              "trophies": 534,
+              "highestTrophies": 536,
               "prestigeLevel": 0,
               "currentWinStreak": 0,
               "maxWinStreak": 4,
@@ -25376,8 +25381,8 @@
               "name": "NANI",
               "power": 9,
               "rank": 4,
-              "trophies": 796,
-              "highestTrophies": 803,
+              "trophies": 815,
+              "highestTrophies": 819,
               "prestigeLevel": 0,
               "currentWinStreak": 0,
               "maxWinStreak": 4,
@@ -25424,14 +25429,14 @@
               "name": "SPROUT",
               "power": 5,
               "rank": 1,
-              "trophies": 173,
-              "highestTrophies": 173,
+              "trophies": 200,
+              "highestTrophies": 200,
               "prestigeLevel": 0,
-              "currentWinStreak": 3,
+              "currentWinStreak": 5,
               "maxWinStreak": 9,
               "skin": {
-                "id": 29001161,
-                "name": "TANUKI SPROUT"
+                "id": 29000482,
+                "name": "CORRUPTED SPROUT"
               },
               "gadgets": [],
               "gears": [],
@@ -25500,10 +25505,10 @@
               "name": "COLETTE",
               "power": 11,
               "rank": 5,
-              "trophies": 1027,
-              "highestTrophies": 1027,
+              "trophies": 1033,
+              "highestTrophies": 1038,
               "prestigeLevel": 1,
-              "currentWinStreak": 1,
+              "currentWinStreak": 0,
               "maxWinStreak": 6,
               "skin": {
                 "id": 29000588,
@@ -26014,14 +26019,14 @@
               "name": "GRIFF",
               "power": 11,
               "rank": 5,
-              "trophies": 1230,
+              "trophies": 1226,
               "highestTrophies": 1244,
               "prestigeLevel": 1,
               "currentWinStreak": 0,
               "maxWinStreak": 8,
               "skin": {
-                "id": 29001211,
-                "name": "JACKPOT GRIFF"
+                "id": 29000679,
+                "name": "SUNKEN CHEST GRIFF"
               },
               "gadgets": [
                 {
@@ -26765,8 +26770,8 @@
               "name": "CORDELIUS",
               "power": 10,
               "rank": 3,
-              "trophies": 686,
-              "highestTrophies": 694,
+              "trophies": 696,
+              "highestTrophies": 699,
               "prestigeLevel": 0,
               "currentWinStreak": 0,
               "maxWinStreak": 4,
@@ -26818,14 +26823,14 @@
               "name": "DOUG",
               "power": 11,
               "rank": 3,
-              "trophies": 589,
-              "highestTrophies": 589,
+              "trophies": 601,
+              "highestTrophies": 601,
               "prestigeLevel": 0,
-              "currentWinStreak": 2,
+              "currentWinStreak": 3,
               "maxWinStreak": 14,
               "skin": {
-                "id": 29000808,
-                "name": "TRUE GOLD DOUG"
+                "id": 29000693,
+                "name": "DRACO DOUG"
               },
               "gadgets": [
                 {
@@ -27247,11 +27252,11 @@
               "id": 16000082,
               "name": "BERRY",
               "power": 11,
-              "rank": 3,
-              "trophies": 677,
-              "highestTrophies": 683,
+              "rank": 4,
+              "trophies": 759,
+              "highestTrophies": 759,
               "prestigeLevel": 0,
-              "currentWinStreak": 0,
+              "currentWinStreak": 3,
               "maxWinStreak": 13,
               "skin": {
                 "id": 29001216,
@@ -28371,10 +28376,10 @@
               "name": "THUNDER FROGS",
               "power": 9,
               "rank": 2,
-              "trophies": 431,
-              "highestTrophies": 431,
+              "trophies": 473,
+              "highestTrophies": 475,
               "prestigeLevel": 0,
-              "currentWinStreak": 1,
+              "currentWinStreak": 0,
               "maxWinStreak": 16,
               "skin": {
                 "id": 29001883,
@@ -28405,7 +28410,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306784+01:00"
+          "timestamp": "2026-12-02T00:15:17.333372+01:00"
         },
         {
           "tag": "#YR8L09PRC",
@@ -28414,15 +28419,15 @@
           "icon": {
             "id": 28001239
           },
-          "trophies": 74650,
-          "highestTrophies": 74650,
+          "trophies": 74710,
+          "highestTrophies": 74710,
           "totalPrestigeLevel": 47,
-          "fame": 68118,
+          "fame": 69133,
           "fameTierName": "SOLAR FAME II",
           "expLevel": 187,
-          "expPoints": 180929,
+          "expPoints": 181035,
           "isQualifiedFromChampionshipChallenge": false,
-          "3vs3Victories": 8738,
+          "3vs3Victories": 8745,
           "soloVictories": 1053,
           "duoVictories": 1633,
           "bestRoboRumbleTime": 14,
@@ -28430,10 +28435,10 @@
           "rankedSeasonId": 51,
           "rankedRank": 12,
           "rankedRankName": "DIAMOND III",
-          "rankedElo": 4000,
+          "rankedElo": 4042,
           "highestSeasonRankedRank": 12,
           "highestSeasonRankedRankName": "DIAMOND III",
-          "highestSeasonRankedElo": 4000,
+          "highestSeasonRankedElo": 4072,
           "highestAllTimeRankedRank": 14,
           "highestAllTimeRankedRankName": "MYTHIC II",
           "highestAllTimeRankedElo": 5221,
@@ -28494,10 +28499,10 @@
               "name": "COLT",
               "power": 11,
               "rank": 5,
-              "trophies": 1722,
-              "highestTrophies": 1722,
+              "trophies": 1782,
+              "highestTrophies": 1782,
               "prestigeLevel": 1,
-              "currentWinStreak": 1,
+              "currentWinStreak": 5,
               "maxWinStreak": 11,
               "skin": {
                 "id": 29000303,
@@ -28849,8 +28854,8 @@
               "currentWinStreak": 1,
               "maxWinStreak": 39,
               "skin": {
-                "id": 29000606,
-                "name": "GUMMYBEAR NITA"
+                "id": 29000850,
+                "name": "RUI SHOU NITA"
               },
               "gadgets": [
                 {
@@ -33303,7 +33308,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306818+01:00"
+          "timestamp": "2026-12-02T00:15:17.333408+01:00"
         },
         {
           "tag": "#VQ9GJGL2",
@@ -33312,15 +33317,15 @@
           "icon": {
             "id": 28000680
           },
-          "trophies": 59945,
-          "highestTrophies": 59955,
+          "trophies": 59956,
+          "highestTrophies": 59966,
           "totalPrestigeLevel": 29,
           "fame": 22720,
           "fameTierName": "MARTIAN FAME II",
           "expLevel": 137,
-          "expPoints": 98075,
+          "expPoints": 98119,
           "isQualifiedFromChampionshipChallenge": false,
-          "3vs3Victories": 6304,
+          "3vs3Victories": 6306,
           "soloVictories": 402,
           "duoVictories": 253,
           "bestRoboRumbleTime": 5,
@@ -34171,8 +34176,8 @@
               "name": "PENNY",
               "power": 11,
               "rank": 5,
-              "trophies": 1383,
-              "highestTrophies": 1393,
+              "trophies": 1394,
+              "highestTrophies": 1404,
               "prestigeLevel": 1,
               "currentWinStreak": 0,
               "maxWinStreak": 11,
@@ -36193,8 +36198,8 @@
               "currentWinStreak": 2,
               "maxWinStreak": 8,
               "skin": {
-                "id": 29000676,
-                "name": "CORDELIUS"
+                "id": 29000995,
+                "name": "PAPER CORDELIUS"
               },
               "gadgets": [
                 {
@@ -37580,7 +37585,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306847+01:00"
+          "timestamp": "2026-12-02T00:15:17.333440+01:00"
         },
         {
           "tag": "#Y9G0QL9GL",
@@ -40529,7 +40534,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306869+01:00"
+          "timestamp": "2026-12-02T00:15:17.333463+01:00"
         },
         {
           "tag": "#JJ8P8URQC",
@@ -42626,7 +42631,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306885+01:00"
+          "timestamp": "2026-12-02T00:15:17.333481+01:00"
         },
         {
           "tag": "#P29UQJUGL",
@@ -45845,7 +45850,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306907+01:00"
+          "timestamp": "2026-12-02T00:15:17.333505+01:00"
         },
         {
           "tag": "#Y808UYR2",
@@ -45854,15 +45859,15 @@
           "icon": {
             "id": 28001212
           },
-          "trophies": 30244,
+          "trophies": 30239,
           "highestTrophies": 30256,
           "totalPrestigeLevel": 12,
-          "fame": 13655,
+          "fame": 13660,
           "fameTierName": "LUNAR FAME III",
           "expLevel": 105,
-          "expPoints": 58676,
+          "expPoints": 58704,
           "isQualifiedFromChampionshipChallenge": false,
-          "3vs3Victories": 3755,
+          "3vs3Victories": 3757,
           "soloVictories": 49,
           "duoVictories": 303,
           "bestRoboRumbleTime": 0,
@@ -47188,7 +47193,7 @@
               "name": "EMZ",
               "power": 11,
               "rank": 5,
-              "trophies": 1862,
+              "trophies": 1857,
               "highestTrophies": 1874,
               "prestigeLevel": 1,
               "currentWinStreak": 0,
@@ -47493,8 +47498,8 @@
               "currentWinStreak": 0,
               "maxWinStreak": 14,
               "skin": {
-                "id": 29001220,
-                "name": "KNIGHT AMBER"
+                "id": 29000911,
+                "name": "BUBBLE TROUBLE AMBER"
               },
               "gadgets": [
                 {
@@ -49762,7 +49767,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306936+01:00"
+          "timestamp": "2026-12-02T00:15:17.333536+01:00"
         },
         {
           "tag": "#LPLYLJGGP",
@@ -52759,11 +52764,11 @@
               }
             }
           ],
-          "timestamp": "2026-12-01T00:15:16.306960+01:00"
+          "timestamp": "2026-12-02T00:15:17.333559+01:00"
         }
       ],
       "isFamilyFriendly": true,
-      "timestamp": "2026-12-01T00:15:16.306963+01:00"
+      "timestamp": "2026-12-02T00:15:17.333562+01:00"
     }
   ],
   "individual_players": [
@@ -55537,7 +55542,7 @@
           }
         }
       ],
-      "timestamp": "2026-12-01T00:15:16.306982+01:00"
+      "timestamp": "2026-12-02T00:15:17.333584+01:00"
     },
     {
       "tag": "#Q0CQLYCVL",
@@ -55546,16 +55551,16 @@
       "icon": {
         "id": 28000210
       },
-      "trophies": 75648,
-      "highestTrophies": 75655,
-      "totalPrestigeLevel": 54,
-      "fame": 64096,
+      "trophies": 76023,
+      "highestTrophies": 76037,
+      "totalPrestigeLevel": 55,
+      "fame": 64741,
       "fameTierName": "SOLAR FAME I",
       "expLevel": 183,
-      "expPoints": 173163,
+      "expPoints": 173595,
       "isQualifiedFromChampionshipChallenge": false,
-      "3vs3Victories": 8947,
-      "soloVictories": 777,
+      "3vs3Victories": 8983,
+      "soloVictories": 778,
       "duoVictories": 1090,
       "bestRoboRumbleTime": 9,
       "bestTimeAsBigBrawler": 0,
@@ -55789,14 +55794,14 @@
           "name": "RICO",
           "power": 11,
           "rank": 5,
-          "trophies": 1286,
+          "trophies": 1279,
           "highestTrophies": 1301,
           "prestigeLevel": 1,
           "currentWinStreak": 0,
           "maxWinStreak": 7,
           "skin": {
-            "id": 29000758,
-            "name": "FINAL BOSS\nRICO"
+            "id": 29001281,
+            "name": "GHOST DIVER RICO"
           },
           "gadgets": [
             {
@@ -56407,15 +56412,15 @@
           "id": 16000017,
           "name": "TARA",
           "power": 9,
-          "rank": 4,
-          "trophies": 821,
-          "highestTrophies": 829,
-          "prestigeLevel": 0,
-          "currentWinStreak": 0,
+          "rank": 5,
+          "trophies": 1001,
+          "highestTrophies": 1001,
+          "prestigeLevel": 1,
+          "currentWinStreak": 2,
           "maxWinStreak": 7,
           "skin": {
-            "id": 29001673,
-            "name": "TECH TARA"
+            "id": 29001163,
+            "name": "SHUKUTEKI TARA"
           },
           "gadgets": [
             {
@@ -56604,8 +56609,8 @@
           "name": "GENE",
           "power": 11,
           "rank": 3,
-          "trophies": 526,
-          "highestTrophies": 528,
+          "trophies": 534,
+          "highestTrophies": 536,
           "prestigeLevel": 0,
           "currentWinStreak": 0,
           "maxWinStreak": 4,
@@ -57226,8 +57231,8 @@
           "name": "NANI",
           "power": 9,
           "rank": 4,
-          "trophies": 796,
-          "highestTrophies": 803,
+          "trophies": 815,
+          "highestTrophies": 819,
           "prestigeLevel": 0,
           "currentWinStreak": 0,
           "maxWinStreak": 4,
@@ -57274,14 +57279,14 @@
           "name": "SPROUT",
           "power": 5,
           "rank": 1,
-          "trophies": 173,
-          "highestTrophies": 173,
+          "trophies": 200,
+          "highestTrophies": 200,
           "prestigeLevel": 0,
-          "currentWinStreak": 3,
+          "currentWinStreak": 5,
           "maxWinStreak": 9,
           "skin": {
-            "id": 29001161,
-            "name": "TANUKI SPROUT"
+            "id": 29000482,
+            "name": "CORRUPTED SPROUT"
           },
           "gadgets": [],
           "gears": [],
@@ -57350,10 +57355,10 @@
           "name": "COLETTE",
           "power": 11,
           "rank": 5,
-          "trophies": 1027,
-          "highestTrophies": 1027,
+          "trophies": 1033,
+          "highestTrophies": 1038,
           "prestigeLevel": 1,
-          "currentWinStreak": 1,
+          "currentWinStreak": 0,
           "maxWinStreak": 6,
           "skin": {
             "id": 29000588,
@@ -57864,14 +57869,14 @@
           "name": "GRIFF",
           "power": 11,
           "rank": 5,
-          "trophies": 1230,
+          "trophies": 1226,
           "highestTrophies": 1244,
           "prestigeLevel": 1,
           "currentWinStreak": 0,
           "maxWinStreak": 8,
           "skin": {
-            "id": 29001211,
-            "name": "JACKPOT GRIFF"
+            "id": 29000679,
+            "name": "SUNKEN CHEST GRIFF"
           },
           "gadgets": [
             {
@@ -58615,8 +58620,8 @@
           "name": "CORDELIUS",
           "power": 10,
           "rank": 3,
-          "trophies": 686,
-          "highestTrophies": 694,
+          "trophies": 696,
+          "highestTrophies": 699,
           "prestigeLevel": 0,
           "currentWinStreak": 0,
           "maxWinStreak": 4,
@@ -58668,14 +58673,14 @@
           "name": "DOUG",
           "power": 11,
           "rank": 3,
-          "trophies": 589,
-          "highestTrophies": 589,
+          "trophies": 601,
+          "highestTrophies": 601,
           "prestigeLevel": 0,
-          "currentWinStreak": 2,
+          "currentWinStreak": 3,
           "maxWinStreak": 14,
           "skin": {
-            "id": 29000808,
-            "name": "TRUE GOLD DOUG"
+            "id": 29000693,
+            "name": "DRACO DOUG"
           },
           "gadgets": [
             {
@@ -59097,11 +59102,11 @@
           "id": 16000082,
           "name": "BERRY",
           "power": 11,
-          "rank": 3,
-          "trophies": 677,
-          "highestTrophies": 683,
+          "rank": 4,
+          "trophies": 759,
+          "highestTrophies": 759,
           "prestigeLevel": 0,
-          "currentWinStreak": 0,
+          "currentWinStreak": 3,
           "maxWinStreak": 13,
           "skin": {
             "id": 29001216,
@@ -60221,10 +60226,10 @@
           "name": "THUNDER FROGS",
           "power": 9,
           "rank": 2,
-          "trophies": 431,
-          "highestTrophies": 431,
+          "trophies": 473,
+          "highestTrophies": 475,
           "prestigeLevel": 0,
-          "currentWinStreak": 1,
+          "currentWinStreak": 0,
           "maxWinStreak": 16,
           "skin": {
             "id": 29001883,
@@ -60255,7 +60260,7 @@
           }
         }
       ],
-      "timestamp": "2026-12-01T00:15:16.307012+01:00"
+      "timestamp": "2026-12-02T00:15:17.333618+01:00"
     },
     {
       "tag": "#PPYVYGRGV",
@@ -60264,15 +60269,15 @@
       "icon": {
         "id": 28000156
       },
-      "trophies": 17254,
-      "highestTrophies": 17264,
+      "trophies": 17323,
+      "highestTrophies": 17333,
       "totalPrestigeLevel": 8,
       "fame": 0,
       "fameTierName": "GLOBAL FAME I",
-      "expLevel": 76,
-      "expPoints": 31480,
+      "expLevel": 77,
+      "expPoints": 31608,
       "isQualifiedFromChampionshipChallenge": false,
-      "3vs3Victories": 1462,
+      "3vs3Victories": 1473,
       "soloVictories": 270,
       "duoVictories": 292,
       "bestRoboRumbleTime": 2,
@@ -61977,8 +61982,8 @@
           "name": "GUS",
           "power": 11,
           "rank": 5,
-          "trophies": 1911,
-          "highestTrophies": 1921,
+          "trophies": 1980,
+          "highestTrophies": 1990,
           "prestigeLevel": 1,
           "currentWinStreak": 0,
           "maxWinStreak": 15,
@@ -62861,7 +62866,7 @@
           }
         }
       ],
-      "timestamp": "2026-12-01T00:15:16.307022+01:00"
+      "timestamp": "2026-12-02T00:15:17.333629+01:00"
     }
   ]
 }
