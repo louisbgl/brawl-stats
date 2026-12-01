@@ -807097,5 +807097,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261201T190022.000Z",
+    "event": {
+      "id": 15000997,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Mirage Arena"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 272,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#U0C9UCPR",
+        "name": "Nimp0",
+        "brawler": {
+          "id": 16000100,
+          "name": "GIGI",
+          "power": 11,
+          "trophies": 1322
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2R2JPJYQ02",
+            "name": "alpin elifi",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 987
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 281835,
+              "healing": 6920,
+              "damageTaken": 52770
+            }
+          },
+          {
+            "tag": "#YUJRCGVPG",
+            "name": "elifin alpi",
+            "brawler": {
+              "id": 16000099,
+              "name": "PIERCE",
+              "power": 11,
+              "trophies": 862
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 5,
+              "damageDealt": 326478,
+              "healing": 27270,
+              "damageTaken": 79270
+            }
+          },
+          {
+            "tag": "#2PLRUCV0Y",
+            "name": "Loustique",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": 9,
+              "trophies": 917
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 326804,
+              "healing": 46863,
+              "damageTaken": 84783
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2Q2YPQ0U90",
+            "name": "Bella",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 2060
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 310396,
+              "healing": 47757,
+              "damageTaken": 73641
+            }
+          },
+          {
+            "tag": "#U0C9UCPR",
+            "name": "Nimp0",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 1322
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 2,
+              "damageDealt": 449035,
+              "healing": 82633,
+              "damageTaken": 128696
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000017,
+              "name": "TARA",
+              "power": 9,
+              "trophies": 882
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 253909,
+              "healing": 69189,
+              "damageTaken": 86584
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
