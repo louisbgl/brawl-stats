@@ -548395,5 +548395,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261201T092730.000Z",
+    "event": {
+      "id": 15001378,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Human Nature"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 92,
+      "trophyChange": 16,
+      "starPlayer": {
+        "tag": "#PJJC98PPR",
+        "name": "zxc |virys🥱",
+        "brawler": {
+          "id": 16000038,
+          "name": "SURGE",
+          "power": 11,
+          "trophies": 1224
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#209UUJ9RJ",
+            "name": "barbabietola",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 11,
+              "trophies": 1004
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 19655,
+              "healing": 15210,
+              "damageTaken": 39739,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2RJGQGGVG",
+            "name": "recai",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 2030
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 17050,
+              "healing": 9141,
+              "damageTaken": 38837,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#GQP9GRR8Y",
+            "name": "喔CarryByAle🥀🔥",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 1248
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 39040,
+              "healing": 3585,
+              "damageTaken": 20400,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2UJCC80RCU",
+            "name": "meida",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 1243
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 28389,
+              "healing": 10320,
+              "damageTaken": 46400,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#PJJC98PPR",
+            "name": "zxc |virys🥱",
+            "brawler": {
+              "id": 16000038,
+              "name": "SURGE",
+              "power": 11,
+              "trophies": 1224
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 28435,
+              "healing": 8561,
+              "damageTaken": 20145,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 1722
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 42152,
+              "healing": 2300,
+              "damageTaken": 9200,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
