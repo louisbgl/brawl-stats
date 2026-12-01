@@ -507905,5 +507905,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261201T120136.000Z",
+    "event": {
+      "id": 15001378,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Human Nature"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 156,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#2YVYULYY0U",
+        "name": "[MUSA]😃",
+        "brawler": {
+          "id": 16000050,
+          "name": "GRIFF",
+          "power": 11,
+          "trophies": 1288
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LJPQJV8QU",
+            "name": "♤|sniper♧~",
+            "brawler": {
+              "id": 16000054,
+              "name": "FANG",
+              "power": 11,
+              "trophies": 644
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 43224,
+              "healing": 8539,
+              "damageTaken": 66139,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#LLR9UUUJY",
+            "name": "R&ZEN67",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 1493
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 5,
+              "damageDealt": 90701,
+              "healing": 29964,
+              "damageTaken": 72518,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000097,
+              "name": "MINA",
+              "power": 11,
+              "trophies": 960
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 46466,
+              "healing": 9079,
+              "damageTaken": 39146,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#9L9UL2PCQ",
+            "name": "Memo",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 9,
+              "trophies": 775
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 34821,
+              "healing": 24700,
+              "damageTaken": 83095,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#J09V8R92Y",
+            "name": "ШЕШЕҢ АМЫ",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 2000
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 37267,
+              "healing": 17068,
+              "damageTaken": 47398,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2YVYULYY0U",
+            "name": "[MUSA]😃",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 1288
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 3,
+              "damageDealt": 105715,
+              "healing": 24258,
+              "damageTaken": 49898,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
