@@ -238757,5 +238757,541 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261201T201323.000Z",
+    "event": {
+      "id": 15000997,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Mirage Arena"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 395,
+      "trophyChange": -10,
+      "starPlayer": {
+        "tag": "#PYY8URU99",
+        "name": "Queen B 👑",
+        "brawler": {
+          "id": 16000015,
+          "name": "PIPER",
+          "power": 11,
+          "trophies": 2429
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LJVURV0G8",
+            "name": "RGB | GREEN 🟢",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 1244
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 3,
+              "damageDealt": 609371,
+              "healing": 198105,
+              "damageTaken": 208765
+            }
+          },
+          {
+            "tag": "#PYY8URU99",
+            "name": "Queen B 👑",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 2429
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 513277,
+              "healing": 30532,
+              "damageTaken": 64619
+            }
+          },
+          {
+            "tag": "#2V8R0YR022",
+            "name": "emretme",
+            "brawler": {
+              "id": 16000044,
+              "name": "RUFFS",
+              "power": 11,
+              "trophies": 2457
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 467982,
+              "healing": 36260,
+              "damageTaken": 117759
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1850
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 3,
+              "damageDealt": 568472,
+              "healing": 178642,
+              "damageTaken": 216392
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 1383
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 670487,
+              "healing": 31635,
+              "damageTaken": 64137
+            }
+          },
+          {
+            "tag": "#RYP9PGQRJ",
+            "name": "TTK | 𝐇𝐌𝐃 🌴",
+            "brawler": {
+              "id": 16000002,
+              "name": "BULL",
+              "power": 11,
+              "trophies": 1095
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 6,
+              "damageDealt": 232475,
+              "healing": 61060,
+              "damageTaken": 194560
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261201T201622.000Z",
+    "event": {
+      "id": 15000997,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Mirage Arena"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 139,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000019,
+          "name": "PENNY",
+          "power": 11,
+          "trophies": 1373
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1838
+            },
+            "stats": {
+              "kills": 13,
+              "deaths": 0,
+              "damageDealt": 183843,
+              "healing": 65868,
+              "damageTaken": 68010
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 1373
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 0,
+              "damageDealt": 228352,
+              "healing": 3003,
+              "damageTaken": 11162
+            }
+          },
+          {
+            "tag": "#J029VQYGR",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": 11,
+              "trophies": 1579
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 107081,
+              "healing": 8032,
+              "damageTaken": 26032
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2G22V9RP9J",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000067,
+              "name": "WILLOW",
+              "power": 10,
+              "trophies": 1562
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 7,
+              "damageDealt": 80543,
+              "healing": 1000,
+              "damageTaken": 56980
+            }
+          },
+          {
+            "tag": "#2C00GL2JYV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 10,
+              "trophies": 1570
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 7,
+              "damageDealt": 177773,
+              "healing": 1838,
+              "damageTaken": 55328
+            }
+          },
+          {
+            "tag": "#2L80J8YRUR",
+            "name": "lxon",
+            "brawler": {
+              "id": 16000045,
+              "name": "STU",
+              "power": 11,
+              "trophies": 1556
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 86022,
+              "healing": 23108,
+              "damageTaken": 67108
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261201T202017.000Z",
+    "event": {
+      "id": 15000997,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Mirage Arena"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 189,
+      "trophyChange": 16,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000019,
+          "name": "PENNY",
+          "power": 11,
+          "trophies": 1388
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#802828YVP",
+            "name": "sosy_jopy//:",
+            "brawler": {
+              "id": 16000098,
+              "name": "ZIGGY",
+              "power": 9,
+              "trophies": 245
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 166454,
+              "healing": 9006,
+              "damageTaken": 48606
+            }
+          },
+          {
+            "tag": "#20Q9U8RCY",
+            "name": "|`ˢᵗʳᵃʷBerry~🌸",
+            "brawler": {
+              "id": 16000053,
+              "name": "LOLA",
+              "power": 9,
+              "trophies": 967
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 146085,
+              "healing": 2070,
+              "damageTaken": 56354
+            }
+          },
+          {
+            "tag": "#R8J9C2RC8",
+            "name": "kossai",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1008
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 241858,
+              "healing": 5760,
+              "damageTaken": 65860
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1853
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 4,
+              "damageDealt": 166234,
+              "healing": 50994,
+              "damageTaken": 88495
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 1388
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 292433,
+              "healing": 35466,
+              "damageTaken": 46826
+            }
+          },
+          {
+            "tag": "#PUJYGJC0C",
+            "name": "Martin1337",
+            "brawler": {
+              "id": 16000040,
+              "name": "AMBER",
+              "power": 11,
+              "trophies": 1073
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 234000,
+              "healing": 24211,
+              "damageTaken": 44902
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261201T202701.000Z",
+    "event": {
+      "id": 15000997,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Mirage Arena"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 319,
+      "trophyChange": -10,
+      "starPlayer": {
+        "tag": "#PP9889YQJ",
+        "name": "ZuB_447",
+        "brawler": {
+          "id": 16000007,
+          "name": "JESSIE",
+          "power": 11,
+          "trophies": 1107
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2C2JRG9GLV",
+            "name": "Léo Bis",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 11,
+              "trophies": 1223
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 312221,
+              "healing": 121846,
+              "damageTaken": 173478
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1869
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 4,
+              "damageDealt": 361077,
+              "healing": 94186,
+              "damageTaken": 134836
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 1404
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 516752,
+              "healing": 38186,
+              "damageTaken": 68636
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#PP9889YQJ",
+            "name": "ZuB_447",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 1107
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 733493,
+              "healing": 16030,
+              "damageTaken": 97740
+            }
+          },
+          {
+            "tag": "#2C8VJPYYC",
+            "name": "Chief",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 2096
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 465459,
+              "healing": 35604,
+              "damageTaken": 64233
+            }
+          },
+          {
+            "tag": "#2Q8V0U2YR",
+            "name": "fakeplastictree",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 11,
+              "trophies": 1287
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 173343,
+              "healing": 113784,
+              "damageTaken": 83381
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
