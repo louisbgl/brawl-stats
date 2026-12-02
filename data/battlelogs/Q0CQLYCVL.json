@@ -818072,5 +818072,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261202T163543.000Z",
+    "event": {
+      "id": 15000118,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinball Dreams"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 117,
+      "trophyChange": -7,
+      "starPlayer": {
+        "tag": "#2L88GVYLC8",
+        "name": "TTW|Dͥynͣaͫ ☔️",
+        "brawler": {
+          "id": 16000004,
+          "name": "RICO",
+          "power": 11,
+          "trophies": 1205
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#UPCYG2U",
+            "name": "{FIRST} ™متوحد",
+            "brawler": {
+              "id": 16000095,
+              "name": "ALLI",
+              "power": 11,
+              "trophies": 1080
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 36424,
+              "healing": 11698,
+              "damageTaken": 37098,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#8000YRVGUJ",
+            "name": "SK|Yannis",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 2117
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 3,
+              "damageDealt": 33800,
+              "healing": 2340,
+              "damageTaken": 20340,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2L88GVYLC8",
+            "name": "TTW|Dͥynͣaͫ ☔️",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 1205
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 46220,
+              "healing": 3120,
+              "damageTaken": 25656,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2VPJUR8028",
+            "name": "TTM/ANGELBOY",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 2000
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 3,
+              "damageDealt": 14338,
+              "healing": 8804,
+              "damageTaken": 32804,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 1236
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 36414,
+              "healing": 14040,
+              "damageTaken": 44040,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2CYRYL8YL",
+            "name": "Jules",
+            "brawler": {
+              "id": 16000079,
+              "name": "ANGELO",
+              "power": 11,
+              "trophies": 759
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 5,
+              "damageDealt": 32342,
+              "healing": 3100,
+              "damageTaken": 39600,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
