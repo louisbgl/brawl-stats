@@ -813491,5 +813491,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261202T102946.000Z",
+    "event": {
+      "id": 15000118,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinball Dreams"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 158,
+      "trophyChange": -7,
+      "starPlayer": {
+        "tag": "#80GQGLG09Q",
+        "name": "Habcio Bosik",
+        "brawler": {
+          "id": 16000049,
+          "name": "BUZZ",
+          "power": 11,
+          "trophies": 1991
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#80GQGLG09Q",
+            "name": "Habcio Bosik",
+            "brawler": {
+              "id": 16000049,
+              "name": "BUZZ",
+              "power": 11,
+              "trophies": 1991
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 6,
+              "damageDealt": 75454,
+              "healing": 8948,
+              "damageTaken": 83508,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#8U9008J9R",
+            "name": "Linc The Sink",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 1224
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 4,
+              "damageDealt": 97936,
+              "healing": 11124,
+              "damageTaken": 35724,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#PPR280CL9",
+            "name": "Sniper👾",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 1792
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 6,
+              "damageDealt": 29034,
+              "healing": 27984,
+              "damageTaken": 75984,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 1292
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 6,
+              "damageDealt": 77342,
+              "healing": 3580,
+              "damageTaken": 44580,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#LJYPY8YVU",
+            "name": "꧁༄𝕯𝖆𝖗𝖐",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 11,
+              "trophies": 1006
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 7,
+              "damageDealt": 40356,
+              "healing": 11352,
+              "damageTaken": 72882,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2GUUCJL29",
+            "name": "⌖𝖂𝖍𝖎𝖙𝖊💀",
+            "brawler": {
+              "id": 16000002,
+              "name": "BULL",
+              "power": 11,
+              "trophies": 917
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 6,
+              "damageDealt": 77518,
+              "healing": 24962,
+              "damageTaken": 84962,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
