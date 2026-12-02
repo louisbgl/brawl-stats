@@ -514833,5 +514833,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261202T193043.000Z",
+    "event": {
+      "id": 15000118,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinball Dreams"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 40,
+      "trophyChange": -3,
+      "starPlayer": {
+        "tag": "#Y8RCP2CVC",
+        "name": "🇬🇪BADGUY🇬🇪",
+        "brawler": {
+          "id": 16000026,
+          "name": "BIBI",
+          "power": 11,
+          "trophies": 584
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 729
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 13908,
+              "healing": 0,
+              "damageTaken": 15728,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 764
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 19760,
+              "healing": 10620,
+              "damageTaken": 18000,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 396
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 33660,
+              "healing": 3760,
+              "damageTaken": 8658,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2UC8CC2CCV",
+            "name": "RICH SHADE",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 9,
+              "trophies": 619
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 7200,
+              "healing": 960,
+              "damageTaken": 12200,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Q9LYCYYRC",
+            "name": "LUKSONA",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 11,
+              "trophies": 1610
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 17486,
+              "healing": 0,
+              "damageTaken": 29548,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Y8RCP2CVC",
+            "name": "🇬🇪BADGUY🇬🇪",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 584
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 17700,
+              "healing": 7000,
+              "damageTaken": 25580,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
