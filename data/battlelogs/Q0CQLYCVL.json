@@ -818230,5 +818230,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261202T184529.000Z",
+    "event": {
+      "id": 15000118,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinball Dreams"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 24,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#C8CYJ9JU",
+        "name": "GX DIGA",
+        "brawler": {
+          "id": 16000014,
+          "name": "BO",
+          "power": 11,
+          "trophies": 912
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#C8CYJ9JU",
+            "name": "GX DIGA",
+            "brawler": {
+              "id": 16000014,
+              "name": "BO",
+              "power": 11,
+              "trophies": 912
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 21500,
+              "healing": 0,
+              "damageTaken": 9560,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#V8PJU8V8",
+            "name": "nnes",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 11,
+              "trophies": 817
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 14656,
+              "healing": 1824,
+              "damageTaken": 5540,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 1229
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 19950,
+              "healing": 0,
+              "damageTaken": 4120,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2J09GV9Q0Y",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 1002
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 5100,
+              "healing": 1560,
+              "damageTaken": 17560,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2RGURY8RR9",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 10,
+              "trophies": 991
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 5540,
+              "healing": 5432,
+              "damageTaken": 18470,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2LYL0J89CC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000081,
+              "name": "LILY",
+              "power": 11,
+              "trophies": 995
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 8580,
+              "healing": 3276,
+              "damageTaken": 20076,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
