@@ -523545,5 +523545,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261203T201052.000Z",
+    "event": {
+      "id": 15001382,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Sectioned"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 92,
+      "trophyChange": 16,
+      "starPlayer": {
+        "tag": "#2GJG8CRUQ",
+        "name": "@@@@",
+        "brawler": {
+          "id": 16000022,
+          "name": "TICK",
+          "power": 11,
+          "trophies": 1808
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000040,
+              "name": "AMBER",
+              "power": 11,
+              "trophies": 508
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 33612,
+              "healing": 12536,
+              "damageTaken": 24761,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 28
+              }
+            }
+          },
+          {
+            "tag": "#2GJG8CRUQ",
+            "name": "@@@@",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 1808
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 55396,
+              "healing": 9548,
+              "damageTaken": 16468,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 37
+              }
+            }
+          },
+          {
+            "tag": "#2UPUVJRCL",
+            "name": "TTM|kyousuke🐍",
+            "brawler": {
+              "id": 16000069,
+              "name": "HANK",
+              "power": 6,
+              "trophies": 254
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 3,
+              "damageDealt": 18936,
+              "healing": 9312,
+              "damageTaken": 36996,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 32
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#G8RCQR0U",
+            "name": "CosmicPlum",
+            "brawler": {
+              "id": 16000059,
+              "name": "OTIS",
+              "power": 11,
+              "trophies": 941
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 22950,
+              "healing": 0,
+              "damageTaken": 37620,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 21
+              }
+            }
+          },
+          {
+            "tag": "#LLJPQJRJ8",
+            "name": "[King]👑CROW🉐",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 540
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 38185,
+              "healing": 0,
+              "damageTaken": 16980,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 27
+              }
+            }
+          },
+          {
+            "tag": "#22PLJQYJ2J",
+            "name": "ff",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 9,
+              "trophies": 500
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 6,
+              "damageDealt": 17090,
+              "healing": 15544,
+              "damageTaken": 53344,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 16
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
