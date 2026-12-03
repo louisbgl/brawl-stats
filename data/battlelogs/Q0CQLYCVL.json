@@ -821356,5 +821356,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261203T191705.000Z",
+    "event": {
+      "id": 15001336,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Alchemy"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 76,
+      "trophyChange": -3,
+      "starPlayer": {
+        "tag": "#2QJJLLCY8G",
+        "name": "TH|Adri",
+        "brawler": {
+          "id": 16000099,
+          "name": "PIERCE",
+          "power": 11,
+          "trophies": 1592
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#28VRYYUJL2",
+            "name": "nezuko",
+            "brawler": {
+              "id": 16000005,
+              "name": "SPIKE",
+              "power": 11,
+              "trophies": 1104
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 21722,
+              "healing": 1770,
+              "damageTaken": 31770,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#GGRJQV2R2",
+            "name": "colt.palmer",
+            "brawler": {
+              "id": 16000025,
+              "name": "CARL",
+              "power": 11,
+              "trophies": 286
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 11220,
+              "healing": 11712,
+              "damageTaken": 34361,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 9,
+              "trophies": 680
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 20914,
+              "healing": 8845,
+              "damageTaken": 18925,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 3
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2CYL29UQ09",
+            "name": "【FF】Həzrət",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 697
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 33244,
+              "healing": 9999,
+              "damageTaken": 15599,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 7
+              }
+            }
+          },
+          {
+            "tag": "#Q0G2JC82G",
+            "name": "dashulya |💍 A",
+            "brawler": {
+              "id": 16000061,
+              "name": "GUS",
+              "power": 11,
+              "trophies": 845
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 19063,
+              "healing": 9934,
+              "damageTaken": 14471,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 7
+              }
+            }
+          },
+          {
+            "tag": "#2QJJLLCY8G",
+            "name": "TH|Adri",
+            "brawler": {
+              "id": 16000099,
+              "name": "PIERCE",
+              "power": 11,
+              "trophies": 1592
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 32749,
+              "healing": 13890,
+              "damageTaken": 23786,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 6
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
