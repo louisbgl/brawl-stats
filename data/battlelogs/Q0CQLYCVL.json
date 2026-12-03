@@ -821040,5 +821040,321 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261203T183821.000Z",
+    "event": {
+      "id": 15001336,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Alchemy"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 60,
+      "trophyChange": 13,
+      "starPlayer": {
+        "tag": "#2UU8U982UJ",
+        "name": "uzb",
+        "brawler": {
+          "id": 16000001,
+          "name": "COLT",
+          "power": 11,
+          "trophies": 2024
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2C9LYV280",
+            "name": "TiMeA",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 2000
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 19038,
+              "healing": 728,
+              "damageTaken": 20078,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 4
+              }
+            }
+          },
+          {
+            "tag": "#8PRVUJ808",
+            "name": "maxfr",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 1697
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 16800,
+              "healing": 0,
+              "damageTaken": 18000,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#Q2VLJQPYV",
+            "name": "I miss Мakar",
+            "brawler": {
+              "id": 16000042,
+              "name": "BYRON",
+              "power": 11,
+              "trophies": 2014
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 2670,
+              "healing": 4680,
+              "damageTaken": 20280,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 9,
+              "trophies": 670
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 17695,
+              "healing": 2620,
+              "damageTaken": 7840,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 3
+              }
+            }
+          },
+          {
+            "tag": "#2UU8U982UJ",
+            "name": "uzb",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 2024
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 15248,
+              "healing": 8923,
+              "damageTaken": 10258,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 9
+              }
+            }
+          },
+          {
+            "tag": "#22QUP909J2",
+            "name": "Lory",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 2091
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 25415,
+              "healing": 7870,
+              "damageTaken": 20410,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 9
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261203T184855.000Z",
+    "event": {
+      "id": 15001336,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Alchemy"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 109,
+      "trophyChange": -3,
+      "starPlayer": {
+        "tag": "#PJQ2ULG9G",
+        "name": "maigā or rough?",
+        "brawler": {
+          "id": 16000014,
+          "name": "BO",
+          "power": 11,
+          "trophies": 499
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#282VCGRUJQ",
+            "name": "𝕼𝖊𝖘𝖔",
+            "brawler": {
+              "id": 16000046,
+              "name": "BELLE",
+              "power": 11,
+              "trophies": 479
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 39723,
+              "healing": 12360,
+              "damageTaken": 29760,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 7
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 9,
+              "trophies": 683
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 20925,
+              "healing": 18560,
+              "damageTaken": 28640,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          },
+          {
+            "tag": "#JGP8LLUGQ",
+            "name": "Skala",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 881
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 26098,
+              "healing": 9476,
+              "damageTaken": 29276,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#PJQ2ULG9G",
+            "name": "maigā or rough?",
+            "brawler": {
+              "id": 16000014,
+              "name": "BO",
+              "power": 11,
+              "trophies": 499
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 36997,
+              "healing": 24618,
+              "damageTaken": 27764,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 11
+              }
+            }
+          },
+          {
+            "tag": "#RLLRG0P80",
+            "name": "Mr.бомбастик",
+            "brawler": {
+              "id": 16000047,
+              "name": "SQUEAK",
+              "power": 10,
+              "trophies": 1925
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 23159,
+              "healing": 7946,
+              "damageTaken": 29606,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 6
+              }
+            }
+          },
+          {
+            "tag": "#YPPL8Y2LY",
+            "name": "finlandteme?",
+            "brawler": {
+              "id": 16000061,
+              "name": "GUS",
+              "power": 11,
+              "trophies": 809
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 27520,
+              "healing": 10381,
+              "damageTaken": 29376,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
