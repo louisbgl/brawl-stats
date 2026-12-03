@@ -819532,5 +819532,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261203T110629.000Z",
+    "event": {
+      "id": 15001359,
+      "mode": "searchAndDestroy",
+      "modeId": 85,
+      "map": "de_brawl2"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 100,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#9V0029G9V",
+        "name": "YI |sifaprocat",
+        "brawler": {
+          "id": 16000070,
+          "name": "CORDELIUS",
+          "power": 11,
+          "trophies": 1093
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LQYGYCP0U",
+            "name": "🥀yowasaa👅",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 11,
+              "trophies": 316
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 43718,
+              "healing": 9591,
+              "damageTaken": 28663
+            }
+          },
+          {
+            "tag": "#9V0029G9V",
+            "name": "YI |sifaprocat",
+            "brawler": {
+              "id": 16000070,
+              "name": "CORDELIUS",
+              "power": 11,
+              "trophies": 1093
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 0,
+              "damageDealt": 56396,
+              "healing": 12449,
+              "damageTaken": 21759
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000089,
+              "name": "MEEPLE",
+              "power": 11,
+              "trophies": 366
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 38692,
+              "healing": 4800,
+              "damageTaken": 13000
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2RQ99LJ0CC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000062,
+              "name": "BUSTER",
+              "power": 11,
+              "trophies": 604
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 27422,
+              "healing": 7800,
+              "damageTaken": 57800
+            }
+          },
+          {
+            "tag": "#2GLGRJLU22",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": 11,
+              "trophies": 666
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 21500,
+              "healing": 7200,
+              "damageTaken": 28800
+            }
+          },
+          {
+            "tag": "#2L8989R28P",
+            "name": "davey",
+            "brawler": {
+              "id": 16000024,
+              "name": "ROSA",
+              "power": 11,
+              "trophies": 620
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 14500,
+              "healing": 9006,
+              "damageTaken": 52206
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
