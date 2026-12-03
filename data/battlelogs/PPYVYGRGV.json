@@ -91545,5 +91545,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261203T115915.000Z",
+    "event": {
+      "id": 15000026,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinhole Punt"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 99,
+      "trophyChange": -5,
+      "starPlayer": {
+        "tag": "#VQJ8QY0V",
+        "name": "Mazaphan",
+        "brawler": {
+          "id": 16000015,
+          "name": "PIPER",
+          "power": 11,
+          "trophies": 1191
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#PPYVYGRGV",
+            "name": "spiky",
+            "brawler": {
+              "id": 16000086,
+              "name": "SHADE",
+              "power": 11,
+              "trophies": 1013
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 30204,
+              "healing": 7672,
+              "damageTaken": 27247,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#JRJCQLVP",
+            "name": "dty-tt",
+            "brawler": {
+              "id": 16000035,
+              "name": "GALE",
+              "power": 11,
+              "trophies": 1332
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 27448,
+              "healing": 1660,
+              "damageTaken": 19500,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#VQJ8QY0V",
+            "name": "Mazaphan",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 1191
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 65381,
+              "healing": 2184,
+              "damageTaken": 9304,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2JLUCQPYYU",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 10,
+              "trophies": 1168
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 33377,
+              "healing": 5541,
+              "damageTaken": 25836,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#J2YG00LU2",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 10,
+              "trophies": 1168
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 4576,
+              "healing": 15480,
+              "damageTaken": 43980,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#292PYGY02L",
+            "name": "тг-bladebots_bs",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1144
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 18098,
+              "healing": 17979,
+              "damageTaken": 53217,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
