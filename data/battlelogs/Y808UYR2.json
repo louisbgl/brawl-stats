@@ -206857,5 +206857,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261204T122712.000Z",
+    "event": {
+      "id": 15001241,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Crimson Divide"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 293,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#Y808UYR2",
+        "name": "JOEL|MissANG3ll",
+        "brawler": {
+          "id": 16000030,
+          "name": "EMZ",
+          "power": 11,
+          "trophies": 1848
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1848
+            },
+            "stats": {
+              "kills": 11,
+              "deaths": 3,
+              "damageDealt": 474623,
+              "healing": 98642,
+              "damageTaken": 157752
+            }
+          },
+          {
+            "tag": "#2V9RQ0YUQY",
+            "name": "nas",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 2434
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 438431,
+              "healing": 130739,
+              "damageTaken": 173560
+            }
+          },
+          {
+            "tag": "#8JGVR0U",
+            "name": "BlackKnight",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 716
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 4,
+              "damageDealt": 521907,
+              "healing": 12495,
+              "damageTaken": 53445
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2CGQ90GLYQ",
+            "name": "CtrlAltDelight",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 840
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 2,
+              "damageDealt": 425873,
+              "healing": 137511,
+              "damageTaken": 184740
+            }
+          },
+          {
+            "tag": "#2QR8L92CRC",
+            "name": "NE ALAKA 🤔",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": 11,
+              "trophies": 2060
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 326324,
+              "healing": 39289,
+              "damageTaken": 64880
+            }
+          },
+          {
+            "tag": "#8CQP2Y9QP",
+            "name": "👎TOKSİT 👎",
+            "brawler": {
+              "id": 16000012,
+              "name": "CROW",
+              "power": 11,
+              "trophies": 666
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 12,
+              "damageDealt": 148321,
+              "healing": 8288,
+              "damageTaken": 103388
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
