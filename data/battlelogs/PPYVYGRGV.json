@@ -96599,5 +96599,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261204T150713.000Z",
+    "event": {
+      "id": 15001270,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Bustling Business"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 32,
+      "trophyChange": 17,
+      "starPlayer": {
+        "tag": "#Q82QJ8UGG",
+        "name": "HYRA",
+        "brawler": {
+          "id": 16000100,
+          "name": "GIGI",
+          "power": 11,
+          "trophies": 199
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#298CVGCC2Y",
+            "name": "fighting dragon",
+            "brawler": {
+              "id": 16000002,
+              "name": "BULL",
+              "power": 11,
+              "trophies": 162
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 8560,
+              "healing": 2320,
+              "damageTaken": 6032,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Q82QJ8UGG",
+            "name": "HYRA",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 199
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 28920,
+              "healing": 2320,
+              "damageTaken": 8796,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#PPYVYGRGV",
+            "name": "spiky",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 166
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 10140,
+              "healing": 0,
+              "damageTaken": 0,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2U90U2UU9Y",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 9,
+              "trophies": 172
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 1836,
+              "healing": 4560,
+              "damageTaken": 18600,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2R09Q8C8CV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 166
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 12992,
+              "healing": 0,
+              "damageTaken": 18000,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2LRU8JQYYG",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 171
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 0,
+              "healing": 0,
+              "damageTaken": 11020,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
