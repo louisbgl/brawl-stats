@@ -821514,5 +821514,637 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261204T125615.000Z",
+    "event": {
+      "id": 15001336,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Alchemy"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 55,
+      "trophyChange": -3,
+      "starPlayer": {
+        "tag": "#L8URR082U",
+        "name": "D3grin",
+        "brawler": {
+          "id": 16000004,
+          "name": "RICO",
+          "power": 11,
+          "trophies": 714
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#L8URR082U",
+            "name": "D3grin",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 714
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 46712,
+              "healing": 3120,
+              "damageTaken": 9778,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 11
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 9,
+              "trophies": 677
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 13354,
+              "healing": 2014,
+              "damageTaken": 12094,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 4
+              }
+            }
+          },
+          {
+            "tag": "#2Q8QCQGPG9",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 718
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 24152,
+              "healing": 0,
+              "damageTaken": 19200,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 2
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#290QLC02J2",
+            "name": "тг-bladebots_bs",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 10,
+              "trophies": 722
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 4698,
+              "healing": 2851,
+              "damageTaken": 41861,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2RQULV9VQ8",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 10,
+              "trophies": 717
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 21496,
+              "healing": 5136,
+              "damageTaken": 33657,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 14
+              }
+            }
+          },
+          {
+            "tag": "#2RVVRYP2RJ",
+            "name": "mels",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 10,
+              "trophies": 728
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 14878,
+              "healing": 2430,
+              "damageTaken": 8700,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261204T125743.000Z",
+    "event": {
+      "id": 15001270,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Bustling Business"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 31,
+      "trophyChange": 13,
+      "starPlayer": {
+        "tag": "#L99PY2LU2",
+        "name": "NickiSanturo",
+        "brawler": {
+          "id": 16000111,
+          "name": "THUNDER FROGS",
+          "power": 8,
+          "trophies": 33
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000053,
+              "name": "LOLA",
+              "power": 5,
+              "trophies": 42
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 11008,
+              "healing": 0,
+              "damageTaken": 5472,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#L99PY2LU2",
+            "name": "NickiSanturo",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 8,
+              "trophies": 33
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 10130,
+              "healing": 773,
+              "damageTaken": 4768,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2C0QL022CY",
+            "name": "SK_Sniper🇵🇸",
+            "brawler": {
+              "id": 16000037,
+              "name": "SPROUT",
+              "power": 7,
+              "trophies": 91
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 8780,
+              "healing": 4269,
+              "damageTaken": 5218,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2JQ8YRGYGU",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000103,
+              "name": "NAJIA",
+              "power": 6,
+              "trophies": 58
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 2274,
+              "healing": 1326,
+              "damageTaken": 5878,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2YQJQJQP9V",
+            "name": "kevin",
+            "brawler": {
+              "id": 16000002,
+              "name": "BULL",
+              "power": 7,
+              "trophies": 65
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 4224,
+              "healing": 1040,
+              "damageTaken": 17040,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2CULU9VC8Q",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000036,
+              "name": "NANI",
+              "power": 5,
+              "trophies": 46
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 8960,
+              "healing": 0,
+              "damageTaken": 7000,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261204T125840.000Z",
+    "event": {
+      "id": 15001270,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Bustling Business"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 26,
+      "trophyChange": 14,
+      "starPlayer": {
+        "tag": "#2C0QL022CY",
+        "name": "SK_Sniper🇵🇸",
+        "brawler": {
+          "id": 16000037,
+          "name": "SPROUT",
+          "power": 7,
+          "trophies": 108
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2C0QL022CY",
+            "name": "SK_Sniper🇵🇸",
+            "brawler": {
+              "id": 16000037,
+              "name": "SPROUT",
+              "power": 7,
+              "trophies": 108
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 9034,
+              "healing": 3399,
+              "damageTaken": 3399,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000053,
+              "name": "LOLA",
+              "power": 5,
+              "trophies": 55
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 4808,
+              "healing": 0,
+              "damageTaken": 5600,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2JVCJCLR9U",
+            "name": "Evilkiller",
+            "brawler": {
+              "id": 16000094,
+              "name": "KAZE",
+              "power": 8,
+              "trophies": 60
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 12977,
+              "healing": 0,
+              "damageTaken": 10618,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#22L9PRQYL9",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000046,
+              "name": "BELLE",
+              "power": 7,
+              "trophies": 81
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 9221,
+              "healing": 0,
+              "damageTaken": 9280,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2RCURY90PR",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000060,
+              "name": "SAM",
+              "power": 6,
+              "trophies": 63
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 7246,
+              "healing": 1111,
+              "damageTaken": 7939,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2988J8PL9Y",
+            "name": "tg bladebots_bs",
+            "brawler": {
+              "id": 16000098,
+              "name": "ZIGGY",
+              "power": 6,
+              "trophies": 63
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 3150,
+              "healing": 0,
+              "damageTaken": 9600,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261204T125927.000Z",
+    "event": {
+      "id": 15001270,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Bustling Business"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 21,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#2JVCJCLR9U",
+        "name": "Evilkiller",
+        "brawler": {
+          "id": 16000094,
+          "name": "KAZE",
+          "power": 8,
+          "trophies": 70
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2C0QL022CY",
+            "name": "SK_Sniper🇵🇸",
+            "brawler": {
+              "id": 16000037,
+              "name": "SPROUT",
+              "power": 7,
+              "trophies": 126
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 5280,
+              "healing": 1330,
+              "damageTaken": 6120,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2JVCJCLR9U",
+            "name": "Evilkiller",
+            "brawler": {
+              "id": 16000094,
+              "name": "KAZE",
+              "power": 8,
+              "trophies": 70
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 11094,
+              "healing": 0,
+              "damageTaken": 13034,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000053,
+              "name": "LOLA",
+              "power": 5,
+              "trophies": 69
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 7665,
+              "healing": 0,
+              "damageTaken": 864,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2LL2R8LUYP",
+            "name": "Priyanshu",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 5,
+              "trophies": 100
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 3332,
+              "healing": 0,
+              "damageTaken": 5460,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2U9YCL2VCQ",
+            "name": "FEDE. CHACA",
+            "brawler": {
+              "id": 16000073,
+              "name": "CHUCK",
+              "power": 7,
+              "trophies": 74
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 6048,
+              "healing": 0,
+              "damageTaken": 11917,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2JJVPV220R",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 7,
+              "trophies": 98
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 10638,
+              "healing": 0,
+              "damageTaken": 6662,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
