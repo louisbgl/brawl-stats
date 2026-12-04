@@ -822778,5 +822778,479 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261204T183943.000Z",
+    "event": {
+      "id": 15001386,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "On the Lookout"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 107,
+      "trophyChange": -3,
+      "starPlayer": {
+        "tag": "#2LL009URLR",
+        "name": "Brawler",
+        "brawler": {
+          "id": 16000027,
+          "name": "8-BIT",
+          "power": 10,
+          "trophies": 623
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 674
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 35768,
+              "healing": 6656,
+              "damageTaken": 12256,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 52092
+              }
+            }
+          },
+          {
+            "tag": "#JGL0Q0JQU",
+            "name": "zer0_bot",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 11,
+              "trophies": 705
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 21450,
+              "healing": 13177,
+              "damageTaken": 38542,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 11520
+              }
+            }
+          },
+          {
+            "tag": "#2Y22RPC8VG",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000056,
+              "name": "EVE",
+              "power": 10,
+              "trophies": 729
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 45754,
+              "healing": 7103,
+              "damageTaken": 27413,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 12692
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2UPG8LUU8R",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000002,
+              "name": "BULL",
+              "power": 11,
+              "trophies": 617
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 10760,
+              "healing": 13200,
+              "damageTaken": 33200,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 21120
+              }
+            }
+          },
+          {
+            "tag": "#2Q8YR8UVPP",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 10,
+              "trophies": 689
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 39807,
+              "healing": 13052,
+              "damageTaken": 54852,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 3192
+              }
+            }
+          },
+          {
+            "tag": "#2LL009URLR",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 10,
+              "trophies": 623
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 27644,
+              "healing": 3600,
+              "damageTaken": 14920,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 55688
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261204T184059.000Z",
+    "event": {
+      "id": 15001386,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "On the Lookout"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 51,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#YG8ULJVJR",
+        "name": "aybars-barlas",
+        "brawler": {
+          "id": 16000004,
+          "name": "RICO",
+          "power": 11,
+          "trophies": 889
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2RUR2UQ8JY",
+            "name": "Dino",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 907
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 32481,
+              "healing": 2368,
+              "damageTaken": 23168,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 19040
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 671
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 27731,
+              "healing": 5096,
+              "damageTaken": 14680,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 16236
+              }
+            }
+          },
+          {
+            "tag": "#YG8ULJVJR",
+            "name": "aybars-barlas",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 889
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 20260,
+              "healing": 4460,
+              "damageTaken": 5980,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 44724
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2VY02JY0R2",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 839
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 10801,
+              "healing": 0,
+              "damageTaken": 28200,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 3600
+              }
+            }
+          },
+          {
+            "tag": "#2JQVJ8PULY",
+            "name": "ステイゴールド",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 856
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 8027,
+              "healing": 12680,
+              "damageTaken": 28400,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 4788
+              }
+            }
+          },
+          {
+            "tag": "#2G2QVCLGYR",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": 11,
+              "trophies": 803
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 25000,
+              "healing": 1872,
+              "damageTaken": 23872,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261204T184249.000Z",
+    "event": {
+      "id": 15001386,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "On the Lookout"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 82,
+      "trophyChange": -3,
+      "starPlayer": {
+        "tag": "#RPUUP0GU",
+        "name": "DJIBO",
+        "brawler": {
+          "id": 16000007,
+          "name": "JESSIE",
+          "power": 11,
+          "trophies": 451
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#9Y8J8YRCV",
+            "name": "𑣲𝐊𝐚𝐚𝐧🍁",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 1737
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 17250,
+              "healing": 0,
+              "damageTaken": 28000,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 22416
+              }
+            }
+          },
+          {
+            "tag": "#GGVGYCPJG",
+            "name": "AQM|♤Pịddư♧",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 831
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 18864,
+              "healing": 4064,
+              "damageTaken": 26754,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 22469
+              }
+            }
+          },
+          {
+            "tag": "#RPUUP0GU",
+            "name": "DJIBO",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 451
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 2,
+              "damageDealt": 74838,
+              "healing": 8580,
+              "damageTaken": 22946,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 35115
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2RUR2UQ8JY",
+            "name": "Dino",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 917
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 5,
+              "damageDealt": 28440,
+              "healing": 2028,
+              "damageTaken": 54028,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 681
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 25216,
+              "healing": 2184,
+              "damageTaken": 24584,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#YG8ULJVJR",
+            "name": "aybars-barlas",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 899
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 24044,
+              "healing": 2340,
+              "damageTaken": 32340,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 4800
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
