@@ -826533,5 +826533,953 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261205T170138.000Z",
+    "event": {
+      "id": 15000082,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Layer Cake"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 64,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#2VJ2C9L0V0",
+        "name": "СПИДРАН 500К",
+        "brawler": {
+          "id": 16000065,
+          "name": "MANDY",
+          "power": 11,
+          "trophies": 2006
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#VC9R9GQU9",
+            "name": "UX247",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 1252
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 29839,
+              "healing": 19479,
+              "damageTaken": 26040,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 8
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000089,
+              "name": "MEEPLE",
+              "power": 11,
+              "trophies": 424
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 32666,
+              "healing": 8274,
+              "damageTaken": 10187,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 3
+              }
+            }
+          },
+          {
+            "tag": "#2VJ2C9L0V0",
+            "name": "СПИДРАН 500К",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 2006
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 32834,
+              "healing": 2520,
+              "damageTaken": 17418,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 9
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#U9UQYRVUJ",
+            "name": "Nyx",
+            "brawler": {
+              "id": 16000089,
+              "name": "MEEPLE",
+              "power": 11,
+              "trophies": 518
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 20916,
+              "healing": 5751,
+              "damageTaken": 25655,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2YQUYRQ",
+            "name": "𝖡𝙧𝙞𝘢𝙣𒉭",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 10,
+              "trophies": 461
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 21659,
+              "healing": 16128,
+              "damageTaken": 39878,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#GLVJJUQR0",
+            "name": "sono un bot",
+            "brawler": {
+              "id": 16000104,
+              "name": "DAMIAN",
+              "power": 10,
+              "trophies": 343
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 11070,
+              "healing": 12380,
+              "damageTaken": 29806,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 8
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261205T170318.000Z",
+    "event": {
+      "id": 15000082,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Layer Cake"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 68,
+      "trophyChange": 11,
+      "starPlayer": {
+        "tag": "#2VJ2C9L0V0",
+        "name": "СПИДРАН 500К",
+        "brawler": {
+          "id": 16000065,
+          "name": "MANDY",
+          "power": 11,
+          "trophies": 2014
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2VJ2C9L0V0",
+            "name": "СПИДРАН 500К",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 2014
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 35232,
+              "healing": 3235,
+              "damageTaken": 16002,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 11
+              }
+            }
+          },
+          {
+            "tag": "#VC9R9GQU9",
+            "name": "UX247",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 1263
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 30410,
+              "healing": 21045,
+              "damageTaken": 13022,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 8
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000089,
+              "name": "MEEPLE",
+              "power": 11,
+              "trophies": 434
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 35880,
+              "healing": 7382,
+              "damageTaken": 19982,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#YVCC0YPJ9",
+            "name": "ilovetobi228",
+            "brawler": {
+              "id": 16000042,
+              "name": "BYRON",
+              "power": 10,
+              "trophies": 789
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 24596,
+              "healing": 11794,
+              "damageTaken": 23612,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          },
+          {
+            "tag": "#9GULJ98U",
+            "name": "samuRai4ik",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": 10,
+              "trophies": 282
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 10566,
+              "healing": 5786,
+              "damageTaken": 29240,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2RG8LQ208J",
+            "name": "#OTHERGUY",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 775
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 13844,
+              "healing": 11704,
+              "damageTaken": 48670,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261205T170442.000Z",
+    "event": {
+      "id": 15000082,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Layer Cake"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 55,
+      "trophyChange": 12,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000089,
+          "name": "MEEPLE",
+          "power": 11,
+          "trophies": 445
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#222LJJVL9",
+            "name": "derktisserpet",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 903
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 12229,
+              "healing": 0,
+              "damageTaken": 21900,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 10
+              }
+            }
+          },
+          {
+            "tag": "#2R80LPVP99",
+            "name": "Louxz",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": 10,
+              "trophies": 489
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 26249,
+              "healing": 0,
+              "damageTaken": 20520,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          },
+          {
+            "tag": "#2QUQRYUC2Q",
+            "name": "🔥SEDA🔥",
+            "brawler": {
+              "id": 16000086,
+              "name": "SHADE",
+              "power": 10,
+              "trophies": 516
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 0,
+              "healing": 2517,
+              "damageTaken": 21897,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2VJ2C9L0V0",
+            "name": "СПИДРАН 500К",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 2022
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 17280,
+              "healing": 1560,
+              "damageTaken": 13560,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 6
+              }
+            }
+          },
+          {
+            "tag": "#VC9R9GQU9",
+            "name": "UX247",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 1275
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 25253,
+              "healing": 3742,
+              "damageTaken": 9300,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000089,
+              "name": "MEEPLE",
+              "power": 11,
+              "trophies": 445
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 21784,
+              "healing": 7576,
+              "damageTaken": 15618,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 10
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261205T170623.000Z",
+    "event": {
+      "id": 15000082,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Layer Cake"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 76,
+      "trophyChange": 13,
+      "starPlayer": {
+        "tag": "#GLCP0JC98",
+        "name": "❖𝐺aͥmeͣrͫˢᵃⁿˢ❖",
+        "brawler": {
+          "id": 16000111,
+          "name": "THUNDER FROGS",
+          "power": 11,
+          "trophies": 560
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#YV2JPC2U0",
+            "name": "иришка чикипики",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 1482
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 7732,
+              "healing": 7332,
+              "damageTaken": 24132,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 3
+              }
+            }
+          },
+          {
+            "tag": "#GLCP0JC98",
+            "name": "❖𝐺aͥmeͣrͫˢᵃⁿˢ❖",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 560
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 27912,
+              "healing": 11430,
+              "damageTaken": 25430,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 11
+              }
+            }
+          },
+          {
+            "tag": "#208GCVGGVU",
+            "name": "A$AP Dirk",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 11,
+              "trophies": 931
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 34060,
+              "healing": 8080,
+              "damageTaken": 25832,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 4
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2VJ2C9L0V0",
+            "name": "СПИДРАН 500К",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 2030
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 26794,
+              "healing": 2200,
+              "damageTaken": 20200,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          },
+          {
+            "tag": "#VC9R9GQU9",
+            "name": "UX247",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 1288
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 29520,
+              "healing": 11864,
+              "damageTaken": 18864,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 8
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000089,
+              "name": "MEEPLE",
+              "power": 11,
+              "trophies": 457
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 19080,
+              "healing": 17440,
+              "damageTaken": 30640,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 7
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261205T170825.000Z",
+    "event": {
+      "id": 15000082,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Layer Cake"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 99,
+      "trophyChange": 14,
+      "starPlayer": {
+        "tag": "#2VJ2C9L0V0",
+        "name": "СПИДРАН 500К",
+        "brawler": {
+          "id": 16000065,
+          "name": "MANDY",
+          "power": 11,
+          "trophies": 2038
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2VJ2C9L0V0",
+            "name": "СПИДРАН 500К",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 2038
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 24744,
+              "healing": 11380,
+              "damageTaken": 21240,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 10
+              }
+            }
+          },
+          {
+            "tag": "#VC9R9GQU9",
+            "name": "UX247",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 1302
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 45093,
+              "healing": 22628,
+              "damageTaken": 25688,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 6
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000089,
+              "name": "MEEPLE",
+              "power": 11,
+              "trophies": 470
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 24752,
+              "healing": 12952,
+              "damageTaken": 28452,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 4
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#LRRJV28J2",
+            "name": "wiesia",
+            "brawler": {
+              "id": 16000042,
+              "name": "BYRON",
+              "power": 9,
+              "trophies": 745
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 8136,
+              "healing": 14746,
+              "damageTaken": 31746,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#2LUQ22LYP0",
+            "name": "Xingo64",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 623
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 40260,
+              "healing": 7902,
+              "damageTaken": 12702,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          },
+          {
+            "tag": "#RRUUG0YY",
+            "name": "Skrzat",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 428
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 26984,
+              "healing": 20773,
+              "damageTaken": 50141,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 3
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261205T171034.000Z",
+    "event": {
+      "id": 15000082,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Layer Cake"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 102,
+      "trophyChange": -2,
+      "starPlayer": {
+        "tag": "#2VLG992P",
+        "name": "FaisLeChat🐱🐱",
+        "brawler": {
+          "id": 16000038,
+          "name": "SURGE",
+          "power": 11,
+          "trophies": 1643
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2VJ2C9L0V0",
+            "name": "СПИДРАН 500К",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 2046
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 39096,
+              "healing": 3580,
+              "damageTaken": 33580,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          },
+          {
+            "tag": "#VC9R9GQU9",
+            "name": "UX247",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 1317
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 34696,
+              "healing": 17150,
+              "damageTaken": 27020,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000089,
+              "name": "MEEPLE",
+              "power": 11,
+              "trophies": 484
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 27165,
+              "healing": 17234,
+              "damageTaken": 23834,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 9
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2UPQUVLVVQ",
+            "name": "sha_lava67",
+            "brawler": {
+              "id": 16000014,
+              "name": "BO",
+              "power": 11,
+              "trophies": 577
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 21560,
+              "healing": 16768,
+              "damageTaken": 41368,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#JJP88889V",
+            "name": "диджей",
+            "brawler": {
+              "id": 16000077,
+              "name": "LARRY & LAWRIE",
+              "power": 11,
+              "trophies": 1350
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 27080,
+              "healing": 7800,
+              "damageTaken": 28695,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 10
+              }
+            }
+          },
+          {
+            "tag": "#2VLG992P",
+            "name": "FaisLeChat🐱🐱",
+            "brawler": {
+              "id": 16000038,
+              "name": "SURGE",
+              "power": 11,
+              "trophies": 1643
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 35794,
+              "healing": 19734,
+              "damageTaken": 30894,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 8
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
