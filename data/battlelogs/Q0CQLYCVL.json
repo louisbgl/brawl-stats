@@ -826059,5 +826059,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261205T153131.000Z",
+    "event": {
+      "id": 15001330,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "In Demand"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 161,
+      "trophyChange": 11,
+      "starPlayer": {
+        "tag": "#2QJ8RU0UV9",
+        "name": "palatun pro",
+        "brawler": {
+          "id": 16000050,
+          "name": "GRIFF",
+          "power": 11,
+          "trophies": 1629
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2ULJPJQRJ9",
+            "name": "İMPARATOR ❤️",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 1199
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 7,
+              "damageDealt": 35764,
+              "healing": 10440,
+              "damageTaken": 67159,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#PGQQL90JU",
+            "name": "PM|💦❄",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 11,
+              "trophies": 792
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 4,
+              "damageDealt": 47562,
+              "healing": 17237,
+              "damageTaken": 50473,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2G8UJQVRU8",
+            "name": "SR|Excellion",
+            "brawler": {
+              "id": 16000041,
+              "name": "LOU",
+              "power": 11,
+              "trophies": 1217
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 55348,
+              "healing": 10966,
+              "damageTaken": 44258,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000089,
+              "name": "MEEPLE",
+              "power": 11,
+              "trophies": 403
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 59812,
+              "healing": 13272,
+              "damageTaken": 33072,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2QJ8RU0UV9",
+            "name": "palatun pro",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 1629
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 46220,
+              "healing": 15060,
+              "damageTaken": 35200,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2RJ090GQYU",
+            "name": "🇫🇷 | K🪩MIX",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 11,
+              "trophies": 1572
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 5,
+              "damageDealt": 55858,
+              "healing": 24736,
+              "damageTaken": 70402,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
