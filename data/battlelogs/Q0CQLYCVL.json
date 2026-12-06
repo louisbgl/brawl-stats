@@ -835533,5 +835533,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261206T162658.000Z",
+    "event": {
+      "id": 15001383,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Sunken harbor"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 84,
+      "trophyChange": -2,
+      "starPlayer": {
+        "tag": "#8QGYUCC2U",
+        "name": "le madara du 54",
+        "brawler": {
+          "id": 16000072,
+          "name": "PEARL",
+          "power": 11,
+          "trophies": 1156
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2CP828U9JR",
+            "name": "Gag",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1782
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 33222,
+              "healing": 12629,
+              "damageTaken": 34561,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 44
+              }
+            }
+          },
+          {
+            "tag": "#YGG0J0L2",
+            "name": "Sykes",
+            "brawler": {
+              "id": 16000014,
+              "name": "BO",
+              "power": 11,
+              "trophies": 546
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 38411,
+              "healing": 0,
+              "damageTaken": 22800,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 27
+              }
+            }
+          },
+          {
+            "tag": "#8QGYUCC2U",
+            "name": "le madara du 54",
+            "brawler": {
+              "id": 16000072,
+              "name": "PEARL",
+              "power": 11,
+              "trophies": 1156
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 45832,
+              "healing": 7790,
+              "damageTaken": 41475,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 20
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#PJQPCU802",
+            "name": "possessed",
+            "brawler": {
+              "id": 16000094,
+              "name": "KAZE",
+              "power": 11,
+              "trophies": 491
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 31631,
+              "healing": 399,
+              "damageTaken": 41399,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 25
+              }
+            }
+          },
+          {
+            "tag": "#2YGV8R9PY",
+            "name": "@mstrbs_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 578
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 5,
+              "damageDealt": 28940,
+              "healing": 1066,
+              "damageTaken": 42066,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 8
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000057,
+              "name": "JANET",
+              "power": 11,
+              "trophies": 449
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 5,
+              "damageDealt": 38265,
+              "healing": 0,
+              "damageTaken": 34000,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 16
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
