@@ -837017,5 +837017,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261207T102839.000Z",
+    "event": {
+      "id": 15001054,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Match 1123581321"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 67,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#2C9PGR9UUV",
+        "name": "FUT|⚡İMPARATOR⚡",
+        "brawler": {
+          "id": 16000030,
+          "name": "EMZ",
+          "power": 10,
+          "trophies": 366
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#RYVYY9VRG",
+            "name": "xmedsq",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 10,
+              "trophies": 362
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 19100,
+              "healing": 5034,
+              "damageTaken": 19244,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000057,
+              "name": "JANET",
+              "power": 11,
+              "trophies": 453
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 3,
+              "damageDealt": 35550,
+              "healing": 3368,
+              "damageTaken": 23768,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2C9PGR9UUV",
+            "name": "FUT|⚡İMPARATOR⚡",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 10,
+              "trophies": 366
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 1,
+              "damageDealt": 39877,
+              "healing": 6741,
+              "damageTaken": 21201,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GCJCUCPVC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 10,
+              "trophies": 483
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 25211,
+              "healing": 0,
+              "damageTaken": 25099,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2CQQQ2U2Y9",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 438
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 24240,
+              "healing": 780,
+              "damageTaken": 30188,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2UP9LYVPLQ",
+            "name": "kswigg",
+            "brawler": {
+              "id": 16000024,
+              "name": "ROSA",
+              "power": 11,
+              "trophies": 457
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 14762,
+              "healing": 6840,
+              "damageTaken": 39240,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
