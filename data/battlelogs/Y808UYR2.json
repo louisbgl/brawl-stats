@@ -207795,5 +207795,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261207T175346.000Z",
+    "event": {
+      "id": 15001323,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Triple Threat"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 194,
+      "trophyChange": -12,
+      "starPlayer": {
+        "tag": "#Q9GPV08UL",
+        "name": "Amine_bmr0",
+        "brawler": {
+          "id": 16000013,
+          "name": "POCO",
+          "power": 11,
+          "trophies": 1090
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#R0YQ0999R",
+            "name": "glouton",
+            "brawler": {
+              "id": 16000012,
+              "name": "CROW",
+              "power": 11,
+              "trophies": 1132
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 3,
+              "damageDealt": 114864,
+              "healing": 38435,
+              "damageTaken": 69713
+            }
+          },
+          {
+            "tag": "#29PUQU8QU",
+            "name": "Elektro YT",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 1305
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 304404,
+              "healing": 40705,
+              "damageTaken": 65332
+            }
+          },
+          {
+            "tag": "#Q9GPV08UL",
+            "name": "Amine_bmr0",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 1090
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 2,
+              "damageDealt": 287906,
+              "healing": 82069,
+              "damageTaken": 110669
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#9RGRY2RVL",
+            "name": "волшебник",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 1345
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 5,
+              "damageDealt": 215667,
+              "healing": 55263,
+              "damageTaken": 108623
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1875
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 149429,
+              "healing": 20305,
+              "damageTaken": 83895
+            }
+          },
+          {
+            "tag": "#2QQQQJCV9V",
+            "name": "🤡",
+            "brawler": {
+              "id": 16000014,
+              "name": "BO",
+              "power": 11,
+              "trophies": 1052
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 6,
+              "damageDealt": 222878,
+              "healing": 1833,
+              "damageTaken": 56433
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
