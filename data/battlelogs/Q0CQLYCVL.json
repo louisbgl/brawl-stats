@@ -837491,5 +837491,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261207T124708.000Z",
+    "event": {
+      "id": 15001054,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Match 1123581321"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 179,
+      "trophyChange": 13,
+      "starPlayer": {
+        "tag": "#GQPQ2JLJJ",
+        "name": "Le0nel🇳🇬🇩🇪",
+        "brawler": {
+          "id": 16000107,
+          "name": "NORI",
+          "power": 11,
+          "trophies": 1275
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#22RP8GQC8",
+            "name": "T/\\/kø.🇵🇫",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 11,
+              "trophies": 802
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 7,
+              "damageDealt": 49048,
+              "healing": 11565,
+              "damageTaken": 63365,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000057,
+              "name": "JANET",
+              "power": 11,
+              "trophies": 486
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 6,
+              "damageDealt": 80576,
+              "healing": 9724,
+              "damageTaken": 50524,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2V2RUJVUCP",
+            "name": "zenith7",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 7,
+              "trophies": 480
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 6,
+              "damageDealt": 24200,
+              "healing": 19552,
+              "damageTaken": 58912,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#GQPQ2JLJJ",
+            "name": "Le0nel🇳🇬🇩🇪",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 1275
+            },
+            "stats": {
+              "kills": 13,
+              "deaths": 7,
+              "damageDealt": 80817,
+              "healing": 11000,
+              "damageTaken": 63200,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2PGQC02RL",
+            "name": "神 | Cls_Føxy",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 11,
+              "trophies": 1290
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 6,
+              "damageDealt": 37036,
+              "healing": 10482,
+              "damageTaken": 51682,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2UV9Y0PRCG",
+            "name": "𝒦𝒾𝓀𝓂|Gwada",
+            "brawler": {
+              "id": 16000084,
+              "name": "MOE",
+              "power": 9,
+              "trophies": 321
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 54948,
+              "healing": 19682,
+              "damageTaken": 38942,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
