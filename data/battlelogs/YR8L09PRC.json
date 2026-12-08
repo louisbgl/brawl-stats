@@ -577863,5 +577863,321 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261208T123326.000Z",
+    "event": {
+      "id": 15000144,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Sunny Soccer"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 61,
+      "trophyChange": 11,
+      "starPlayer": {
+        "tag": "#2RUQV8P2C",
+        "name": "Eline_mr",
+        "brawler": {
+          "id": 16000010,
+          "name": "EL PRIMO",
+          "power": 11,
+          "trophies": 775
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LJG0CCYCG",
+            "name": "🔥Søtos🔥",
+            "brawler": {
+              "id": 16000058,
+              "name": "BONNIE",
+              "power": 11,
+              "trophies": 1267
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 39945,
+              "healing": 2488,
+              "damageTaken": 23630,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2RUQV8P2C",
+            "name": "Eline_mr",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 11,
+              "trophies": 775
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 17413,
+              "healing": 3070,
+              "damageTaken": 33298,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 859
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 28764,
+              "healing": 37415,
+              "damageTaken": 18984,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2RQRLGQRCR",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 969
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 11960,
+              "healing": 5642,
+              "damageTaken": 21882,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2Q2U299JU8",
+            "name": "@BSRE1",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 9,
+              "trophies": 943
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 12312,
+              "healing": 16503,
+              "damageTaken": 34463,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2GVPLJG8QP",
+            "name": "gg/tsmod",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 987
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 51640,
+              "healing": 17458,
+              "damageTaken": 29777,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261208T124439.000Z",
+    "event": {
+      "id": 15000144,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Sunny Soccer"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 36,
+      "trophyChange": 17,
+      "starPlayer": {
+        "tag": "#2G29PU2JL",
+        "name": "TDK | HYODOU",
+        "brawler": {
+          "id": 16000026,
+          "name": "BIBI",
+          "power": 9,
+          "trophies": 576
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 870
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 13700,
+              "healing": 7688,
+              "damageTaken": 3344,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2G29PU2JL",
+            "name": "TDK | HYODOU",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 9,
+              "trophies": 576
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 22654,
+              "healing": 5122,
+              "damageTaken": 7690,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2C2YGRR0V",
+            "name": "爪𝔞รｲ𝖊ɼ|☾⋆",
+            "brawler": {
+              "id": 16000035,
+              "name": "GALE",
+              "power": 11,
+              "trophies": 778
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 17980,
+              "healing": 1020,
+              "damageTaken": 3420,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GR8YGCLV8",
+            "name": "авпллмдпдпжпзжа",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 10,
+              "trophies": 765
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 12870,
+              "healing": 0,
+              "damageTaken": 11780,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2QP88LUGUQ",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 11,
+              "trophies": 697
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 0,
+              "healing": 0,
+              "damageTaken": 26000,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2G8UUQ8PU2",
+            "name": "dsc.gg/talemod",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 695
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 1584,
+              "healing": 154,
+              "damageTaken": 16554,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
