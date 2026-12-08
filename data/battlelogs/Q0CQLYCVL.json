@@ -855756,5 +855756,910 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261208T181340.000Z",
+    "event": {
+      "id": 15000019,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "Safe Zone"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "soloRanked",
+      "result": "defeat",
+      "duration": 145,
+      "starPlayer": {
+        "tag": "#2RGQ0R28V",
+        "name": "Ro|𝙑𝙪𝙡o̸𝙚✿︎",
+        "brawler": {
+          "id": 16000003,
+          "name": "BROCK",
+          "power": 11,
+          "trophies": 12
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2RGQ0R28V",
+            "name": "Ro|𝙑𝙪𝙡o̸𝙚✿︎",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000040,
+              "name": "AMBER"
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 3,
+              "damageDealt": 52634,
+              "healing": 11300,
+              "damageTaken": 39720,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 66700
+              }
+            }
+          },
+          {
+            "tag": "#Y8LCGLG0U",
+            "name": "RO|Cătă†>",
+            "brawler": {
+              "id": 16000042,
+              "name": "BYRON",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000073,
+              "name": "CHUCK"
+            },
+            "stats": {
+              "kills": 11,
+              "deaths": 4,
+              "damageDealt": 51666,
+              "healing": 29391,
+              "damageTaken": 32529,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 1520
+              }
+            }
+          },
+          {
+            "tag": "#RUJLYY98G",
+            "name": "Jedi master",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000075,
+              "name": "MICO"
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 6,
+              "damageDealt": 33325,
+              "healing": 7226,
+              "damageTaken": 64826,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 11780
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#LUUJ8J0",
+            "name": "BOTM Royal King",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000001,
+              "name": "COLT"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 8,
+              "damageDealt": 61835,
+              "healing": 6435,
+              "damageTaken": 59235,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 24886
+              }
+            }
+          },
+          {
+            "tag": "#898GU282U",
+            "name": "josky",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000026,
+              "name": "BIBI"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 6,
+              "damageDealt": 36318,
+              "healing": 7020,
+              "damageTaken": 43020,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 14852
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 4,
+              "damageDealt": 38922,
+              "healing": 7152,
+              "damageTaken": 35370,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 20850
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261208T181739.000Z",
+    "event": {
+      "id": 15000083,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Dry Season"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "soloRanked",
+      "result": "victory",
+      "duration": 112,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000075,
+          "name": "MICO",
+          "power": 11,
+          "trophies": 12
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2GYUR9GR0",
+            "name": "shef13",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000054,
+              "name": "FANG"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 22483,
+              "healing": 1248,
+              "damageTaken": 15648,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 6
+              }
+            }
+          },
+          {
+            "tag": "#9VL8VC0J0",
+            "name": "[ZOV]Україна",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 48290,
+              "healing": 5572,
+              "damageTaken": 17572,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 7
+              }
+            }
+          },
+          {
+            "tag": "#JRCPC8GY",
+            "name": "Fenix",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000004,
+              "name": "RICO"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 32894,
+              "healing": 2340,
+              "damageTaken": 16525,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 6
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#PCYQP920Q",
+            "name": "killer L4",
+            "brawler": {
+              "id": 16000099,
+              "name": "PIERCE",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 3495,
+              "healing": 14783,
+              "damageTaken": 31331,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#80209PUCC9",
+            "name": "pioupioulover",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000107,
+              "name": "NORI"
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 22956,
+              "healing": 8898,
+              "damageTaken": 33698,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 3
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000075,
+              "name": "MICO",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000011,
+              "name": "MORTIS"
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 23294,
+              "healing": 25550,
+              "damageTaken": 38638,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 15
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261208T182023.000Z",
+    "event": {
+      "id": 15000053,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "Hot Potato"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "soloRanked",
+      "result": "defeat",
+      "duration": 99,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000075,
+          "name": "MICO",
+          "power": 11,
+          "trophies": 12
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#JRR2V802",
+            "name": "sonic078",
+            "brawler": {
+              "id": 16000102,
+              "name": "SIRIUS",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 37169,
+              "healing": 3813,
+              "damageTaken": 27535,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 308
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000075,
+              "name": "MICO",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000107,
+              "name": "NORI"
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 23047,
+              "healing": 7060,
+              "damageTaken": 41295,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 59282
+              }
+            }
+          },
+          {
+            "tag": "#PCYQP920Q",
+            "name": "killer L4",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000001,
+              "name": "COLT"
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 3,
+              "damageDealt": 60556,
+              "healing": 4680,
+              "damageTaken": 23838,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2LJ8GVY89",
+            "name": "alex",
+            "brawler": {
+              "id": 16000073,
+              "name": "CHUCK",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000001,
+              "name": "COLT"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 23780,
+              "healing": 1716,
+              "damageTaken": 49934,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 47302
+              }
+            }
+          },
+          {
+            "tag": "#Q8V2LY8GL",
+            "name": "RS/Trooper🌍",
+            "brawler": {
+              "id": 16000072,
+              "name": "PEARL",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000030,
+              "name": "EMZ"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 40587,
+              "healing": 11592,
+              "damageTaken": 36202,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 7340
+              }
+            }
+          },
+          {
+            "tag": "#80Q0GLPVYV",
+            "name": "seri katil",
+            "brawler": {
+              "id": 16000040,
+              "name": "AMBER",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000007,
+              "name": "JESSIE"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 28301,
+              "healing": 7436,
+              "damageTaken": 34636,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 25358
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261208T182353.000Z",
+    "event": {
+      "id": 15000010,
+      "mode": "gemGrab",
+      "modeId": 0,
+      "map": "Gem Fort"
+    },
+    "battle": {
+      "mode": "gemGrab",
+      "type": "soloRanked",
+      "result": "defeat",
+      "duration": 147,
+      "starPlayer": {
+        "tag": "#V9RJCLVJ",
+        "name": "Dutchmeneer",
+        "brawler": {
+          "id": 16000020,
+          "name": "FRANK",
+          "power": 11,
+          "trophies": 12
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000081,
+              "name": "LILY",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000107,
+              "name": "NORI"
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 5,
+              "damageDealt": 49773,
+              "healing": 15608,
+              "damageTaken": 57608,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#9QGJU2PPV",
+            "name": "Sueta",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 64399,
+              "healing": 14460,
+              "damageTaken": 32460,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Q0Y0JJ298",
+            "name": "KSW|Beso",
+            "brawler": {
+              "id": 16000038,
+              "name": "SURGE",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000014,
+              "name": "BO"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 74139,
+              "healing": 8686,
+              "damageTaken": 42676,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 3
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#RV9V8CRGG",
+            "name": "carniceroW",
+            "brawler": {
+              "id": 16000061,
+              "name": "GUS",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000040,
+              "name": "AMBER"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 36980,
+              "healing": 13948,
+              "damageTaken": 47435,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 3
+              }
+            }
+          },
+          {
+            "tag": "#2R0GLULPUV",
+            "name": "Noha le goatb😍",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 3,
+              "damageDealt": 57893,
+              "healing": 20224,
+              "damageTaken": 44964,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#V9RJCLVJ",
+            "name": "Dutchmeneer",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000030,
+              "name": "EMZ"
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 2,
+              "damageDealt": 37871,
+              "healing": 62412,
+              "damageTaken": 95912,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 12
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261208T182745.000Z",
+    "event": {
+      "id": 15000011,
+      "mode": "gemGrab",
+      "modeId": 0,
+      "map": "Undermine"
+    },
+    "battle": {
+      "mode": "gemGrab",
+      "type": "soloRanked",
+      "result": "victory",
+      "duration": 140,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000081,
+          "name": "LILY",
+          "power": 11,
+          "trophies": 12
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2YQ9CC9PY",
+            "name": "bibi._1501",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 74012,
+              "healing": 18586,
+              "damageTaken": 41986,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#PUYUG29VC",
+            "name": "zak",
+            "brawler": {
+              "id": 16000094,
+              "name": "KAZE",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000012,
+              "name": "CROW"
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 23680,
+              "healing": 25744,
+              "damageTaken": 42144,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000081,
+              "name": "LILY",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000106,
+              "name": "BOLT"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 3,
+              "damageDealt": 48488,
+              "healing": 27456,
+              "damageTaken": 54656,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 11
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#QRRJG2RGJ",
+            "name": "MNC | hans",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 9
+            },
+            "bannedBrawler": {
+              "id": 16000034,
+              "name": "JACKY"
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 23529,
+              "healing": 24751,
+              "damageTaken": 46361,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#8CQJ9LVJL",
+            "name": "Loban",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 11
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 3,
+              "damageDealt": 76366,
+              "healing": 34499,
+              "damageTaken": 69229,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#2RLV0VRGLU",
+            "name": "FUT|PRIME",
+            "brawler": {
+              "id": 16000076,
+              "name": "KIT",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000039,
+              "name": "COLETTE"
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 38891,
+              "healing": 14047,
+              "damageTaken": 30590,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 5
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
