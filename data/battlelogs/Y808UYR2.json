@@ -209939,5 +209939,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261208T083103.000Z",
+    "event": {
+      "id": 15001323,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Triple Threat"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 234,
+      "trophyChange": -7,
+      "starPlayer": {
+        "tag": "#2RQJP0VLCC",
+        "name": "—͟͟͞͞𖣘CrAzY𓆩༢",
+        "brawler": {
+          "id": 16000007,
+          "name": "JESSIE",
+          "power": 11,
+          "trophies": 394
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2RQJP0VLCC",
+            "name": "—͟͟͞͞𖣘CrAzY𓆩༢",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 394
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 393222,
+              "healing": 17030,
+              "damageTaken": 34565
+            }
+          },
+          {
+            "tag": "#L8QG8LQRC",
+            "name": "迪克|ℑ𝔞𝔷𝔢𝔨 🥢",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 1015
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 6,
+              "damageDealt": 243706,
+              "healing": 62035,
+              "damageTaken": 166654
+            }
+          },
+          {
+            "tag": "#PPR2YJQ28",
+            "name": "ангелинапро",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 1152
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 208042,
+              "healing": 83673,
+              "damageTaken": 90330
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GURQGG2CQ",
+            "name": "DB|Junior",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 7,
+              "trophies": 210
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 119195,
+              "healing": 18646,
+              "damageTaken": 43846
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000040,
+              "name": "AMBER",
+              "power": 11,
+              "trophies": 1183
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 3,
+              "damageDealt": 418387,
+              "healing": 38437,
+              "damageTaken": 69355
+            }
+          },
+          {
+            "tag": "#2CRQVPQYYG",
+            "name": "...",
+            "brawler": {
+              "id": 16000068,
+              "name": "MAISIE",
+              "power": 10,
+              "trophies": 873
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 270973,
+              "healing": 32956,
+              "damageTaken": 89856
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
