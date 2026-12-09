@@ -104786,5 +104786,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261209T212732.000Z",
+    "event": {
+      "id": 15001380,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Front Tackle"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 33,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#PPYVYGRGV",
+        "name": "spiky",
+        "brawler": {
+          "id": 16000026,
+          "name": "BIBI",
+          "power": 11,
+          "trophies": 60
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#20R8PQ0V8",
+            "name": "BigBabyPux",
+            "brawler": {
+              "id": 16000092,
+              "name": "FINX",
+              "power": 8,
+              "trophies": 79
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 17232,
+              "healing": 0,
+              "damageTaken": 1624,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#CP8UPP29",
+            "name": "TN|Mingue",
+            "brawler": {
+              "id": 16000079,
+              "name": "ANGELO",
+              "power": 6,
+              "trophies": 10
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 6000,
+              "healing": 0,
+              "damageTaken": 1088,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#PPYVYGRGV",
+            "name": "spiky",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 60
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 16030,
+              "healing": 2708,
+              "damageTaken": 5972,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2C8R0L9U80",
+            "name": "너가 못해서 먹힌",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 5,
+              "trophies": 51
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 1624,
+              "healing": 0,
+              "damageTaken": 19040,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2QLYYJ8YR8",
+            "name": "Smartie",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 7,
+              "trophies": 49
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 5440,
+              "healing": 0,
+              "damageTaken": 7680,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#CLL0YYL09",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 6,
+              "trophies": 61
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 1620,
+              "healing": 1442,
+              "damageTaken": 12542,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
