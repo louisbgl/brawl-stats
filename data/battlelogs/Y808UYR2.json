@@ -212663,5 +212663,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261209T141951.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 326,
+      "trophyChange": -12,
+      "starPlayer": {
+        "tag": "#2Q2CUVCC8V",
+        "name": "Князь",
+        "brawler": {
+          "id": 16000019,
+          "name": "PENNY",
+          "power": 11,
+          "trophies": 898
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LVGJP8VQ",
+            "name": "Alf",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 1923
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 540247,
+              "healing": 46469,
+              "damageTaken": 76039
+            }
+          },
+          {
+            "tag": "#28UR8YLQ29",
+            "name": "Нура",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1199
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 3,
+              "damageDealt": 395789,
+              "healing": 96015,
+              "damageTaken": 135865
+            }
+          },
+          {
+            "tag": "#2Q2CUVCC8V",
+            "name": "Князь",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 898
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 3,
+              "damageDealt": 560511,
+              "healing": 39351,
+              "damageTaken": 81549
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 2012
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 7,
+              "damageDealt": 238305,
+              "healing": 72687,
+              "damageTaken": 160537
+            }
+          },
+          {
+            "tag": "#9JUPYPYRR",
+            "name": "РАС ПИД РАС",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 2108
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 686864,
+              "healing": 56221,
+              "damageTaken": 87021
+            }
+          },
+          {
+            "tag": "#288UGLLYR8",
+            "name": "tedko",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 1003
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 7,
+              "damageDealt": 406677,
+              "healing": 35957,
+              "damageTaken": 103957
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
