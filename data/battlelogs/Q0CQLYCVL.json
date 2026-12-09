@@ -865001,5 +865001,186 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261209T003028.000Z",
+    "event": {
+      "id": 15000022,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Hideout"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "soloRanked",
+      "result": "victory",
+      "duration": 97,
+      "starPlayer": {
+        "tag": "#8VJURPP2C",
+        "name": "•••Khrystal•••",
+        "brawler": {
+          "id": 16000015,
+          "name": "PIPER",
+          "power": 11,
+          "trophies": 13
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2VGQ8L9CJG",
+            "name": "jawhar",
+            "brawler": {
+              "id": 16000032,
+              "name": "MAX",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000022,
+              "name": "TICK"
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 7996,
+              "healing": 12000,
+              "damageTaken": 40000,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2RC80Q2GVL",
+            "name": "keton",
+            "brawler": {
+              "id": 16000047,
+              "name": "SQUEAK",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 52478,
+              "healing": 12880,
+              "damageTaken": 28080,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 8
+              }
+            }
+          },
+          {
+            "tag": "#YULPYULRP",
+            "name": "пчелиная пятка",
+            "brawler": {
+              "id": 16000029,
+              "name": "BEA",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000065,
+              "name": "MANDY"
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 9680,
+              "healing": 7364,
+              "damageTaken": 24164,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#8VJURPP2C",
+            "name": "•••Khrystal•••",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000050,
+              "name": "GRIFF"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 30289,
+              "healing": 11208,
+              "damageTaken": 14462,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 11
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000064,
+              "name": "GRAY",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000083,
+              "name": "CLANCY"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 26639,
+              "healing": 9860,
+              "damageTaken": 27852,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 9
+              }
+            }
+          },
+          {
+            "tag": "#8980QPQQ0",
+            "name": "YUNO BABA PRO",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000086,
+              "name": "SHADE"
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 35316,
+              "healing": 13048,
+              "damageTaken": 27840,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 2
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
