@@ -212797,5 +212797,138 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261209T195852.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 209,
+      "starPlayer": {
+        "tag": "#PC9Q2P0VV",
+        "name": "_Kfjatekk_",
+        "brawler": {
+          "id": 16000027,
+          "name": "8-BIT",
+          "power": 11,
+          "trophies": 1616
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#PC9Q2P0VV",
+            "name": "_Kfjatekk_",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 1616
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 216870,
+              "healing": 34604,
+              "damageTaken": 54134
+            }
+          },
+          {
+            "tag": "#2CLYQPQ98J",
+            "name": "𝚠𝚊𝚜𝚜𝚞𝚙",
+            "brawler": {
+              "id": 16000071,
+              "name": "DOUG",
+              "power": 11,
+              "trophies": 225
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 2,
+              "damageDealt": 292510,
+              "healing": 87364,
+              "damageTaken": 210508
+            }
+          },
+          {
+            "tag": "#L9JRYJURY",
+            "name": "GEILER",
+            "brawler": {
+              "id": 16000077,
+              "name": "LARRY & LAWRIE",
+              "power": 11,
+              "trophies": 947
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 386268,
+              "healing": 35427,
+              "damageTaken": 41284
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 2000
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 7,
+              "damageDealt": 151113,
+              "healing": 13639,
+              "damageTaken": 89101
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 11,
+              "trophies": 1017
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 188178,
+              "healing": 46955,
+              "damageTaken": 81241
+            }
+          },
+          {
+            "tag": "#2CYPL0G0J0",
+            "name": "#HUN Bad Girl",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 1626
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 308284,
+              "healing": 23508,
+              "damageTaken": 67498
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
