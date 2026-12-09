@@ -211815,5 +211815,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261209T132951.000Z",
+    "event": {
+      "id": 15001362,
+      "mode": "searchAndDestroy",
+      "modeId": 85,
+      "map": "Search & Destroy"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 81,
+      "trophyChange": 8,
+      "starPlayer": {
+        "tag": "#2CQ0YP9J2R",
+        "name": "Brawler",
+        "brawler": {
+          "id": 16000004,
+          "name": "RICO",
+          "power": 11,
+          "trophies": 1329
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 2014
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 28952,
+              "healing": 624,
+              "damageTaken": 23304
+            }
+          },
+          {
+            "tag": "#YUQRG9UCC",
+            "name": "бабаджи",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 992
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 10500,
+              "healing": 3174,
+              "damageTaken": 9774
+            }
+          },
+          {
+            "tag": "#2QVR000LUP",
+            "name": "Say{ReX}🔥",
+            "brawler": {
+              "id": 16000067,
+              "name": "WILLOW",
+              "power": 11,
+              "trophies": 1063
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 38549,
+              "healing": 4680,
+              "damageTaken": 21572
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#UL8P0LUR8",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 1328
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 12724,
+              "healing": 13800,
+              "damageTaken": 26670
+            }
+          },
+          {
+            "tag": "#UG29YGCCJ",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 1329
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 10300,
+              "healing": 25352,
+              "damageTaken": 29352
+            }
+          },
+          {
+            "tag": "#2CQ0YP9J2R",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 1329
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 32202,
+              "healing": 4700,
+              "damageTaken": 22555
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
