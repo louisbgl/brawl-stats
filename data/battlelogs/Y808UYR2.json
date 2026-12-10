@@ -213464,5 +213464,273 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261210T132143.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 167,
+      "trophyChange": 12,
+      "starPlayer": {
+        "tag": "#Y808UYR2",
+        "name": "JOEL|MissANG3ll",
+        "brawler": {
+          "id": 16000030,
+          "name": "EMZ",
+          "power": 11,
+          "trophies": 2000
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 2000
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 1,
+              "damageDealt": 209443,
+              "healing": 41827,
+              "damageTaken": 57337
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 11,
+              "trophies": 1005
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 171186,
+              "healing": 36561,
+              "damageTaken": 45180
+            }
+          },
+          {
+            "tag": "#9Y8QU8J8P",
+            "name": "Boneless38",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 2060
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 0,
+              "damageDealt": 266834,
+              "healing": 7341,
+              "damageTaken": 16815
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GCLQJ9V9V",
+            "name": "Heidi Hort",
+            "brawler": {
+              "id": 16000072,
+              "name": "PEARL",
+              "power": 7,
+              "trophies": 631
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 145823,
+              "healing": 23342,
+              "damageTaken": 55822
+            }
+          },
+          {
+            "tag": "#2UGP9YPU8",
+            "name": "Albq",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 11,
+              "trophies": 741
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 57807,
+              "healing": 17095,
+              "damageTaken": 89633
+            }
+          },
+          {
+            "tag": "#2RPJPQL2RV",
+            "name": "brann07",
+            "brawler": {
+              "id": 16000012,
+              "name": "CROW",
+              "power": 11,
+              "trophies": 1486
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 7,
+              "damageDealt": 132422,
+              "healing": 4658,
+              "damageTaken": 53724
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261210T132916.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 416,
+      "trophyChange": -12,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000082,
+          "name": "BERRY",
+          "power": 11,
+          "trophies": 1020
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LVVLQY8J2",
+            "name": "Tata",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 11,
+              "trophies": 1332
+            },
+            "stats": {
+              "kills": 13,
+              "deaths": 2,
+              "damageDealt": 628503,
+              "healing": 171559,
+              "damageTaken": 235169
+            }
+          },
+          {
+            "tag": "#28CPU0LQR",
+            "name": "M-Ali-Asiltürk",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 11,
+              "trophies": 670
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 4,
+              "damageDealt": 575081,
+              "healing": 135364,
+              "damageTaken": 197574
+            }
+          },
+          {
+            "tag": "#29JY9L09G",
+            "name": "Nausak",
+            "brawler": {
+              "id": 16000048,
+              "name": "GROM",
+              "power": 9,
+              "trophies": 527
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 4,
+              "damageDealt": 509755,
+              "healing": 37634,
+              "damageTaken": 74432
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GYPY9VL0J",
+            "name": "Mazoka_x",
+            "brawler": {
+              "id": 16000091,
+              "name": "LUMI",
+              "power": 11,
+              "trophies": 1004
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 12,
+              "damageDealt": 403497,
+              "healing": 7592,
+              "damageTaken": 139187
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 2012
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 7,
+              "damageDealt": 606110,
+              "healing": 68658,
+              "damageTaken": 185563
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 11,
+              "trophies": 1020
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 713163,
+              "healing": 132929,
+              "damageTaken": 155779
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
