@@ -241437,5 +241437,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261210T125226.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 290,
+      "trophyChange": -6,
+      "starPlayer": {
+        "tag": "#QLGLY9VV",
+        "name": "trottoir",
+        "brawler": {
+          "id": 16000065,
+          "name": "MANDY",
+          "power": 11,
+          "trophies": 1136
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#QLGLY9VV",
+            "name": "trottoir",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 1136
+            },
+            "stats": {
+              "kills": 12,
+              "deaths": 3,
+              "damageDealt": 548532,
+              "healing": 27274,
+              "damageTaken": 76250
+            }
+          },
+          {
+            "tag": "#RCCRVLVQ",
+            "name": "CR|$MART™¥A§H&R",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": 11,
+              "trophies": 733
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 342045,
+              "healing": 115398,
+              "damageTaken": 111785
+            }
+          },
+          {
+            "tag": "#P2QJGU8G2",
+            "name": "ラット丰ラーraptor💉",
+            "brawler": {
+              "id": 16000017,
+              "name": "TARA",
+              "power": 11,
+              "trophies": 795
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 333177,
+              "healing": 54121,
+              "damageTaken": 91532
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 2000
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 8,
+              "damageDealt": 263224,
+              "healing": 66024,
+              "damageTaken": 170880
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 11,
+              "trophies": 1011
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 338946,
+              "healing": 89652,
+              "damageTaken": 125693
+            }
+          },
+          {
+            "tag": "#YURUPR9PU",
+            "name": "T T SPIKE",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 1084
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 7,
+              "damageDealt": 249764,
+              "healing": 18818,
+              "damageTaken": 89421
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
