@@ -582685,5 +582685,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261210T152754.000Z",
+    "event": {
+      "id": 15001331,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pump It Up"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 36,
+      "trophyChange": -9,
+      "starPlayer": {
+        "tag": "#GJ8Y92G8R",
+        "name": "nikos®",
+        "brawler": {
+          "id": 16000023,
+          "name": "LEON",
+          "power": 9,
+          "trophies": 507
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 1515
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 19829,
+              "healing": 0,
+              "damageTaken": 4818,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2RU98P0LU2",
+            "name": "imparatoryusuf",
+            "brawler": {
+              "id": 16000054,
+              "name": "FANG",
+              "power": 11,
+              "trophies": 559
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 9080,
+              "healing": 2496,
+              "damageTaken": 21696,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#98VUPQ020",
+            "name": "Donut.plll",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 9,
+              "trophies": 513
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 9589,
+              "healing": 0,
+              "damageTaken": 24480,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#GCCRY90G8",
+            "name": "𝚄𝚗𝚔𝚗𝚡𝚠𝚗⚡",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 1442
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 29297,
+              "healing": 3770,
+              "damageTaken": 17770,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#9820RJR8G",
+            "name": "albertseo",
+            "brawler": {
+              "id": 16000106,
+              "name": "BOLT",
+              "power": 11,
+              "trophies": 2006
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 4294,
+              "healing": 6628,
+              "damageTaken": 16628,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#GJ8Y92G8R",
+            "name": "nikos®",
+            "brawler": {
+              "id": 16000023,
+              "name": "LEON",
+              "power": 9,
+              "trophies": 507
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 17403,
+              "healing": 0,
+              "damageTaken": 4100,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
