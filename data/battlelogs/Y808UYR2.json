@@ -212930,5 +212930,138 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261210T102646.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 390,
+      "starPlayer": {
+        "tag": "#Y2CPRLGPV",
+        "name": "™𝔡𝔞𝔴𝔦𝔡乂❤",
+        "brawler": {
+          "id": 16000027,
+          "name": "8-BIT",
+          "power": 11,
+          "trophies": 828
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2C22JLGLJ",
+            "name": "™𝖜𝖎𝖐𝖙𝖔𝖗乂❤",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 713
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 4,
+              "damageDealt": 456927,
+              "healing": 134517,
+              "damageTaken": 193101
+            }
+          },
+          {
+            "tag": "#Y2CPRLGPV",
+            "name": "™𝔡𝔞𝔴𝔦𝔡乂❤",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 828
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 4,
+              "damageDealt": 1024245,
+              "healing": 23553,
+              "damageTaken": 98017
+            }
+          },
+          {
+            "tag": "#82V2J9RV9",
+            "name": "DH",
+            "brawler": {
+              "id": 16000083,
+              "name": "CLANCY",
+              "power": 11,
+              "trophies": 2062
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 561549,
+              "healing": 27644,
+              "damageTaken": 95850
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 2000
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 3,
+              "damageDealt": 597610,
+              "healing": 140735,
+              "damageTaken": 179185
+            }
+          },
+          {
+            "tag": "#8VVJUJR0",
+            "name": "iBangAlexF.",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 707
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 6,
+              "damageDealt": 584519,
+              "healing": 70527,
+              "damageTaken": 176577
+            }
+          },
+          {
+            "tag": "#2V8LQJCV2",
+            "name": "FapToblux",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 862
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 13,
+              "damageDealt": 318237,
+              "healing": 19362,
+              "damageTaken": 222862
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
