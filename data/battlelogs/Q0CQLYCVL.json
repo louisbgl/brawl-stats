@@ -873738,5 +873738,428 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261210T175232.000Z",
+    "event": {
+      "id": 15000300,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Ring of Fire"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 78,
+      "starPlayer": {
+        "tag": "#8028GY9UGP",
+        "name": "KAHRAMAN KENAN",
+        "brawler": {
+          "id": 16000043,
+          "name": "EDGAR",
+          "power": 11,
+          "trophies": 2016
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000040,
+              "name": "AMBER",
+              "power": 11,
+              "trophies": 762
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 28840,
+              "healing": 4801,
+              "damageTaken": 14707,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 47
+              }
+            }
+          },
+          {
+            "tag": "#8028GY9UGP",
+            "name": "KAHRAMAN KENAN",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 2016
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 2,
+              "damageDealt": 42776,
+              "healing": 20994,
+              "damageTaken": 37047,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 12
+              }
+            }
+          },
+          {
+            "tag": "#2VLPRURUVJ",
+            "name": "Carlo 67",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 1673
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 36422,
+              "healing": 9499,
+              "damageTaken": 21499,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 37
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GLR20RRJ8",
+            "name": "V. I. P",
+            "brawler": {
+              "id": 16000079,
+              "name": "ANGELO",
+              "power": 11,
+              "trophies": 8
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 14483,
+              "healing": 1900,
+              "damageTaken": 30950,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#YVQ8V2Q99",
+            "name": "дима билайн",
+            "brawler": {
+              "id": 16000072,
+              "name": "PEARL",
+              "power": 11,
+              "trophies": 1007
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 34530,
+              "healing": 6708,
+              "damageTaken": 44708,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 4
+              }
+            }
+          },
+          {
+            "tag": "#29UGC89YYU",
+            "name": "zeta",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 24
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 24240,
+              "healing": 5140,
+              "damageTaken": 32380,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261210T175417.000Z",
+    "event": {
+      "id": 15000368,
+      "mode": "knockout",
+      "modeId": 20,
+      "map": "Belle's Rock"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 51,
+      "starPlayer": {
+        "tag": "#80R2GYRVC2",
+        "name": "N5rz",
+        "brawler": {
+          "id": 16000003,
+          "name": "BROCK",
+          "power": 11,
+          "trophies": 2017
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2C20LQC299",
+            "name": "CODE: KİNGSHOT",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 613
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 15720,
+              "healing": 0,
+              "damageTaken": 12000
+            }
+          },
+          {
+            "tag": "#28V9VCQ0U8",
+            "name": "matteo gheimer",
+            "brawler": {
+              "id": 16000097,
+              "name": "MINA",
+              "power": 11,
+              "trophies": 1009
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 5680,
+              "healing": 3280,
+              "damageTaken": 17680
+            }
+          },
+          {
+            "tag": "#LURJR8R99",
+            "name": "Elox",
+            "brawler": {
+              "id": 16000032,
+              "name": "MAX",
+              "power": 11,
+              "trophies": 1000
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 3645,
+              "healing": 1420,
+              "damageTaken": 15420
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000025,
+              "name": "CARL",
+              "power": 11,
+              "trophies": 1009
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 17600,
+              "healing": 1500,
+              "damageTaken": 10960
+            }
+          },
+          {
+            "tag": "#LP80UV0",
+            "name": "haiiro",
+            "brawler": {
+              "id": 16000061,
+              "name": "GUS",
+              "power": 11,
+              "trophies": 369
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 6480,
+              "healing": 0,
+              "damageTaken": 6600
+            }
+          },
+          {
+            "tag": "#80R2GYRVC2",
+            "name": "N5rz",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 2017
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 21020,
+              "healing": 1560,
+              "damageTaken": 7485
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261210T175638.000Z",
+    "event": {
+      "id": 15001359,
+      "mode": "searchAndDestroy",
+      "modeId": 85,
+      "map": "de_brawl2"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 103,
+      "starPlayer": {
+        "tag": "#VJUC09J2",
+        "name": "Łǿȼƙƹř",
+        "brawler": {
+          "id": 16000043,
+          "name": "EDGAR",
+          "power": 11,
+          "trophies": 1657
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#288PC0LCCJ",
+            "name": "govestrasse",
+            "brawler": {
+              "id": 16000005,
+              "name": "SPIKE",
+              "power": 11,
+              "trophies": 687
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 33388,
+              "healing": 7037,
+              "damageTaken": 17980
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 11,
+              "trophies": 2000
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 42105,
+              "healing": 13792,
+              "damageTaken": 35614
+            }
+          },
+          {
+            "tag": "#VJUC09J2",
+            "name": "Łǿȼƙƹř",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 1657
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 0,
+              "damageDealt": 76384,
+              "healing": 45693,
+              "damageTaken": 49680
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2UR920R98J",
+            "name": "мяу",
+            "brawler": {
+              "id": 16000102,
+              "name": "SIRIUS",
+              "power": 11,
+              "trophies": 563
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 29379,
+              "healing": 3500,
+              "damageTaken": 39675
+            }
+          },
+          {
+            "tag": "#2URC8PQCLV",
+            "name": "гаш",
+            "brawler": {
+              "id": 16000016,
+              "name": "PAM",
+              "power": 11,
+              "trophies": 396
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 40155,
+              "healing": 22960,
+              "damageTaken": 56360
+            }
+          },
+          {
+            "tag": "#2RJG9UVYL",
+            "name": "𝑅𝑜𝑥𝑎𝑛𝑎༻🍸",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 483
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 33740,
+              "healing": 8560,
+              "damageTaken": 55842
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
