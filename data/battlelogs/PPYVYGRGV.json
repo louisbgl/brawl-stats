@@ -107208,5 +107208,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261211T175433.000Z",
+    "event": {
+      "id": 15000025,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Triple Dribble"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 23,
+      "trophyChange": 11,
+      "starPlayer": {
+        "tag": "#2JVV9QRUC9",
+        "name": "иду к 50К",
+        "brawler": {
+          "id": 16000050,
+          "name": "GRIFF",
+          "power": 11,
+          "trophies": 985
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#PPYVYGRGV",
+            "name": "spiky",
+            "brawler": {
+              "id": 16000068,
+              "name": "MAISIE",
+              "power": 11,
+              "trophies": 538
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 8160,
+              "healing": 0,
+              "damageTaken": 1292,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2JVV9QRUC9",
+            "name": "иду к 50К",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 985
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 10056,
+              "healing": 0,
+              "damageTaken": 4370,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#Y9YJC9QYJ",
+            "name": "egemele",
+            "brawler": {
+              "id": 16000068,
+              "name": "MAISIE",
+              "power": 9,
+              "trophies": 454
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 17940,
+              "healing": 0,
+              "damageTaken": 5402,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2G0VY02L8R",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 10,
+              "trophies": 655
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 5264,
+              "healing": 3683,
+              "damageTaken": 14612,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2GC299289J",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 10,
+              "trophies": 620
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 3420,
+              "healing": 0,
+              "damageTaken": 10596,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2GYPURJ0YL",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 8,
+              "trophies": 708
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 2380,
+              "healing": 0,
+              "damageTaken": 10948,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
