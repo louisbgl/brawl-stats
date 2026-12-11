@@ -216703,5 +216703,273 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261211T213306.000Z",
+    "event": {
+      "id": 15001242,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Silver Highlands"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 162,
+      "trophyChange": 18,
+      "starPlayer": {
+        "tag": "#Y808UYR2",
+        "name": "JOEL|MissANG3ll",
+        "brawler": {
+          "id": 16000050,
+          "name": "GRIFF",
+          "power": 11,
+          "trophies": 424
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 424
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 0,
+              "damageDealt": 238090,
+              "healing": 39052,
+              "damageTaken": 51787
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 290
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 186635,
+              "healing": 51864,
+              "damageTaken": 74564
+            }
+          },
+          {
+            "tag": "#Y2R2P0VY8",
+            "name": "didilatech",
+            "brawler": {
+              "id": 16000028,
+              "name": "SANDY",
+              "power": 11,
+              "trophies": 552
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 0,
+              "damageDealt": 164106,
+              "healing": 50406,
+              "damageTaken": 42568
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#PC998JQR",
+            "name": "fisek",
+            "brawler": {
+              "id": 16000090,
+              "name": "OLLIE",
+              "power": 11,
+              "trophies": 261
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 138848,
+              "healing": 9931,
+              "damageTaken": 81996
+            }
+          },
+          {
+            "tag": "#2QQRLYYG2Y",
+            "name": "Muhammen",
+            "brawler": {
+              "id": 16000062,
+              "name": "BUSTER",
+              "power": 11,
+              "trophies": 844
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 7,
+              "damageDealt": 123859,
+              "healing": 8255,
+              "damageTaken": 97755
+            }
+          },
+          {
+            "tag": "#GRYJVUYYJ",
+            "name": "RAYAN",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 11,
+              "trophies": 726
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 134875,
+              "healing": 48829,
+              "damageTaken": 76878
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261211T213651.000Z",
+    "event": {
+      "id": 15001242,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Silver Highlands"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 185,
+      "trophyChange": -2,
+      "starPlayer": {
+        "tag": "#9JCPJCLV2",
+        "name": "w҈o҈o҈l҈f҈ᵍᵃⁿᵍ",
+        "brawler": {
+          "id": 16000111,
+          "name": "THUNDER FROGS",
+          "power": 11,
+          "trophies": 785
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 442
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 6,
+              "damageDealt": 181856,
+              "healing": 23291,
+              "damageTaken": 81321
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 307
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 7,
+              "damageDealt": 164271,
+              "healing": 41325,
+              "damageTaken": 109225
+            }
+          },
+          {
+            "tag": "#2J08VYG8J8",
+            "name": "Mari",
+            "brawler": {
+              "id": 16000063,
+              "name": "CHESTER",
+              "power": 11,
+              "trophies": 1601
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 7,
+              "damageDealt": 134820,
+              "healing": 7051,
+              "damageTaken": 82379
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#LG9G0V8GY",
+            "name": "ADZ-01",
+            "brawler": {
+              "id": 16000023,
+              "name": "LEON",
+              "power": 11,
+              "trophies": 895
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 339189,
+              "healing": 46153,
+              "damageTaken": 55153
+            }
+          },
+          {
+            "tag": "#9JCPJCLV2",
+            "name": "w҈o҈o҈l҈f҈ᵍᵃⁿᵍ",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 785
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 1,
+              "damageDealt": 218106,
+              "healing": 33193,
+              "damageTaken": 49793
+            }
+          },
+          {
+            "tag": "#2QVUU0GLU8",
+            "name": "dariya",
+            "brawler": {
+              "id": 16000091,
+              "name": "LUMI",
+              "power": 11,
+              "trophies": 1104
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 5,
+              "damageDealt": 239744,
+              "healing": 0,
+              "damageTaken": 48395
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
