@@ -216277,5 +216277,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261211T204809.000Z",
+    "event": {
+      "id": 15001242,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Silver Highlands"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 137,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#Y808UYR2",
+        "name": "JOEL|MissANG3ll",
+        "brawler": {
+          "id": 16000050,
+          "name": "GRIFF",
+          "power": 11,
+          "trophies": 381
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#YURP0P0Q0",
+            "name": "krismas_пм",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 9,
+              "trophies": 353
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 80267,
+              "healing": 12473,
+              "damageTaken": 40453
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 381
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 0,
+              "damageDealt": 183841,
+              "healing": 24952,
+              "damageTaken": 24952
+            }
+          },
+          {
+            "tag": "#2U9CJPQUJR",
+            "name": "манул",
+            "brawler": {
+              "id": 16000104,
+              "name": "DAMIAN",
+              "power": 9,
+              "trophies": 503
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 121810,
+              "healing": 12143,
+              "damageTaken": 52883
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2R99GPRJQC",
+            "name": "gg/tsmod",
+            "brawler": {
+              "id": 16000067,
+              "name": "WILLOW",
+              "power": 10,
+              "trophies": 426
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 79112,
+              "healing": 2164,
+              "damageTaken": 35912
+            }
+          },
+          {
+            "tag": "#2L2VGG8PPJ",
+            "name": "谢雨",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 8,
+              "trophies": 405
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 58608,
+              "healing": 13089,
+              "damageTaken": 62279
+            }
+          },
+          {
+            "tag": "#2CY28PV9UC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 9,
+              "trophies": 389
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 105813,
+              "healing": 19868,
+              "damageTaken": 63778
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
