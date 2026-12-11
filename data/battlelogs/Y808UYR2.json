@@ -214803,5 +214803,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261211T115044.000Z",
+    "event": {
+      "id": 15001241,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Crimson Divide"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 267,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#Y808UYR2",
+        "name": "JOEL|MissANG3ll",
+        "brawler": {
+          "id": 16000038,
+          "name": "SURGE",
+          "power": 11,
+          "trophies": 163
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#8LYV99V89",
+            "name": "𝓜𝓾𝓼𝓽𝓲𝔁",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 9,
+              "trophies": 197
+            },
+            "stats": {
+              "kills": 15,
+              "deaths": 4,
+              "damageDealt": 388632,
+              "healing": 7721,
+              "damageTaken": 54727
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000038,
+              "name": "SURGE",
+              "power": 11,
+              "trophies": 163
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 0,
+              "damageDealt": 461367,
+              "healing": 31952,
+              "damageTaken": 35556
+            }
+          },
+          {
+            "tag": "#2GYGUCJLJV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000035,
+              "name": "GALE",
+              "power": 9,
+              "trophies": 165
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 9,
+              "damageDealt": 168634,
+              "healing": 3392,
+              "damageTaken": 85742
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2L9VLRRQUL",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 11,
+              "trophies": 191
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 8,
+              "damageDealt": 292211,
+              "healing": 25298,
+              "damageTaken": 221990
+            }
+          },
+          {
+            "tag": "#29G9Y9U082",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 11,
+              "trophies": 172
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 10,
+              "damageDealt": 91602,
+              "healing": 7809,
+              "damageTaken": 167309
+            }
+          },
+          {
+            "tag": "#2GYPURJ0YL",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000034,
+              "name": "JACKY",
+              "power": 11,
+              "trophies": 176
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 9,
+              "damageDealt": 195821,
+              "healing": 23761,
+              "damageTaken": 149692
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
