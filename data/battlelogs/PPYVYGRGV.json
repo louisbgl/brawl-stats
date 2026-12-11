@@ -107050,5 +107050,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261211T141153.000Z",
+    "event": {
+      "id": 15000025,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Triple Dribble"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 150,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#PPYVYGRGV",
+        "name": "spiky",
+        "brawler": {
+          "id": 16000110,
+          "name": "VINCE",
+          "power": 1,
+          "trophies": 0
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#8JQ28JV9R",
+            "name": "Derevo228",
+            "brawler": {
+              "id": 16000056,
+              "name": "EVE",
+              "power": 4,
+              "trophies": 33
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 0,
+              "damageDealt": 28145,
+              "healing": 5712,
+              "damageTaken": 5712,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2CJQ2GUG8G",
+            "name": "Рваный пацык 😎",
+            "brawler": {
+              "id": 16000061,
+              "name": "GUS",
+              "power": 7,
+              "trophies": 66
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 62740,
+              "healing": 4536,
+              "damageTaken": 8344,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#PPYVYGRGV",
+            "name": "spiky",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 1,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 1,
+              "damageDealt": 38526,
+              "healing": 2880,
+              "damageTaken": 8968,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#29GQUGJ2L2",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 5,
+              "trophies": 39
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 14992,
+              "healing": 19920,
+              "damageTaken": 37560,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2C2JY2LRG2",
+            "name": "Deniz",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 3,
+              "trophies": 42
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 6,
+              "damageDealt": 1440,
+              "healing": 11256,
+              "damageTaken": 50856,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2RLPJJRRYY",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 5,
+              "trophies": 25
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 6,
+              "damageDealt": 6592,
+              "healing": 9915,
+              "damageTaken": 40995,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
