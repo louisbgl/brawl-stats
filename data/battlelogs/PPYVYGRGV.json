@@ -106155,5 +106155,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261211T104742.000Z",
+    "event": {
+      "id": 15000025,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Triple Dribble"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 104,
+      "trophyChange": 8,
+      "starPlayer": {
+        "tag": "#PPYVYGRGV",
+        "name": "spiky",
+        "brawler": {
+          "id": 16000061,
+          "name": "GUS",
+          "power": 11,
+          "trophies": 2000
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#PPYVYGRGV",
+            "name": "spiky",
+            "brawler": {
+              "id": 16000061,
+              "name": "GUS",
+              "power": 11,
+              "trophies": 2000
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 3,
+              "damageDealt": 48980,
+              "healing": 9912,
+              "damageTaken": 33888,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#Q8YPVV2LL",
+            "name": "🆙🏴‍☠️🆙",
+            "brawler": {
+              "id": 16000012,
+              "name": "CROW",
+              "power": 11,
+              "trophies": 2521
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 24344,
+              "healing": 1716,
+              "damageTaken": 18516,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2QRGQ0Y220",
+            "name": "SK|Fayçal🗿",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 361
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 3,
+              "damageDealt": 83295,
+              "healing": 12947,
+              "damageTaken": 40823,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2LVY0UL09Q",
+            "name": "Ronaldo 7",
+            "brawler": {
+              "id": 16000049,
+              "name": "BUZZ",
+              "power": 10,
+              "trophies": 1071
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 22030,
+              "healing": 0,
+              "damageTaken": 51800,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2U9GQUU2PP",
+            "name": "Toma7214",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 11,
+              "trophies": 1301
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 27801,
+              "healing": 8970,
+              "damageTaken": 50970,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#JGVQ8CUGU",
+            "name": "JAY_67",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 10,
+              "trophies": 595
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 3,
+              "damageDealt": 43396,
+              "healing": 31199,
+              "damageTaken": 53849,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
