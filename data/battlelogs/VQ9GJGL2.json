@@ -244811,5 +244811,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261212T000309.000Z",
+    "event": {
+      "id": 15001242,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Silver Highlands"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 352,
+      "trophyChange": 16,
+      "starPlayer": {
+        "tag": "#2RUJV2RLP",
+        "name": "Nasim",
+        "brawler": {
+          "id": 16000007,
+          "name": "JESSIE",
+          "power": 11,
+          "trophies": 1459
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 320
+            },
+            "stats": {
+              "kills": 12,
+              "deaths": 8,
+              "damageDealt": 612948,
+              "healing": 88894,
+              "damageTaken": 195094
+            }
+          },
+          {
+            "tag": "#2RUJV2RLP",
+            "name": "Nasim",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 1459
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 631195,
+              "healing": 35822,
+              "damageTaken": 89422
+            }
+          },
+          {
+            "tag": "#2RCPUY9C82",
+            "name": "Yaya",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 11,
+              "trophies": 566
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 11,
+              "damageDealt": 503373,
+              "healing": 6732,
+              "damageTaken": 180850
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GQJV20PJC",
+            "name": "Irene Maria",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 1129
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 9,
+              "damageDealt": 438816,
+              "healing": 9860,
+              "damageTaken": 117285
+            }
+          },
+          {
+            "tag": "#2L9VL90LPJ",
+            "name": "Shénn. はホク",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 9,
+              "trophies": 201
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 13,
+              "damageDealt": 321685,
+              "healing": 52794,
+              "damageTaken": 154597
+            }
+          },
+          {
+            "tag": "#9JULCPRYL",
+            "name": "Dune",
+            "brawler": {
+              "id": 16000034,
+              "name": "JACKY",
+              "power": 11,
+              "trophies": 1252
+            },
+            "stats": {
+              "kills": 16,
+              "deaths": 4,
+              "damageDealt": 620847,
+              "healing": 156069,
+              "damageTaken": 260646
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
