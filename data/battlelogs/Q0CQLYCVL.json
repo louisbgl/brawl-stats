@@ -876515,5 +876515,701 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261212T114943.000Z",
+    "event": {
+      "id": 15000893,
+      "mode": "hotZone2v2",
+      "modeId": 51,
+      "map": "Mirror Point"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 56,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 9,
+          "trophies": 0
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2LUU9QCCCV",
+            "name": "Haus'te rein",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 8,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 25199,
+              "healing": 7596,
+              "damageTaken": 7596,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 51
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 9,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 0,
+              "damageDealt": 29002,
+              "healing": 10256,
+              "damageTaken": 12791,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 49
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2JRLPVR2GY",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 7,
+              "trophies": 10
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 18156,
+              "healing": 0,
+              "damageTaken": 21030,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 10
+              }
+            }
+          },
+          {
+            "tag": "#2RQP29R8R2",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000025,
+              "name": "CARL",
+              "power": 7,
+              "trophies": 5
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 2231,
+              "healing": 0,
+              "damageTaken": 33171,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 10
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261212T115143.000Z",
+    "event": {
+      "id": 15000893,
+      "mode": "hotZone2v2",
+      "modeId": 51,
+      "map": "Mirror Point"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 90,
+      "trophyChange": 11,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 9,
+          "trophies": 10
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2C0RULV82U",
+            "name": "DODO2",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 1,
+              "trophies": 46
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 19608,
+              "healing": 5061,
+              "damageTaken": 12061,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 25
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 9,
+              "trophies": 10
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 0,
+              "damageDealt": 44751,
+              "healing": 9594,
+              "damageTaken": 9594,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 75
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GLG8J80PL",
+            "name": "あかさたな",
+            "brawler": {
+              "id": 16000017,
+              "name": "TARA",
+              "power": 4,
+              "trophies": 29
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 6,
+              "damageDealt": 11898,
+              "healing": 0,
+              "damageTaken": 25740,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 21
+              }
+            }
+          },
+          {
+            "tag": "#VQCPYGG28",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 6,
+              "trophies": 28
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 6,
+              "damageDealt": 9757,
+              "healing": 819,
+              "damageTaken": 38619,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 21
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261212T115309.000Z",
+    "event": {
+      "id": 15000893,
+      "mode": "hotZone2v2",
+      "modeId": 51,
+      "map": "Mirror Point"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 54,
+      "trophyChange": 12,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 9,
+          "trophies": 21
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2LV2ULQC00",
+            "name": "Bubbls",
+            "brawler": {
+              "id": 16000091,
+              "name": "LUMI",
+              "power": 1,
+              "trophies": 10
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 16545,
+              "healing": 4535,
+              "damageTaken": 6480,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 48
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 9,
+              "trophies": 21
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 0,
+              "damageDealt": 24695,
+              "healing": 2040,
+              "damageTaken": 2040,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 46
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2JCURYU9GJ",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000074,
+              "name": "CHARLIE",
+              "power": 6,
+              "trophies": 16
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 6000,
+              "healing": 0,
+              "damageTaken": 22200,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 16
+              }
+            }
+          },
+          {
+            "tag": "#U09PGPVGY",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000102,
+              "name": "SIRIUS",
+              "power": 5,
+              "trophies": 24
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 2520,
+              "healing": 0,
+              "damageTaken": 19040,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 10
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261212T115445.000Z",
+    "event": {
+      "id": 15000893,
+      "mode": "hotZone2v2",
+      "modeId": 51,
+      "map": "Mirror Point"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 73,
+      "trophyChange": 13,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 9,
+          "trophies": 33
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 9,
+              "trophies": 33
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 2,
+              "damageDealt": 31521,
+              "healing": 8653,
+              "damageTaken": 23973,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 38
+              }
+            }
+          },
+          {
+            "tag": "#9YPJ99YUL",
+            "name": "wakw",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 5,
+              "trophies": 21
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 13789,
+              "healing": 3536,
+              "damageTaken": 11156,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 51
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2CPPVVY0YC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000044,
+              "name": "RUFFS",
+              "power": 6,
+              "trophies": 20
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 14284,
+              "healing": 0,
+              "damageTaken": 22950,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 14
+              }
+            }
+          },
+          {
+            "tag": "#2JJURGGR2G",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000048,
+              "name": "GROM",
+              "power": 8,
+              "trophies": 25
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 20845,
+              "healing": 0,
+              "damageTaken": 22360,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 23
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261212T115633.000Z",
+    "event": {
+      "id": 15000893,
+      "mode": "hotZone2v2",
+      "modeId": 51,
+      "map": "Mirror Point"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 68,
+      "trophyChange": 14,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 9,
+          "trophies": 46
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 9,
+              "trophies": 46
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 25548,
+              "healing": 1440,
+              "damageTaken": 13068,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 51
+              }
+            }
+          },
+          {
+            "tag": "#Y2VCU2RYL",
+            "name": "hero",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 10,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 32527,
+              "healing": 0,
+              "damageTaken": 13300,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 38
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2JR8U9YJ89",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 9,
+              "trophies": 27
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 11628,
+              "healing": 0,
+              "damageTaken": 22075,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 20
+              }
+            }
+          },
+          {
+            "tag": "#2UQCRCCGPU",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000068,
+              "name": "MAISIE",
+              "power": 9,
+              "trophies": 30
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 14740,
+              "healing": 0,
+              "damageTaken": 36000,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 22
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261212T115820.000Z",
+    "event": {
+      "id": 15000893,
+      "mode": "hotZone2v2",
+      "modeId": 51,
+      "map": "Mirror Point"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 82,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 9,
+          "trophies": 60
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#GG00VC92J",
+            "name": "被|For€xx 💫",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 9,
+              "trophies": 21
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 0,
+              "damageDealt": 38024,
+              "healing": 8668,
+              "damageTaken": 7329,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 71
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 9,
+              "trophies": 60
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 0,
+              "damageDealt": 61188,
+              "healing": 5993,
+              "damageTaken": 11330,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 53
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2QQPP28Q9G",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": 9,
+              "trophies": 35
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 15059,
+              "healing": 842,
+              "damageTaken": 36932,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 21
+              }
+            }
+          },
+          {
+            "tag": "#2JRQVRYU8G",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000024,
+              "name": "ROSA",
+              "power": 9,
+              "trophies": 52
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 6,
+              "damageDealt": 3600,
+              "healing": 3960,
+              "damageTaken": 62280,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 24
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
