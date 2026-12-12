@@ -561597,5 +561597,437 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261212T132251.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 69,
+      "trophyChange": 20,
+      "starPlayer": {
+        "tag": "#YR8L09PRC",
+        "name": "JOEL | Mommy",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 11,
+          "trophies": 0
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 11924,
+              "healing": 5702,
+              "damageTaken": 12851
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 11,
+              "trophies": 265
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 16679,
+              "healing": 1658,
+              "damageTaken": 12854
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2PUR09VLUG",
+            "name": "ray.mdzzr",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 10,
+              "trophies": 575
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 12638,
+              "healing": 3200,
+              "damageTaken": 14980
+            }
+          },
+          {
+            "tag": "#PU2UCLU2R",
+            "name": "SrXoygle 🎩🥀",
+            "brawler": {
+              "id": 16000005,
+              "name": "SPIKE",
+              "power": 10,
+              "trophies": 498
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 13067,
+              "healing": 2223,
+              "damageTaken": 13623
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261212T132532.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 135,
+      "trophyChange": -1,
+      "starPlayer": {
+        "tag": "#9LQQRY2PY",
+        "name": "Lox-xe",
+        "brawler": {
+          "id": 16000099,
+          "name": "PIERCE",
+          "power": 11,
+          "trophies": 1382
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 11,
+              "trophies": 285
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 20365,
+              "healing": 6590,
+              "damageTaken": 17490
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 10
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 9521,
+              "healing": 6370,
+              "damageTaken": 22670
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#208U002RQG",
+            "name": "kanté",
+            "brawler": {
+              "id": 16000044,
+              "name": "RUFFS",
+              "power": 11,
+              "trophies": 1021
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 8780,
+              "healing": 5720,
+              "damageTaken": 17720
+            }
+          },
+          {
+            "tag": "#9LQQRY2PY",
+            "name": "Lox-xe",
+            "brawler": {
+              "id": 16000099,
+              "name": "PIERCE",
+              "power": 11,
+              "trophies": 1382
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 30060,
+              "healing": 7801,
+              "damageTaken": 12166
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261212T132719.000Z",
+    "event": {
+      "id": 15000893,
+      "mode": "hotZone2v2",
+      "modeId": 51,
+      "map": "Mirror Point"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 76,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#2L0U0PGRL",
+        "name": "JOEL | FREEED🐸",
+        "brawler": {
+          "id": 16000113,
+          "name": "RUBY",
+          "power": 11,
+          "trophies": 284
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 11,
+              "trophies": 284
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 58870,
+              "healing": 3884,
+              "damageTaken": 19443,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 38
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 10
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 20435,
+              "healing": 11153,
+              "damageTaken": 10653,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 53
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2CVGQGUYR2",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000002,
+              "name": "BULL",
+              "power": 10,
+              "trophies": 153
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 5577,
+              "healing": 0,
+              "damageTaken": 52800,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 21
+              }
+            }
+          },
+          {
+            "tag": "#29G9V8LC20",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 10,
+              "trophies": 139
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 24519,
+              "healing": 3705,
+              "damageTaken": 26505,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 28
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261212T132941.000Z",
+    "event": {
+      "id": 15000893,
+      "mode": "hotZone2v2",
+      "modeId": 51,
+      "map": "Mirror Point"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 94,
+      "trophyChange": 11,
+      "starPlayer": {
+        "tag": "#YR8L09PRC",
+        "name": "JOEL | Mommy",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 11,
+          "trophies": 20
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2RVQ2L802G",
+            "name": "anto",
+            "brawler": {
+              "id": 16000081,
+              "name": "LILY",
+              "power": 8,
+              "trophies": 262
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 6,
+              "damageDealt": 22302,
+              "healing": 430,
+              "damageTaken": 43270,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 16
+              }
+            }
+          },
+          {
+            "tag": "#229Q9CYVQ",
+            "name": "Chico1109",
+            "brawler": {
+              "id": 16000075,
+              "name": "MICO",
+              "power": 8,
+              "trophies": 477
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 6,
+              "damageDealt": 9826,
+              "healing": 773,
+              "damageTaken": 36473,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 19
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 11,
+              "trophies": 294
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 37092,
+              "healing": 9900,
+              "damageTaken": 14080,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 60
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 20
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 0,
+              "damageDealt": 42651,
+              "healing": 15340,
+              "damageTaken": 18048,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 69
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
