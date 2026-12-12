@@ -245883,5 +245883,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261212T150329.000Z",
+    "event": {
+      "id": 15001064,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Knockout Grounds"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 211,
+      "trophyChange": 18,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000100,
+          "name": "GIGI",
+          "power": 11,
+          "trophies": 412
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#9QLUQ0JGR",
+            "name": "DanLassos",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 307
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 6,
+              "damageDealt": 163926,
+              "healing": 10945,
+              "damageTaken": 65345
+            }
+          },
+          {
+            "tag": "#YY0PJUJ9C",
+            "name": "⚡Boss⚡",
+            "brawler": {
+              "id": 16000042,
+              "name": "BYRON",
+              "power": 9,
+              "trophies": 499
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 248917,
+              "healing": 9032,
+              "damageTaken": 45152
+            }
+          },
+          {
+            "tag": "#2CPY0Y0PG8",
+            "name": "sonic",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 11,
+              "trophies": 501
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 285306,
+              "healing": 35795,
+              "damageTaken": 135832
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 412
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 2,
+              "damageDealt": 327480,
+              "healing": 84234,
+              "damageTaken": 116898
+            }
+          },
+          {
+            "tag": "#2C8J02828",
+            "name": "amdrija",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 10,
+              "trophies": 166
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 146439,
+              "healing": 38947,
+              "damageTaken": 68459
+            }
+          },
+          {
+            "tag": "#28VP2LQ8VV",
+            "name": "SMT|ザイロックス😏⛩",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 7,
+              "trophies": 314
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 187616,
+              "healing": 26116,
+              "damageTaken": 64116
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
