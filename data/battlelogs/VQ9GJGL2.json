@@ -244677,5 +244677,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261211T235618.000Z",
+    "event": {
+      "id": 15001242,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Silver Highlands"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 159,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000100,
+          "name": "GIGI",
+          "power": 11,
+          "trophies": 305
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#8RYJ0QPG8",
+            "name": "🐾meowder🐾",
+            "brawler": {
+              "id": 16000049,
+              "name": "BUZZ",
+              "power": 9,
+              "trophies": 385
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 2,
+              "damageDealt": 172356,
+              "healing": 37500,
+              "damageTaken": 60090
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 305
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 1,
+              "damageDealt": 203665,
+              "healing": 43112,
+              "damageTaken": 65078
+            }
+          },
+          {
+            "tag": "#298U99QYLC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 10,
+              "trophies": 446
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 184521,
+              "healing": 3958,
+              "damageTaken": 38608
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2UC00PYURL",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000067,
+              "name": "WILLOW",
+              "power": 11,
+              "trophies": 382
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 7,
+              "damageDealt": 101848,
+              "healing": 5123,
+              "damageTaken": 72623
+            }
+          },
+          {
+            "tag": "#2UJQLLPUCJ",
+            "name": "SLIMY SPROUT",
+            "brawler": {
+              "id": 16000106,
+              "name": "BOLT",
+              "power": 9,
+              "trophies": 273
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 6,
+              "damageDealt": 34495,
+              "healing": 14783,
+              "damageTaken": 81533
+            }
+          },
+          {
+            "tag": "#2QUQU029VR",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 9,
+              "trophies": 388
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 7,
+              "damageDealt": 168131,
+              "healing": 10219,
+              "damageTaken": 62199
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
