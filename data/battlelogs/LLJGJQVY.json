@@ -924904,5 +924904,621 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261213T120133.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 35,
+      "trophyChange": 20,
+      "starPlayer": {
+        "tag": "#LLJGJQVY",
+        "name": "JOEL | Escorte",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 11,
+          "trophies": 265
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2QPYRJP98L",
+            "name": "EMOÇ İYİ MİÇİN?",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 1,
+              "trophies": 143
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 3000,
+              "healing": 0,
+              "damageTaken": 8000
+            }
+          },
+          {
+            "tag": "#2QLPYU9J8Y",
+            "name": "ZoRoronoa",
+            "brawler": {
+              "id": 16000036,
+              "name": "NANI",
+              "power": 1,
+              "trophies": 892
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 4660,
+              "healing": 0,
+              "damageTaken": 5000
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 265
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 12240,
+              "healing": 250,
+              "damageTaken": 905
+            }
+          },
+          {
+            "tag": "#2LQC9CLVY8",
+            "name": "SEYSAKif",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 11,
+              "trophies": 1022
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 760,
+              "healing": 1690,
+              "damageTaken": 6755
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261213T120234.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 29,
+      "trophyChange": -1,
+      "starPlayer": {
+        "tag": "#2L0GRUQR9",
+        "name": "Taube Toni",
+        "brawler": {
+          "id": 16000107,
+          "name": "NORI",
+          "power": 11,
+          "trophies": 1771
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2L0GRUQR9",
+            "name": "Taube Toni",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 1771
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 21174,
+              "healing": 2000,
+              "damageTaken": 18260
+            }
+          },
+          {
+            "tag": "#2RL008RUG",
+            "name": "leserluca",
+            "brawler": {
+              "id": 16000101,
+              "name": "GLOWY",
+              "power": 11,
+              "trophies": 1422
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 2426,
+              "healing": 7060,
+              "damageTaken": 2484
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 285
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 15336,
+              "healing": 0,
+              "damageTaken": 14000
+            }
+          },
+          {
+            "tag": "#2QG2P8UQPL",
+            "name": "Tiago_YT",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 555
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 5408,
+              "healing": 0,
+              "damageTaken": 9600
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261213T120328.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 32,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#LLJGJQVY",
+        "name": "JOEL | Escorte",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 11,
+          "trophies": 284
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 284
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 20718,
+              "healing": 0,
+              "damageTaken": 9581
+            }
+          },
+          {
+            "tag": "#2PJJJJYJ",
+            "name": "Pantalone",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 9,
+              "trophies": 261
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 10882,
+              "healing": 877,
+              "damageTaken": 1600
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2G28U8JU2V",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000096,
+              "name": "TRUNK",
+              "power": 11,
+              "trophies": 269
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 2481,
+              "healing": 0,
+              "damageTaken": 20800
+            }
+          },
+          {
+            "tag": "#2JUG2RPPVP",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": 11,
+              "trophies": 262
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 8700,
+              "healing": 0,
+              "damageTaken": 10800
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261213T120659.000Z",
+    "event": {
+      "id": 15000893,
+      "mode": "hotZone2v2",
+      "modeId": 51,
+      "map": "Mirror Point"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 171,
+      "trophyChange": -1,
+      "starPlayer": {
+        "tag": "#2VJ8C02VYR",
+        "name": "VALDA.V🇪🇸",
+        "brawler": {
+          "id": 16000007,
+          "name": "JESSIE",
+          "power": 11,
+          "trophies": 2024
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2J2229890",
+            "name": "Angelo",
+            "brawler": {
+              "id": 16000041,
+              "name": "LOU",
+              "power": 11,
+              "trophies": 988
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 6,
+              "damageDealt": 43112,
+              "healing": 12120,
+              "damageTaken": 56270,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 64
+              }
+            }
+          },
+          {
+            "tag": "#2VJ8C02VYR",
+            "name": "VALDA.V🇪🇸",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 2024
+            },
+            "stats": {
+              "kills": 11,
+              "deaths": 9,
+              "damageDealt": 69131,
+              "healing": 12666,
+              "damageTaken": 72066,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 40
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YQLQGUGU8",
+            "name": "g1ak0",
+            "brawler": {
+              "id": 16000044,
+              "name": "RUFFS",
+              "power": 11,
+              "trophies": 1160
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 10,
+              "damageDealt": 53722,
+              "healing": 7020,
+              "damageTaken": 67020,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 51
+              }
+            }
+          },
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 294
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 3,
+              "damageDealt": 74614,
+              "healing": 16735,
+              "damageTaken": 45223,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 33
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261213T120804.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 29,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#LLJGJQVY",
+        "name": "JOEL | Escorte",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 11,
+          "trophies": 293
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 293
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 14280,
+              "healing": 0,
+              "damageTaken": 8026
+            }
+          },
+          {
+            "tag": "#P222GQ22U",
+            "name": "kiruha_gucci",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 165
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 13084,
+              "healing": 0,
+              "damageTaken": 6164
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2C2PLRUYYR",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 225
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 6680,
+              "healing": 0,
+              "damageTaken": 13200
+            }
+          },
+          {
+            "tag": "#28URGPPPJQ",
+            "name": "tg bladebots_bs",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 10,
+              "trophies": 219
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 7510,
+              "healing": 864,
+              "damageTaken": 14164
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261213T120940.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 72,
+      "trophyChange": 11,
+      "starPlayer": {
+        "tag": "#LLJGJQVY",
+        "name": "JOEL | Escorte",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 11,
+          "trophies": 303
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LYC0PQPGY",
+            "name": "sakurox.58",
+            "brawler": {
+              "id": 16000047,
+              "name": "SQUEAK",
+              "power": 11,
+              "trophies": 907
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 5120,
+              "healing": 6916,
+              "damageTaken": 22116
+            }
+          },
+          {
+            "tag": "#P0JUPJQPR",
+            "name": "fear my pierce",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 10,
+              "trophies": 213
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 14777,
+              "healing": 10908,
+              "damageTaken": 24208
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 303
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 28444,
+              "healing": 2937,
+              "damageTaken": 9117
+            }
+          },
+          {
+            "tag": "#GLVGUJ28G",
+            "name": "exai",
+            "brawler": {
+              "id": 16000047,
+              "name": "SQUEAK",
+              "power": 11,
+              "trophies": 762
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 17880,
+              "healing": 3548,
+              "damageTaken": 10780
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
