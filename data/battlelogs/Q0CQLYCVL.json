@@ -886251,5 +886251,177 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261213T212933.000Z",
+    "event": {
+      "id": 15000007,
+      "mode": "gemGrab",
+      "modeId": 0,
+      "map": "Hard Rock Mine"
+    },
+    "battle": {
+      "mode": "gemGrab",
+      "type": "soloRanked",
+      "result": "defeat",
+      "duration": 95,
+      "starPlayer": null,
+      "teams": [
+        [
+          {
+            "tag": "#Y8Q8LVRP",
+            "name": "hhuuggoo",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000060,
+              "name": "SAM"
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 22024,
+              "healing": 800,
+              "damageTaken": 24068,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 3
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000035,
+              "name": "GALE",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000011,
+              "name": "MORTIS"
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 20932,
+              "healing": 12087,
+              "damageTaken": 44087,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#GPL8J2VJ9",
+            "name": "Mayaa🌟",
+            "brawler": {
+              "id": 16000005,
+              "name": "SPIKE",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 41265,
+              "healing": 8190,
+              "damageTaken": 32190,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#PQ2R0LV82",
+            "name": "BLACKJUGNIO",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000022,
+              "name": "TICK"
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 16310,
+              "healing": 8594,
+              "damageTaken": 32813,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 4
+              }
+            }
+          },
+          {
+            "tag": "#UCPLJ8LCQ",
+            "name": "nxzuumi",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 53596,
+              "healing": 3030,
+              "damageTaken": 21030,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#20UC0GPJR",
+            "name": "『MaNTeQuiLLo77』",
+            "brawler": {
+              "id": 16000081,
+              "name": "LILY",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000070,
+              "name": "CORDELIUS"
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 30439,
+              "healing": 13578,
+              "damageTaken": 30378,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 7
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
