@@ -929458,5 +929458,405 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261213T163134.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 96,
+      "trophyChange": 19,
+      "starPlayer": {
+        "tag": "#LLJGJQVY",
+        "name": "JOEL | Escorte",
+        "brawler": {
+          "id": 16000101,
+          "name": "GLOWY",
+          "power": 11,
+          "trophies": 1290
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LGVY090U",
+            "name": "Krepli Pasta",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 1123
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 43049,
+              "healing": 2492,
+              "damageTaken": 18188
+            }
+          },
+          {
+            "tag": "#Q8VV8UY2",
+            "name": "путь боксов",
+            "brawler": {
+              "id": 16000084,
+              "name": "MOE",
+              "power": 11,
+              "trophies": 1428
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 35994,
+              "healing": 0,
+              "damageTaken": 16872
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000101,
+              "name": "GLOWY",
+              "power": 11,
+              "trophies": 1290
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 16272,
+              "healing": 49462,
+              "damageTaken": 31818
+            }
+          },
+          {
+            "tag": "#98QG0VCJ2",
+            "name": "JOEL | køkønut",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 1854
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 18788,
+              "healing": 6120,
+              "damageTaken": 47225
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261213T163243.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 46,
+      "trophyChange": 20,
+      "starPlayer": {
+        "tag": "#98QG0VCJ2",
+        "name": "JOEL | køkønut",
+        "brawler": {
+          "id": 16000107,
+          "name": "NORI",
+          "power": 11,
+          "trophies": 1873
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#98QG0VCJ2",
+            "name": "JOEL | køkønut",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 1873
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 16660,
+              "healing": 3000,
+              "damageTaken": 18628
+            }
+          },
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000101,
+              "name": "GLOWY",
+              "power": 11,
+              "trophies": 1309
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 11640,
+              "healing": 19686,
+              "damageTaken": 14961
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#L02Q98V2U",
+            "name": "death hammer",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 2278
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 27589,
+              "healing": 0,
+              "damageTaken": 11200
+            }
+          },
+          {
+            "tag": "#28GLPYQJY",
+            "name": "itamar gg",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 1385
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 6000,
+              "healing": 1100,
+              "damageTaken": 17100
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261213T163521.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 134,
+      "trophyChange": -8,
+      "starPlayer": {
+        "tag": "#RJ008Q9C",
+        "name": "Thib1nks",
+        "brawler": {
+          "id": 16000100,
+          "name": "GIGI",
+          "power": 11,
+          "trophies": 1151
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000101,
+              "name": "GLOWY",
+              "power": 11,
+              "trophies": 1329
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 35171,
+              "healing": 19256,
+              "damageTaken": 25538
+            }
+          },
+          {
+            "tag": "#98QG0VCJ2",
+            "name": "JOEL | køkønut",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 1893
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 29430,
+              "healing": 4000,
+              "damageTaken": 37380
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#29CGQQPC",
+            "name": "CHÉCHÉ",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 2009
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 17780,
+              "healing": 3000,
+              "damageTaken": 20320
+            }
+          },
+          {
+            "tag": "#RJ008Q9C",
+            "name": "Thib1nks",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 1151
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 45138,
+              "healing": 26602,
+              "damageTaken": 44281
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261213T163619.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 37,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#98QG0VCJ2",
+        "name": "JOEL | køkønut",
+        "brawler": {
+          "id": 16000107,
+          "name": "NORI",
+          "power": 11,
+          "trophies": 1883
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000101,
+              "name": "GLOWY",
+              "power": 11,
+              "trophies": 1321
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 9200,
+              "healing": 9356,
+              "damageTaken": 11040
+            }
+          },
+          {
+            "tag": "#98QG0VCJ2",
+            "name": "JOEL | køkønut",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 1883
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 18000,
+              "healing": 5730,
+              "damageTaken": 11620
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2VJVUV90Q2",
+            "name": "nezuko kamado",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 2660
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 9060,
+              "healing": 0,
+              "damageTaken": 12000
+            }
+          },
+          {
+            "tag": "#9YYVYUQ2",
+            "name": "ase",
+            "brawler": {
+              "id": 16000014,
+              "name": "BO",
+              "power": 11,
+              "trophies": 1484
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 13600,
+              "healing": 0,
+              "damageTaken": 15200
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
