@@ -246687,5 +246687,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261213T102510.000Z",
+    "event": {
+      "id": 15001064,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Knockout Grounds"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 143,
+      "trophyChange": -2,
+      "starPlayer": {
+        "tag": "#8QGPY8JJV",
+        "name": "♕︎𝕊𝕠𝕝♕︎",
+        "brawler": {
+          "id": 16000113,
+          "name": "RUBY",
+          "power": 11,
+          "trophies": 549
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 474
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 5,
+              "damageDealt": 109284,
+              "healing": 20718,
+              "damageTaken": 77440
+            }
+          },
+          {
+            "tag": "#LQRGYQ09",
+            "name": "miwwkaaa",
+            "brawler": {
+              "id": 16000069,
+              "name": "HANK",
+              "power": 7,
+              "trophies": 327
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 62782,
+              "healing": 36797,
+              "damageTaken": 64757
+            }
+          },
+          {
+            "tag": "#JGJUGGCLV",
+            "name": "leif 123d",
+            "brawler": {
+              "id": 16000037,
+              "name": "SPROUT",
+              "power": 11,
+              "trophies": 1538
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 137062,
+              "healing": 15268,
+              "damageTaken": 42718
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#8QGPY8JJV",
+            "name": "♕︎𝕊𝕠𝕝♕︎",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 11,
+              "trophies": 549
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 254142,
+              "healing": 3446,
+              "damageTaken": 3446
+            }
+          },
+          {
+            "tag": "#90PUGJGUG",
+            "name": "illia",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 11,
+              "trophies": 1000
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 1,
+              "damageDealt": 191941,
+              "healing": 44531,
+              "damageTaken": 58721
+            }
+          },
+          {
+            "tag": "#GP0GU902V",
+            "name": "MT| Doruk",
+            "brawler": {
+              "id": 16000102,
+              "name": "SIRIUS",
+              "power": 11,
+              "trophies": 2000
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 68984,
+              "healing": 6354,
+              "damageTaken": 38054
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
