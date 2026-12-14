@@ -249406,5 +249406,1312 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261214T200207.000Z",
+    "event": {
+      "id": 15000306,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Dueling Beetles"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "friendly",
+      "result": "victory",
+      "duration": 87,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000026,
+          "name": "BIBI",
+          "power": -1,
+          "trophies": -1
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 45011,
+              "healing": 5115,
+              "damageTaken": 79335,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 16
+              }
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 23389,
+              "healing": 37225,
+              "damageTaken": 40626,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 9
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 52805,
+              "healing": 14174,
+              "damageTaken": 21374,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 42
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 0,
+              "damageDealt": 67156,
+              "healing": 45737,
+              "damageTaken": 47026,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 29
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T200426.000Z",
+    "event": {
+      "id": 15000306,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Dueling Beetles"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "friendly",
+      "result": "defeat",
+      "duration": 87,
+      "starPlayer": {
+        "tag": "#Y808UYR2",
+        "name": "JOEL|MissANG3ll",
+        "brawler": {
+          "id": 16000019,
+          "name": "PENNY",
+          "power": -1,
+          "trophies": -1
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 42300,
+              "healing": 14604,
+              "damageTaken": 32618,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 14
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000104,
+              "name": "DAMIAN",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 30920,
+              "healing": 17852,
+              "damageTaken": 59438,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 12
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 43064,
+              "healing": 36554,
+              "damageTaken": 52794,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 46
+              }
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 48992,
+              "healing": 20426,
+              "damageTaken": 20426,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 43
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T200705.000Z",
+    "event": {
+      "id": 15000306,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Dueling Beetles"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "friendly",
+      "result": "defeat",
+      "duration": 97,
+      "starPlayer": {
+        "tag": "#Y808UYR2",
+        "name": "JOEL|MissANG3ll",
+        "brawler": {
+          "id": 16000022,
+          "name": "TICK",
+          "power": -1,
+          "trophies": -1
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000096,
+              "name": "TRUNK",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 15700,
+              "healing": 9708,
+              "damageTaken": 43434,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 42
+              }
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 2,
+              "damageDealt": 47792,
+              "healing": 15198,
+              "damageTaken": 27638,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 36
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 34788,
+              "healing": 7972,
+              "damageTaken": 39172,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 36284,
+              "healing": 1053,
+              "damageTaken": 24320,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 9
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T201024.000Z",
+    "event": {
+      "id": 15000306,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Dueling Beetles"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "friendly",
+      "result": "victory",
+      "duration": 137,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000022,
+          "name": "TICK",
+          "power": -1,
+          "trophies": -1
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 3,
+              "damageDealt": 34994,
+              "healing": 11930,
+              "damageTaken": 32930,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 26
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 2,
+              "damageDealt": 105768,
+              "healing": 8908,
+              "damageTaken": 20789,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 46
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 7,
+              "damageDealt": 13260,
+              "healing": 7070,
+              "damageTaken": 49070,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 29
+              }
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000024,
+              "name": "ROSA",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 6,
+              "damageDealt": 40459,
+              "healing": 26892,
+              "damageTaken": 91692,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 32
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T201243.000Z",
+    "event": {
+      "id": 15000306,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Dueling Beetles"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "friendly",
+      "result": "defeat",
+      "duration": 96,
+      "starPlayer": {
+        "tag": "#Y808UYR2",
+        "name": "JOEL|MissANG3ll",
+        "brawler": {
+          "id": 16000043,
+          "name": "EDGAR",
+          "power": -1,
+          "trophies": -1
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 42700,
+              "healing": 22077,
+              "damageTaken": 44277,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 41
+              }
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 44660,
+              "healing": 34025,
+              "damageTaken": 61506,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 39
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 48385,
+              "healing": 2340,
+              "damageTaken": 26340,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 8
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000024,
+              "name": "ROSA",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 57398,
+              "healing": 17820,
+              "damageTaken": 61020,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 19
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T201519.000Z",
+    "event": {
+      "id": 15000306,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Dueling Beetles"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "friendly",
+      "result": "defeat",
+      "duration": 85,
+      "starPlayer": {
+        "tag": "#2YVJPYQCVR",
+        "name": "NeXoR",
+        "brawler": {
+          "id": 16000005,
+          "name": "SPIKE",
+          "power": -1,
+          "trophies": -1
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000005,
+              "name": "SPIKE",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 37558,
+              "healing": 15000,
+              "damageTaken": 23400,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 39
+              }
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000005,
+              "name": "SPIKE",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 45362,
+              "healing": 13820,
+              "damageTaken": 31220,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 39
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000035,
+              "name": "GALE",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 27260,
+              "healing": 6240,
+              "damageTaken": 38240,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 14
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000035,
+              "name": "GALE",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 27360,
+              "healing": 4680,
+              "damageTaken": 44680,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 6
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T201805.000Z",
+    "event": {
+      "id": 15000026,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinhole Punt"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "friendly",
+      "result": "defeat",
+      "duration": 72,
+      "starPlayer": {
+        "tag": "#QCR",
+        "name": "Bot 5",
+        "brawler": {
+          "id": 16000076,
+          "name": "KIT",
+          "power": -1,
+          "trophies": -1
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 21596,
+              "healing": 11588,
+              "damageTaken": 26710,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 22960,
+              "healing": 4777,
+              "damageTaken": 26793,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#LQY",
+            "name": "Bot 4",
+            "brawler": {
+              "id": 16000083,
+              "name": "CLANCY",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 12967,
+              "healing": 0,
+              "damageTaken": 39520,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000028,
+              "name": "SANDY",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 38375,
+              "healing": 14362,
+              "damageTaken": 19210,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000031,
+              "name": "MR. P",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 34216,
+              "healing": 3543,
+              "damageTaken": 19321,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#QCR",
+            "name": "Bot 5",
+            "brawler": {
+              "id": 16000076,
+              "name": "KIT",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 20432,
+              "healing": 0,
+              "damageTaken": 18992,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T202156.000Z",
+    "event": {
+      "id": 15000022,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Hideout"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "friendly",
+      "result": "victory",
+      "duration": 120,
+      "starPlayer": {
+        "tag": "#Y808UYR2",
+        "name": "JOEL|MissANG3ll",
+        "brawler": {
+          "id": 16000048,
+          "name": "GROM",
+          "power": -1,
+          "trophies": -1
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000048,
+              "name": "GROM",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 1,
+              "damageDealt": 40046,
+              "healing": 2825,
+              "damageTaken": 44345,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 17
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000042,
+              "name": "BYRON",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 15758,
+              "healing": 41496,
+              "damageTaken": 26572,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 25340,
+              "healing": 7966,
+              "damageTaken": 29566,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 6
+              }
+            }
+          },
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 45577,
+              "healing": 5338,
+              "damageTaken": 26238,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 4
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T202404.000Z",
+    "event": {
+      "id": 15000022,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Hideout"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "friendly",
+      "result": "defeat",
+      "duration": 87,
+      "starPlayer": {
+        "tag": "#2UPP88UQP0",
+        "name": "SOUFOURRY",
+        "brawler": {
+          "id": 16000043,
+          "name": "EDGAR",
+          "power": -1,
+          "trophies": -1
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000098,
+              "name": "ZIGGY",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 10085,
+              "healing": 0,
+              "damageTaken": 32000,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 34875,
+              "healing": 2340,
+              "damageTaken": 26340,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 7
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 3781,
+              "healing": 9268,
+              "damageTaken": 9268,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 1,
+              "damageDealt": 54559,
+              "healing": 28292,
+              "damageTaken": 35692,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 19
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T202652.000Z",
+    "event": {
+      "id": 15000022,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Hideout"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "friendly",
+      "result": "victory",
+      "duration": 101,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000043,
+          "name": "EDGAR",
+          "power": -1,
+          "trophies": -1
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 49257,
+              "healing": 19861,
+              "damageTaken": 57261,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 3
+              }
+            }
+          },
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 6,
+              "damageDealt": 51565,
+              "healing": 16909,
+              "damageTaken": 61709,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 73336,
+              "healing": 46779,
+              "damageTaken": 63607,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 8
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 1,
+              "damageDealt": 54193,
+              "healing": 37974,
+              "damageTaken": 45774,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 13
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T202957.000Z",
+    "event": {
+      "id": 15000022,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Hideout"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "friendly",
+      "result": "victory",
+      "duration": 119,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000000,
+          "name": "SHELLY",
+          "power": -1,
+          "trophies": -1
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 41902,
+              "healing": 10948,
+              "damageTaken": 31348,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 6
+              }
+            }
+          },
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 40013,
+              "healing": 3292,
+              "damageTaken": 34492,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 7
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 30035,
+              "healing": 18355,
+              "damageTaken": 36355,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 7
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": -1,
+              "trophies": -1
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 5,
+              "damageDealt": 51160,
+              "healing": 17495,
+              "damageTaken": 60915,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 13
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
