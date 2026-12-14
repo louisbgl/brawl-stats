@@ -892663,5 +892663,358 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261214T141948.000Z",
+    "event": {
+      "id": 15000018,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "Kaboom Canyon"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "soloRanked",
+      "result": "victory",
+      "duration": 132,
+      "starPlayer": null,
+      "teams": [
+        [
+          {
+            "tag": "#2QP0CVQVJC",
+            "name": "LL|segKABABIK",
+            "brawler": {
+              "id": 16000059,
+              "name": "OTIS",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000065,
+              "name": "MANDY"
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 4,
+              "damageDealt": 37152,
+              "healing": 2808,
+              "damageTaken": 31608,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 12000
+              }
+            }
+          },
+          {
+            "tag": "#2V8GGGGL9C",
+            "name": "沐清歌",
+            "brawler": {
+              "id": 16000040,
+              "name": "AMBER",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000075,
+              "name": "MICO"
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 7,
+              "damageDealt": 41176,
+              "healing": 3978,
+              "damageTaken": 55610,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 3760
+              }
+            }
+          },
+          {
+            "tag": "#9QV2Q0LLJ",
+            "name": "Son_Goku★",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000078,
+              "name": "MELODIE"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 57086,
+              "healing": 4608,
+              "damageTaken": 40608,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 28600
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 46552,
+              "healing": 19620,
+              "damageTaken": 53220,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 22664
+              }
+            }
+          },
+          {
+            "tag": "#2LYUJJUPV",
+            "name": "Rasa",
+            "brawler": {
+              "id": 16000014,
+              "name": "BO",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000073,
+              "name": "CHUCK"
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 34574,
+              "healing": 8924,
+              "damageTaken": 31724,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 16976
+              }
+            }
+          },
+          {
+            "tag": "#2V8CPRGYV0",
+            "name": "GRAY (EISKALT)",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000050,
+              "name": "GRIFF"
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 6,
+              "damageDealt": 46700,
+              "healing": 8470,
+              "damageTaken": 50470,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 40360
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T142210.000Z",
+    "event": {
+      "id": 15000018,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "Kaboom Canyon"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "soloRanked",
+      "result": "victory",
+      "duration": 123,
+      "starPlayer": {
+        "tag": "#2V8CPRGYV0",
+        "name": "GRAY (EISKALT)",
+        "brawler": {
+          "id": 16000107,
+          "name": "NORI",
+          "power": 11,
+          "trophies": 14
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2QP0CVQVJC",
+            "name": "LL|segKABABIK",
+            "brawler": {
+              "id": 16000059,
+              "name": "OTIS",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000065,
+              "name": "MANDY"
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 31670,
+              "healing": 16763,
+              "damageTaken": 36023,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2V8GGGGL9C",
+            "name": "沐清歌",
+            "brawler": {
+              "id": 16000040,
+              "name": "AMBER",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000075,
+              "name": "MICO"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 8,
+              "damageDealt": 45956,
+              "healing": 0,
+              "damageTaken": 54400,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 13720
+              }
+            }
+          },
+          {
+            "tag": "#9QV2Q0LLJ",
+            "name": "Son_Goku★",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000078,
+              "name": "MELODIE"
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 5,
+              "damageDealt": 70428,
+              "healing": 7240,
+              "damageTaken": 47520,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 23100
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 5,
+              "damageDealt": 50588,
+              "healing": 11826,
+              "damageTaken": 60826,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 18560
+              }
+            }
+          },
+          {
+            "tag": "#2LYUJJUPV",
+            "name": "Rasa",
+            "brawler": {
+              "id": 16000014,
+              "name": "BO",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000073,
+              "name": "CHUCK"
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 4,
+              "damageDealt": 54305,
+              "healing": 7908,
+              "damageTaken": 38308,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 13128
+              }
+            }
+          },
+          {
+            "tag": "#2V8CPRGYV0",
+            "name": "GRAY (EISKALT)",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000050,
+              "name": "GRIFF"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 5,
+              "damageDealt": 33050,
+              "healing": 8000,
+              "damageTaken": 48920,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 48312
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
