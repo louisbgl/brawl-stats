@@ -219115,5 +219115,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261214T093846.000Z",
+    "event": {
+      "id": 15001065,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "The Smackdome"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 145,
+      "trophyChange": 23,
+      "starPlayer": {
+        "tag": "#Y808UYR2",
+        "name": "JOEL|MissANG3ll",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 11,
+          "trophies": 148
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2CP889Y9UQ",
+            "name": "🍬Iriska🍬",
+            "brawler": {
+              "id": 16000073,
+              "name": "CHUCK",
+              "power": 4,
+              "trophies": 65
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 62055,
+              "healing": 9610,
+              "damageTaken": 24900
+            }
+          },
+          {
+            "tag": "#9LQ8QRJ08",
+            "name": "otschelnik |tox",
+            "brawler": {
+              "id": 16000074,
+              "name": "CHARLIE",
+              "power": 4,
+              "trophies": 15
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 0,
+              "damageDealt": 111118,
+              "healing": 8912,
+              "damageTaken": 17301
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 148
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 0,
+              "damageDealt": 181130,
+              "healing": 14828,
+              "damageTaken": 19194
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2L8LRYVV0C",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 7,
+              "trophies": 73
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 35085,
+              "healing": 14145,
+              "damageTaken": 59245
+            }
+          },
+          {
+            "tag": "#29U0QGUQQY",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000054,
+              "name": "FANG",
+              "power": 5,
+              "trophies": 78
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 6,
+              "damageDealt": 42311,
+              "healing": 4987,
+              "damageTaken": 56351
+            }
+          },
+          {
+            "tag": "#2CR298YCJ2",
+            "name": "الشائك دراكو",
+            "brawler": {
+              "id": 16000053,
+              "name": "LOLA",
+              "power": 7,
+              "trophies": 65
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 8,
+              "damageDealt": 69676,
+              "healing": 0,
+              "damageTaken": 63432
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
