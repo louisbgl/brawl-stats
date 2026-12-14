@@ -248295,5 +248295,273 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261214T111433.000Z",
+    "event": {
+      "id": 15001065,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "The Smackdome"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 348,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000009,
+          "name": "DYNAMIKE",
+          "power": 11,
+          "trophies": 927
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 927
+            },
+            "stats": {
+              "kills": 17,
+              "deaths": 1,
+              "damageDealt": 631122,
+              "healing": 32585,
+              "damageTaken": 44532
+            }
+          },
+          {
+            "tag": "#2GU0CVCPUQ",
+            "name": "123",
+            "brawler": {
+              "id": 16000069,
+              "name": "HANK",
+              "power": 11,
+              "trophies": 928
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 9,
+              "damageDealt": 304233,
+              "healing": 24629,
+              "damageTaken": 185879
+            }
+          },
+          {
+            "tag": "#2YCP09R9JC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 11,
+              "trophies": 925
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 10,
+              "damageDealt": 346675,
+              "healing": 22120,
+              "damageTaken": 134870
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2VPYG09VVL",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000090,
+              "name": "OLLIE",
+              "power": 11,
+              "trophies": 950
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 7,
+              "damageDealt": 278032,
+              "healing": 44880,
+              "damageTaken": 186308
+            }
+          },
+          {
+            "tag": "#2C8VGULUJV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 928
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 11,
+              "damageDealt": 423250,
+              "healing": 12778,
+              "damageTaken": 134626
+            }
+          },
+          {
+            "tag": "#2GQQ8CQGPU",
+            "name": "Picachu",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 11,
+              "trophies": 924
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 9,
+              "damageDealt": 299381,
+              "healing": 70907,
+              "damageTaken": 269807
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261214T111919.000Z",
+    "event": {
+      "id": 15001065,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "The Smackdome"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 221,
+      "trophyChange": -5,
+      "starPlayer": {
+        "tag": "#2V2QGLYGUR",
+        "name": "Kaiskaur",
+        "brawler": {
+          "id": 16000027,
+          "name": "8-BIT",
+          "power": 11,
+          "trophies": 2164
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 942
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 268722,
+              "healing": 31027,
+              "damageTaken": 48640
+            }
+          },
+          {
+            "tag": "#9RU209PQR",
+            "name": "StinkyLinky",
+            "brawler": {
+              "id": 16000038,
+              "name": "SURGE",
+              "power": 11,
+              "trophies": 1009
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 186597,
+              "healing": 31087,
+              "damageTaken": 55387
+            }
+          },
+          {
+            "tag": "#8C98QPQJ",
+            "name": "moi",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 1274
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 259314,
+              "healing": 17149,
+              "damageTaken": 60199
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2V2QGLYGUR",
+            "name": "Kaiskaur",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 2164
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 296395,
+              "healing": 5600,
+              "damageTaken": 40648
+            }
+          },
+          {
+            "tag": "#9Q2UGQ902",
+            "name": "xkskajap",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 1792
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 225819,
+              "healing": 24577,
+              "damageTaken": 42061
+            }
+          },
+          {
+            "tag": "#82PCV9R0R",
+            "name": "Er_Noob",
+            "brawler": {
+              "id": 16000016,
+              "name": "PAM",
+              "power": 9,
+              "trophies": 840
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 0,
+              "damageDealt": 244382,
+              "healing": 111984,
+              "damageTaken": 110305
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
