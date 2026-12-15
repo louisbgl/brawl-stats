@@ -911136,5 +911136,162 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261215T120236.000Z",
+    "event": {
+      "id": 15000440,
+      "mode": "knockout",
+      "modeId": 20,
+      "map": "Flaring Phoenix"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "soloRanked",
+      "result": "victory",
+      "duration": 143,
+      "starPlayer": {
+        "tag": "#CQJJG88Y",
+        "name": "че с ebalom?",
+        "brawler": {
+          "id": 16000048,
+          "name": "GROM",
+          "power": 11,
+          "trophies": 13
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#CQJJG88Y",
+            "name": "че с ebalom?",
+            "brawler": {
+              "id": 16000048,
+              "name": "GROM",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000047,
+              "name": "SQUEAK"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 51742,
+              "healing": 4432,
+              "damageTaken": 17852
+            }
+          },
+          {
+            "tag": "#2QPCY9Q2J",
+            "name": "mr.qokcs",
+            "brawler": {
+              "id": 16000005,
+              "name": "SPIKE",
+              "power": 11,
+              "trophies": 12
+            },
+            "bannedBrawler": {
+              "id": 16000043,
+              "name": "EDGAR"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 25772,
+              "healing": 17464,
+              "damageTaken": 34564
+            }
+          },
+          {
+            "tag": "#QJCUJRJP",
+            "name": "<3>CRECYS<3>",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000099,
+              "name": "PIERCE"
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 31720,
+              "healing": 0,
+              "damageTaken": 18000
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Y82JUUURC",
+            "name": "ᴋʀɪᴇxᴢ诶",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000075,
+              "name": "MICO"
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 28881,
+              "healing": 10996,
+              "damageTaken": 21038
+            }
+          },
+          {
+            "tag": "#2VRJ9JVPQV",
+            "name": "yt:galbât",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 13
+            },
+            "bannedBrawler": {
+              "id": 16000015,
+              "name": "PIPER"
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 16410,
+              "healing": 27348,
+              "damageTaken": 40584
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000025,
+              "name": "CARL",
+              "power": 11,
+              "trophies": 14
+            },
+            "bannedBrawler": {
+              "id": 16000042,
+              "name": "BYRON"
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 25125,
+              "healing": 38620,
+              "damageTaken": 47612
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
