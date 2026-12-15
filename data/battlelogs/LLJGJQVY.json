@@ -935704,5 +935704,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261215T112710.000Z",
+    "event": {
+      "id": 15001378,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Human Nature"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 70,
+      "trophyChange": 13,
+      "starPlayer": {
+        "tag": "#GJRQRCP8R",
+        "name": "aridaybrito",
+        "brawler": {
+          "id": 16000002,
+          "name": "BULL",
+          "power": 11,
+          "trophies": 849
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#QL20VP8CL",
+            "name": "Bartus_bartek99",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 11,
+              "trophies": 1237
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 11618,
+              "healing": 880,
+              "damageTaken": 33440,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#GJGYQPGPY",
+            "name": "Байел",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 995
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 21348,
+              "healing": 0,
+              "damageTaken": 18000,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#P28Y982PC",
+            "name": "LaCrevette",
+            "brawler": {
+              "id": 16000036,
+              "name": "NANI",
+              "power": 11,
+              "trophies": 982
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 31185,
+              "healing": 0,
+              "damageTaken": 20000,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 795
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 31825,
+              "healing": 4745,
+              "damageTaken": 16245,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#GJRQRCP8R",
+            "name": "aridaybrito",
+            "brawler": {
+              "id": 16000002,
+              "name": "BULL",
+              "power": 11,
+              "trophies": 849
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 20930,
+              "healing": 9100,
+              "damageTaken": 31396,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#PVQVVQPJ2",
+            "name": "ваниш",
+            "brawler": {
+              "id": 16000041,
+              "name": "LOU",
+              "power": 11,
+              "trophies": 553
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 18685,
+              "healing": 1820,
+              "damageTaken": 16510,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
