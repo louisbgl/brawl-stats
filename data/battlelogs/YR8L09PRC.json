@@ -600041,5 +600041,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261215T121219.000Z",
+    "event": {
+      "id": 15001378,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Human Nature"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 50,
+      "trophyChange": 13,
+      "starPlayer": {
+        "tag": "#YR8L09PRC",
+        "name": "JOEL | Mommy",
+        "brawler": {
+          "id": 16000111,
+          "name": "THUNDER FROGS",
+          "power": 11,
+          "trophies": 468
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 468
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 0,
+              "damageDealt": 25930,
+              "healing": 0,
+              "damageTaken": 6080,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#8G8YU2URY",
+            "name": "keeqz💫",
+            "brawler": {
+              "id": 16000109,
+              "name": "COSMO",
+              "power": 9,
+              "trophies": 354
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 16570,
+              "healing": 3368,
+              "damageTaken": 6126,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#RL20RR229",
+            "name": "Mæthiš🌟",
+            "brawler": {
+              "id": 16000041,
+              "name": "LOU",
+              "power": 11,
+              "trophies": 369
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 0,
+              "damageDealt": 18540,
+              "healing": 6964,
+              "damageTaken": 11984,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2Y29LUJQP0",
+            "name": "tg bsdatam",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 8,
+              "trophies": 465
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 10608,
+              "healing": 8358,
+              "damageTaken": 21618,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2QU8LYPRY8",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": 8,
+              "trophies": 486
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 8074,
+              "healing": 6386,
+              "damageTaken": 18626,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#RP8VV8UUR",
+            "name": "ferchomen18",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 8,
+              "trophies": 426
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 5508,
+              "healing": 1926,
+              "damageTaken": 20796,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
