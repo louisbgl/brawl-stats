@@ -108281,5 +108281,205 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261215T105234.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 58,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#PPYVYGRGV",
+        "name": "spiky",
+        "brawler": {
+          "id": 16000030,
+          "name": "EMZ",
+          "power": 11,
+          "trophies": 337
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#PPYVYGRGV",
+            "name": "spiky",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 337
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 32455,
+              "healing": 10992,
+              "damageTaken": 18354
+            }
+          },
+          {
+            "tag": "#JRJCQLVP",
+            "name": "dty-tt",
+            "brawler": {
+              "id": 16000064,
+              "name": "GRAY",
+              "power": 11,
+              "trophies": 328
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 15008,
+              "healing": 2652,
+              "damageTaken": 15372
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2L9YC09Q89",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 348
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 22098,
+              "healing": 9135,
+              "damageTaken": 25135
+            }
+          },
+          {
+            "tag": "#2GCYLP9VCJ",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 10,
+              "trophies": 425
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 11628,
+              "healing": 2568,
+              "damageTaken": 22328
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261215T105518.000Z",
+    "event": {
+      "id": 15000888,
+      "mode": "knockout2v2",
+      "modeId": 50,
+      "map": "Blocky Blockade"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 106,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#JRJCQLVP",
+        "name": "dty-tt",
+        "brawler": {
+          "id": 16000064,
+          "name": "GRAY",
+          "power": 11,
+          "trophies": 338
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2UVPQ0QJ2",
+            "name": "шlyxa",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 1614
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 16200,
+              "healing": 4560,
+              "damageTaken": 15760
+            }
+          },
+          {
+            "tag": "#Y0RYP2YC9",
+            "name": "BrownieTM",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 438
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 13400,
+              "healing": 15155,
+              "damageTaken": 31155
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#PPYVYGRGV",
+            "name": "spiky",
+            "brawler": {
+              "id": 16000099,
+              "name": "PIERCE",
+              "power": 11,
+              "trophies": 265
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 15475,
+              "healing": 1580,
+              "damageTaken": 13580
+            }
+          },
+          {
+            "tag": "#JRJCQLVP",
+            "name": "dty-tt",
+            "brawler": {
+              "id": 16000064,
+              "name": "GRAY",
+              "power": 11,
+              "trophies": 338
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 31440,
+              "healing": 6300,
+              "damageTaken": 16020
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
