@@ -927776,5 +927776,297 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261216T224219.000Z",
+    "event": {
+      "id": 15001058,
+      "mode": "knockout",
+      "modeId": 20,
+      "map": "Think Ahead"
+    },
+    "battle": {
+      "mode": "knockout",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 139,
+      "trophyChange": -3,
+      "starPlayer": {
+        "tag": "#2C9LPUPR2J",
+        "name": "Nat4lk444",
+        "brawler": {
+          "id": 16000065,
+          "name": "MANDY",
+          "power": 11,
+          "trophies": 2111
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2PRQVJ88Y",
+            "name": "bot 2",
+            "brawler": {
+              "id": 16000029,
+              "name": "BEA",
+              "power": 11,
+              "trophies": 1716
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 29973,
+              "healing": 12904,
+              "damageTaken": 25921
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 735
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 26668,
+              "healing": 9200,
+              "damageTaken": 20400
+            }
+          },
+          {
+            "tag": "#JJL0Y9QR",
+            "name": "MerMOuD",
+            "brawler": {
+              "id": 16000099,
+              "name": "PIERCE",
+              "power": 10,
+              "trophies": 404
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 29732,
+              "healing": 10846,
+              "damageTaken": 24298
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#PGP99YRVQ",
+            "name": "~Jeaquesa~",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 1536
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 29628,
+              "healing": 19801,
+              "damageTaken": 29250
+            }
+          },
+          {
+            "tag": "#2C9LPUPR2J",
+            "name": "Nat4lk444",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 2111
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 35391,
+              "healing": 14673,
+              "damageTaken": 27453
+            }
+          },
+          {
+            "tag": "#2Q009LGJUR",
+            "name": "Emminem",
+            "brawler": {
+              "id": 16000095,
+              "name": "ALLI",
+              "power": 11,
+              "trophies": 772
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 5600,
+              "healing": 6270,
+              "damageTaken": 29670
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261216T224506.000Z",
+    "event": {
+      "id": 15000118,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinball Dreams"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 115,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#2L0GCGVUP",
+        "name": "Ƙłªüɗịø",
+        "brawler": {
+          "id": 16000111,
+          "name": "THUNDER FROGS",
+          "power": 11,
+          "trophies": 604
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000067,
+              "name": "WILLOW",
+              "power": 11,
+              "trophies": 498
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 37487,
+              "healing": 16412,
+              "damageTaken": 25212,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2L0GCGVUP",
+            "name": "Ƙłªüɗịø",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 604
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 1,
+              "damageDealt": 63118,
+              "healing": 8023,
+              "damageTaken": 16225,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#98RQ2GCQQ",
+            "name": "dashalox",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 449
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 42264,
+              "healing": 10888,
+              "damageTaken": 28537,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#R9YYLCUQR",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000108,
+              "name": "WENDY",
+              "power": 11,
+              "trophies": 460
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 23395,
+              "healing": 784,
+              "damageTaken": 26184,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2V9U22YQUJ",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000071,
+              "name": "DOUG",
+              "power": 10,
+              "trophies": 582
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 6,
+              "damageDealt": 10728,
+              "healing": 4168,
+              "damageTaken": 61848,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2CPJLCPL2C",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 10,
+              "trophies": 569
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 37451,
+              "healing": 22975,
+              "damageTaken": 56437,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
