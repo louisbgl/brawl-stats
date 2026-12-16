@@ -604187,5 +604187,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261216T125725.000Z",
+    "event": {
+      "id": 15000997,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Mirage Arena"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 169,
+      "trophyChange": 24,
+      "starPlayer": {
+        "tag": "#2YPPU8LJ",
+        "name": "mellyon",
+        "brawler": {
+          "id": 16000026,
+          "name": "BIBI",
+          "power": 11,
+          "trophies": 961
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 11,
+              "trophies": 774
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 286619,
+              "healing": 42266,
+              "damageTaken": 59884
+            }
+          },
+          {
+            "tag": "#2YPPU8LJ",
+            "name": "mellyon",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 961
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 0,
+              "damageDealt": 225250,
+              "healing": 44031,
+              "damageTaken": 60269
+            }
+          },
+          {
+            "tag": "#2UGQJV00VC",
+            "name": "הלל המלך❤️",
+            "brawler": {
+              "id": 16000090,
+              "name": "OLLIE",
+              "power": 11,
+              "trophies": 873
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 109224,
+              "healing": 27846,
+              "damageTaken": 90546
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2JP09JYLCC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000034,
+              "name": "JACKY",
+              "power": 11,
+              "trophies": 825
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 121142,
+              "healing": 11115,
+              "damageTaken": 69615
+            }
+          },
+          {
+            "tag": "#2LVG8Y9VQP",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000024,
+              "name": "ROSA",
+              "power": 11,
+              "trophies": 858
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 151287,
+              "healing": 33505,
+              "damageTaken": 113305
+            }
+          },
+          {
+            "tag": "#J0PPLJQJV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000016,
+              "name": "PAM",
+              "power": 11,
+              "trophies": 894
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 161627,
+              "healing": 8340,
+              "damageTaken": 66260
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
