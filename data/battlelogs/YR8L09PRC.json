@@ -604321,5 +604321,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261216T130109.000Z",
+    "event": {
+      "id": 15000997,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Mirage Arena"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 189,
+      "trophyChange": 25,
+      "starPlayer": {
+        "tag": "#2L0VLCGP9",
+        "name": "pikachu",
+        "brawler": {
+          "id": 16000027,
+          "name": "8-BIT",
+          "power": 11,
+          "trophies": 595
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#LJPY2RYLV",
+            "name": "Златослава",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 1003
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 216834,
+              "healing": 0,
+              "damageTaken": 74080
+            }
+          },
+          {
+            "tag": "#2UPG2U2PU9",
+            "name": "БЕС",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 11,
+              "trophies": 1109
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 114810,
+              "healing": 29047,
+              "damageTaken": 152960
+            }
+          },
+          {
+            "tag": "#80UYCVC99",
+            "name": "banan4ik",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 661
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 126635,
+              "healing": 99486,
+              "damageTaken": 59283
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2CYGVQUP2",
+            "name": "Harshik",
+            "brawler": {
+              "id": 16000042,
+              "name": "BYRON",
+              "power": 11,
+              "trophies": 1983
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 102626,
+              "healing": 43848,
+              "damageTaken": 31467
+            }
+          },
+          {
+            "tag": "#2L0VLCGP9",
+            "name": "pikachu",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 595
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 343658,
+              "healing": 16511,
+              "damageTaken": 30275
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 11,
+              "trophies": 798
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 386708,
+              "healing": 37201,
+              "damageTaken": 69325
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
