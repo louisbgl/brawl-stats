@@ -252053,5 +252053,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261216T231558.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 268,
+      "trophyChange": -4,
+      "starPlayer": {
+        "tag": "#8Y298YR0J",
+        "name": "🅩🅐🅓🅘🅐🅚",
+        "brawler": {
+          "id": 16000113,
+          "name": "RUBY",
+          "power": 9,
+          "trophies": 802
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2U89GCCJ80",
+            "name": "Blskrsk",
+            "brawler": {
+              "id": 16000102,
+              "name": "SIRIUS",
+              "power": 11,
+              "trophies": 1000
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 7,
+              "damageDealt": 279462,
+              "healing": 8656,
+              "damageTaken": 81456
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 645
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 8,
+              "damageDealt": 202584,
+              "healing": 34985,
+              "damageTaken": 144344
+            }
+          },
+          {
+            "tag": "#G9J9U0VVV",
+            "name": "Lucifer",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 11,
+              "trophies": 524
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 8,
+              "damageDealt": 382757,
+              "healing": 53552,
+              "damageTaken": 101593
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#8L98QP09J",
+            "name": "jmateusalves",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 11,
+              "trophies": 304
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 1,
+              "damageDealt": 331781,
+              "healing": 72082,
+              "damageTaken": 81482
+            }
+          },
+          {
+            "tag": "#8Y298YR0J",
+            "name": "🅩🅐🅓🅘🅐🅚",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 9,
+              "trophies": 802
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 394847,
+              "healing": 32195,
+              "damageTaken": 63023
+            }
+          },
+          {
+            "tag": "#RP0LY9JV2",
+            "name": "Anthony|<R>|👾",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 807
+            },
+            "stats": {
+              "kills": 11,
+              "deaths": 2,
+              "damageDealt": 343031,
+              "healing": 47101,
+              "damageTaken": 84738
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
