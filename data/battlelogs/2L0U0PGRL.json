@@ -584344,5 +584344,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261216T170247.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 316,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#2L0U0PGRL",
+        "name": "JOEL | FREEED🐸",
+        "brawler": {
+          "id": 16000047,
+          "name": "SQUEAK",
+          "power": 11,
+          "trophies": 1209
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000047,
+              "name": "SQUEAK",
+              "power": 11,
+              "trophies": 1209
+            },
+            "stats": {
+              "kills": 23,
+              "deaths": 2,
+              "damageDealt": 797106,
+              "healing": 28943,
+              "damageTaken": 64232
+            }
+          },
+          {
+            "tag": "#2JPYY8QVYL",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000073,
+              "name": "CHUCK",
+              "power": 11,
+              "trophies": 1184
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 5,
+              "damageDealt": 306618,
+              "healing": 28993,
+              "damageTaken": 104525
+            }
+          },
+          {
+            "tag": "#2CCR2LYRCL",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 10,
+              "trophies": 1187
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 6,
+              "damageDealt": 300619,
+              "healing": 35701,
+              "damageTaken": 109404
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2G2CJ0YYCL",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000106,
+              "name": "BOLT",
+              "power": 11,
+              "trophies": 1197
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 10,
+              "damageDealt": 96580,
+              "healing": 63681,
+              "damageTaken": 238203
+            }
+          },
+          {
+            "tag": "#RP00J2GRU",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 1195
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 11,
+              "damageDealt": 401053,
+              "healing": 26151,
+              "damageTaken": 143301
+            }
+          },
+          {
+            "tag": "#JV89V2J9V",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000040,
+              "name": "AMBER",
+              "power": 11,
+              "trophies": 1182
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 15,
+              "damageDealt": 265562,
+              "healing": 4114,
+              "damageTaken": 156064
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
