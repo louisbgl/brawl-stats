@@ -929098,5 +929098,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261217T122150.000Z",
+    "event": {
+      "id": 15001362,
+      "mode": "searchAndDestroy",
+      "modeId": 85,
+      "map": "Search & Destroy"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "challenge",
+      "result": "victory",
+      "duration": 91,
+      "trophyChange": 1,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000076,
+          "name": "KIT",
+          "power": 11,
+          "trophies": 0
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2VPL8LJ0PV",
+            "name": "Anonym 000",
+            "brawler": {
+              "id": 16000047,
+              "name": "SQUEAK",
+              "power": 11,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 20524,
+              "healing": 3952,
+              "damageTaken": 21052
+            }
+          },
+          {
+            "tag": "#2UVQVJQ0VC",
+            "name": "12345678910",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 11,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 16434,
+              "healing": 0,
+              "damageTaken": 32000
+            }
+          },
+          {
+            "tag": "#2UYG0UUJJ0",
+            "name": "zakd2018",
+            "brawler": {
+              "id": 16000070,
+              "name": "CORDELIUS",
+              "power": 11,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 27124,
+              "healing": 1365,
+              "damageTaken": 29365
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#80U0VG2UL2",
+            "name": "SAVINUSPRIME",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 23425,
+              "healing": 5424,
+              "damageTaken": 17424
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000076,
+              "name": "KIT",
+              "power": 11,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 38322,
+              "healing": 6448,
+              "damageTaken": 24370
+            }
+          },
+          {
+            "tag": "#80RPR29VRL",
+            "name": "[§UN] >_<{™}",
+            "brawler": {
+              "id": 16000058,
+              "name": "BONNIE",
+              "power": 11,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 20670,
+              "healing": 3900,
+              "damageTaken": 22288
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
