@@ -587724,5 +587724,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261217T160310.000Z",
+    "event": {
+      "id": 15000026,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinhole Punt"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 83,
+      "trophyChange": -3,
+      "starPlayer": {
+        "tag": "#2YGR0QC9C",
+        "name": "Bruno Kreten🍌",
+        "brawler": {
+          "id": 16000003,
+          "name": "BROCK",
+          "power": 11,
+          "trophies": 1190
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#JY9JC2QY2",
+            "name": "Suhrab 😈😈🤫🤫",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 1324
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 4200,
+              "healing": 10260,
+              "damageTaken": 21646,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#8QPPJYQQU",
+            "name": "yo soy duro",
+            "brawler": {
+              "id": 16000041,
+              "name": "LOU",
+              "power": 11,
+              "trophies": 754
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 16340,
+              "healing": 4740,
+              "damageTaken": 13060,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2YGR0QC9C",
+            "name": "Bruno Kreten🍌",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 1190
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 47210,
+              "healing": 4680,
+              "damageTaken": 16680,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#LGR9CLYQQ",
+            "name": "Steffkee",
+            "brawler": {
+              "id": 16000012,
+              "name": "CROW",
+              "power": 11,
+              "trophies": 1064
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 20700,
+              "healing": 0,
+              "damageTaken": 13820,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000084,
+              "name": "MOE",
+              "power": 10,
+              "trophies": 773
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 21426,
+              "healing": 5316,
+              "damageTaken": 28369,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#L0QLYV98J",
+            "name": "RONALDO",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 2013
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 9260,
+              "healing": 12999,
+              "damageTaken": 25561,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
