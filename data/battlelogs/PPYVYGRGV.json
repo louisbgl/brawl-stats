@@ -111149,5 +111149,186 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261217T125910.000Z",
+    "event": {
+      "id": 15000306,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Dueling Beetles"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "soloRanked",
+      "result": "defeat",
+      "duration": 106,
+      "starPlayer": {
+        "tag": "#2G2GRG2VG",
+        "name": "Hydro✝️",
+        "brawler": {
+          "id": 16000043,
+          "name": "EDGAR",
+          "power": 11,
+          "trophies": 11
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#PPYVYGRGV",
+            "name": "spiky",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 11
+            },
+            "bannedBrawler": {
+              "id": 16000006,
+              "name": "BARLEY"
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 34813,
+              "healing": 8412,
+              "damageTaken": 47412,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 6
+              }
+            }
+          },
+          {
+            "tag": "#JRJCQLVP",
+            "name": "dty-tt",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 11,
+              "trophies": 11
+            },
+            "bannedBrawler": {
+              "id": 16000069,
+              "name": "HANK"
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 5,
+              "damageDealt": 48958,
+              "healing": 4968,
+              "damageTaken": 79768,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 15
+              }
+            }
+          },
+          {
+            "tag": "#YPLURVCUU",
+            "name": "𝑳𝑬𝑿𝑼𝑺🫦",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 11
+            },
+            "bannedBrawler": {
+              "id": 16000022,
+              "name": "TICK"
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 7,
+              "damageDealt": 17214,
+              "healing": 11768,
+              "damageTaken": 68242,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 6
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2QRJ2PR98C",
+            "name": "Jane",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 11,
+              "trophies": 11
+            },
+            "bannedBrawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE"
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 31200,
+              "healing": 7998,
+              "damageTaken": 18180,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 41
+              }
+            }
+          },
+          {
+            "tag": "#2G2GRG2VG",
+            "name": "Hydro✝️",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 11
+            },
+            "bannedBrawler": {
+              "id": 16000006,
+              "name": "BARLEY"
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 2,
+              "damageDealt": 96050,
+              "healing": 47688,
+              "damageTaken": 63286,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 9
+              }
+            }
+          },
+          {
+            "tag": "#2CQQQPGPU8",
+            "name": "TLM/SK/JOKER",
+            "brawler": {
+              "id": 16000083,
+              "name": "CLANCY",
+              "power": 11,
+              "trophies": 11
+            },
+            "bannedBrawler": {
+              "id": 16000022,
+              "name": "TICK"
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 1,
+              "damageDealt": 68172,
+              "healing": 7299,
+              "damageTaken": 19519,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 31
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
