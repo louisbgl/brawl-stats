@@ -930302,5 +930302,138 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261217T130033.000Z",
+    "event": {
+      "id": 15001361,
+      "mode": "searchAndDestroy",
+      "modeId": 85,
+      "map": "Jingle Brawl the Way"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "challenge",
+      "result": "defeat",
+      "duration": 88,
+      "starPlayer": {
+        "tag": "#2RRPQLRRVJ",
+        "name": "HedgehogGoat",
+        "brawler": {
+          "id": 16000023,
+          "name": "LEON",
+          "power": 11,
+          "trophies": 703
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2RRPQLRRVJ",
+            "name": "HedgehogGoat",
+            "brawler": {
+              "id": 16000023,
+              "name": "LEON",
+              "power": 11,
+              "trophies": 703
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 36279,
+              "healing": 8580,
+              "damageTaken": 23214
+            }
+          },
+          {
+            "tag": "#LUGYRY0GV",
+            "name": "BB| hereszedő",
+            "brawler": {
+              "id": 16000054,
+              "name": "FANG",
+              "power": 11,
+              "trophies": 703
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 20747,
+              "healing": 6246,
+              "damageTaken": 21906
+            }
+          },
+          {
+            "tag": "#LCG9YCUGJ",
+            "name": "FASZGECI",
+            "brawler": {
+              "id": 16000102,
+              "name": "SIRIUS",
+              "power": 11,
+              "trophies": 703
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 26460,
+              "healing": 3930,
+              "damageTaken": 16470
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 11,
+              "trophies": 702
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 24491,
+              "healing": 3794,
+              "damageTaken": 24750
+            }
+          },
+          {
+            "tag": "#2Q2QVP8PUV",
+            "name": "miniminlucas",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 701
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 17478,
+              "healing": 14010,
+              "damageTaken": 30576
+            }
+          },
+          {
+            "tag": "#JQU0G2PYQ",
+            "name": "Просто Владик👀",
+            "brawler": {
+              "id": 16000035,
+              "name": "GALE",
+              "power": 11,
+              "trophies": 703
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 19621,
+              "healing": 4160,
+              "damageTaken": 28160
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
