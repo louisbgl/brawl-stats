@@ -930435,5 +930435,272 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261217T170843.000Z",
+    "event": {
+      "id": 15001361,
+      "mode": "searchAndDestroy",
+      "modeId": 85,
+      "map": "Jingle Brawl the Way"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "challenge",
+      "result": "victory",
+      "duration": 117,
+      "trophyChange": 1,
+      "starPlayer": {
+        "tag": "#PVCVC8LUG",
+        "name": "❄️snow❄️",
+        "brawler": {
+          "id": 16000002,
+          "name": "BULL",
+          "power": 11,
+          "trophies": 702
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#RPR2C88P0",
+            "name": "pasha",
+            "brawler": {
+              "id": 16000102,
+              "name": "SIRIUS",
+              "power": 11,
+              "trophies": 703
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 37947,
+              "healing": 884,
+              "damageTaken": 34884
+            }
+          },
+          {
+            "tag": "#YQL9PLQGC",
+            "name": "Levon",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 703
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 5,
+              "damageDealt": 37231,
+              "healing": 7270,
+              "damageTaken": 47270
+            }
+          },
+          {
+            "tag": "#8VU9L9GYU",
+            "name": "NAVI|HAYK",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 703
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 37796,
+              "healing": 0,
+              "damageTaken": 41164
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 11,
+              "trophies": 703
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 25537,
+              "healing": 19219,
+              "damageTaken": 34923
+            }
+          },
+          {
+            "tag": "#PVCVC8LUG",
+            "name": "❄️snow❄️",
+            "brawler": {
+              "id": 16000002,
+              "name": "BULL",
+              "power": 11,
+              "trophies": 702
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 4,
+              "damageDealt": 57569,
+              "healing": 6560,
+              "damageTaken": 46560
+            }
+          },
+          {
+            "tag": "#YPJPRQC0R",
+            "name": "𝒅𝒂𝒅𝒅𝒚𐇗",
+            "brawler": {
+              "id": 16000068,
+              "name": "MAISIE",
+              "power": 11,
+              "trophies": 702
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 3,
+              "damageDealt": 40212,
+              "healing": 6151,
+              "damageTaken": 31491
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261217T171307.000Z",
+    "event": {
+      "id": 15001361,
+      "mode": "searchAndDestroy",
+      "modeId": 85,
+      "map": "Jingle Brawl the Way"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "challenge",
+      "result": "defeat",
+      "duration": 109,
+      "starPlayer": {
+        "tag": "#9GJG2RLQ8",
+        "name": "Teecher",
+        "brawler": {
+          "id": 16000047,
+          "name": "SQUEAK",
+          "power": 11,
+          "trophies": 801
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000071,
+              "name": "DOUG",
+              "power": 11,
+              "trophies": 803
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 49164,
+              "healing": 17964,
+              "damageTaken": 57353
+            }
+          },
+          {
+            "tag": "#PUVP2QLC9",
+            "name": "SK [NANA]le pro",
+            "brawler": {
+              "id": 16000012,
+              "name": "CROW",
+              "power": 11,
+              "trophies": 803
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 36883,
+              "healing": 1428,
+              "damageTaken": 28904
+            }
+          },
+          {
+            "tag": "#9GJG2RLQ8",
+            "name": "Teecher",
+            "brawler": {
+              "id": 16000047,
+              "name": "SQUEAK",
+              "power": 11,
+              "trophies": 801
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 3,
+              "damageDealt": 59763,
+              "healing": 1482,
+              "damageTaken": 26582
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#GJPVLR0U",
+            "name": "edgar allan poe",
+            "brawler": {
+              "id": 16000071,
+              "name": "DOUG",
+              "power": 11,
+              "trophies": 803
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 24453,
+              "healing": 13643,
+              "damageTaken": 55960
+            }
+          },
+          {
+            "tag": "#LPGGQQ9LP",
+            "name": "EH|Aske|🐍🪓",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 802
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 28366,
+              "healing": 9770,
+              "damageTaken": 48250
+            }
+          },
+          {
+            "tag": "#RYQ2YGQJ9",
+            "name": "pichaloka",
+            "brawler": {
+              "id": 16000072,
+              "name": "PEARL",
+              "power": 11,
+              "trophies": 802
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 59505,
+              "healing": 1677,
+              "damageTaken": 42244
+            }
+          }
+        ]
+      ]
+    }
   }
 ]

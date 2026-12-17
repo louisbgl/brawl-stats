@@ -587882,5 +587882,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261217T170401.000Z",
+    "event": {
+      "id": 15000026,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinhole Punt"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 94,
+      "trophyChange": 12,
+      "starPlayer": {
+        "tag": "#GLCY0C8RV",
+        "name": "ツ ᴷⁱˡˡᵧₒᵤ",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 7,
+          "trophies": 0
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#29LUJVPGC",
+            "name": "Young Pemp",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 96
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 48920,
+              "healing": 0,
+              "damageTaken": 5864,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#GLCY0C8RV",
+            "name": "ツ ᴷⁱˡˡᵧₒᵤ",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 7,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 0,
+              "damageDealt": 45064,
+              "healing": 6983,
+              "damageTaken": 11015,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 1,
+              "trophies": 34
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 29644,
+              "healing": 1326,
+              "damageTaken": 11368,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GRGYCV8U8",
+            "name": "Chavito",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 9,
+              "trophies": 30
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 6,
+              "damageDealt": 20207,
+              "healing": 0,
+              "damageTaken": 37580,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2UCL8JY08Q",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 11,
+              "trophies": 52
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 1920,
+              "healing": 12020,
+              "damageTaken": 41180,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2CPUPV9VU0",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 11,
+              "trophies": 47
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 6120,
+              "healing": 5868,
+              "damageTaken": 44868,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
