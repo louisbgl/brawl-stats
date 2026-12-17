@@ -252589,5 +252589,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261217T111841.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 282,
+      "trophyChange": -10,
+      "starPlayer": {
+        "tag": "#2282RVCJRU",
+        "name": "julzukka",
+        "brawler": {
+          "id": 16000003,
+          "name": "BROCK",
+          "power": 11,
+          "trophies": 2062
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#VC0QV2PJ",
+            "name": "孤星淚",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 11,
+              "trophies": 1709
+            },
+            "stats": {
+              "kills": 12,
+              "deaths": 4,
+              "damageDealt": 383741,
+              "healing": 37126,
+              "damageTaken": 95226
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 2024
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 10,
+              "damageDealt": 285989,
+              "healing": 42502,
+              "damageTaken": 144302
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000048,
+              "name": "GROM",
+              "power": 11,
+              "trophies": 1379
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 279575,
+              "healing": 32227,
+              "damageTaken": 70398
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2282RVCJRU",
+            "name": "julzukka",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 2062
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 1,
+              "damageDealt": 549944,
+              "healing": 36135,
+              "damageTaken": 67077
+            }
+          },
+          {
+            "tag": "#828J9LGCR",
+            "name": "Suzune Horikita",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 2014
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 11,
+              "damageDealt": 224026,
+              "healing": 73664,
+              "damageTaken": 200664
+            }
+          },
+          {
+            "tag": "#9CCU8QV8G",
+            "name": "KC | Orskyles",
+            "brawler": {
+              "id": 16000080,
+              "name": "DRACO",
+              "power": 11,
+              "trophies": 2525
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 468409,
+              "healing": 82432,
+              "damageTaken": 109912
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
