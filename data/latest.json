@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "timestamp": "2026-12-18T00:15:17.316767+01:00",
+  "date": "2026-12-19",
+  "timestamp": "2026-12-19T00:15:17.000417+01:00",
   "clubs": [
     {
       "tag": "#80QPP8V8P",
@@ -9,7 +9,7 @@
       "type": "inviteOnly",
       "badgeId": 8000010,
       "requiredTrophies": 600,
-      "trophies": 859523,
+      "trophies": 859651,
       "members": [
         {
           "tag": "#98QG0VCJ2",
@@ -21,7 +21,7 @@
           "trophies": 153387,
           "highestTrophies": 153387,
           "totalPrestigeLevel": 128,
-          "fame": 192275,
+          "fame": 192285,
           "fameTierName": "ALIEN FAME I",
           "expLevel": 294,
           "expPoints": 441842,
@@ -6433,7 +6433,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.316913+01:00"
+          "timestamp": "2026-12-19T00:15:17.000670+01:00"
         },
         {
           "tag": "#LLJGJQVY",
@@ -10943,7 +10943,7 @@
               ],
               "buffies": {
                 "gadget": false,
-                "starPower": false,
+                "starPower": true,
                 "hyperCharge": false
               }
             },
@@ -12550,7 +12550,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.316959+01:00"
+          "timestamp": "2026-12-19T00:15:17.000718+01:00"
         },
         {
           "tag": "#R0CUY9PR",
@@ -12559,24 +12559,26 @@
           "icon": {
             "id": 28000378
           },
-          "trophies": 102617,
-          "highestTrophies": 102619,
+          "trophies": 102683,
+          "highestTrophies": 102683,
           "totalPrestigeLevel": 89,
-          "fame": 152670,
+          "fame": 152900,
           "fameTierName": "ALIEN FAME I",
           "expLevel": 201,
-          "expPoints": 207908,
+          "expPoints": 208022,
           "isQualifiedFromChampionshipChallenge": false,
-          "3vs3Victories": 10852,
+          "3vs3Victories": 10859,
           "soloVictories": 1561,
           "duoVictories": 1167,
           "bestRoboRumbleTime": 0,
           "bestTimeAsBigBrawler": 0,
-          "rankedSeasonId": 0,
-          "rankedRank": 0,
-          "rankedElo": 0,
-          "highestSeasonRankedRank": 0,
-          "highestSeasonRankedElo": 0,
+          "rankedSeasonId": 52,
+          "rankedRank": 4,
+          "rankedRankName": "SILVER I",
+          "rankedElo": 750,
+          "highestSeasonRankedRank": 4,
+          "highestSeasonRankedRankName": "SILVER I",
+          "highestSeasonRankedElo": 750,
           "highestAllTimeRankedRank": 15,
           "highestAllTimeRankedRankName": "MYTHIC III",
           "highestAllTimeRankedElo": 5549,
@@ -14355,10 +14357,10 @@
               "name": "EMZ",
               "power": 11,
               "rank": 5,
-              "trophies": 1483,
+              "trophies": 1493,
               "highestTrophies": 1519,
               "prestigeLevel": 1,
-              "currentWinStreak": 0,
+              "currentWinStreak": 1,
               "maxWinStreak": 10,
               "skin": {
                 "id": 29000535,
@@ -14708,8 +14710,8 @@
               "name": "SPROUT",
               "power": 11,
               "rank": 3,
-              "trophies": 717,
-              "highestTrophies": 723,
+              "trophies": 724,
+              "highestTrophies": 727,
               "prestigeLevel": 0,
               "currentWinStreak": 0,
               "maxWinStreak": 5,
@@ -15524,10 +15526,10 @@
               "name": "ASH",
               "power": 11,
               "rank": 4,
-              "trophies": 854,
-              "highestTrophies": 854,
+              "trophies": 862,
+              "highestTrophies": 866,
               "prestigeLevel": 0,
-              "currentWinStreak": 2,
+              "currentWinStreak": 0,
               "maxWinStreak": 4,
               "skin": {
                 "id": 29000603,
@@ -18785,11 +18787,11 @@
               "id": 16000107,
               "name": "NORI",
               "power": 11,
-              "rank": 1,
-              "trophies": 239,
-              "highestTrophies": 239,
+              "rank": 2,
+              "trophies": 250,
+              "highestTrophies": 250,
               "prestigeLevel": 0,
-              "currentWinStreak": 1,
+              "currentWinStreak": 2,
               "maxWinStreak": 14,
               "skin": {
                 "id": 29001640,
@@ -18844,10 +18846,10 @@
               "name": "WENDY",
               "power": 11,
               "rank": 1,
-              "trophies": 204,
-              "highestTrophies": 205,
+              "trophies": 214,
+              "highestTrophies": 214,
               "prestigeLevel": 0,
-              "currentWinStreak": 0,
+              "currentWinStreak": 1,
               "maxWinStreak": 13,
               "skin": {
                 "id": 29001653,
@@ -18894,11 +18896,11 @@
               "name": "COSMO",
               "power": 11,
               "rank": 1,
-              "trophies": 0,
-              "highestTrophies": 0,
+              "trophies": 10,
+              "highestTrophies": 10,
               "prestigeLevel": 0,
-              "currentWinStreak": 0,
-              "maxWinStreak": 0,
+              "currentWinStreak": 1,
+              "maxWinStreak": 1,
               "skin": {
                 "id": 29001756,
                 "name": "COSMO"
@@ -18917,9 +18919,67 @@
                 "starPower": false,
                 "hyperCharge": false
               }
+            },
+            {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 11,
+              "rank": 1,
+              "trophies": 10,
+              "highestTrophies": 10,
+              "prestigeLevel": 0,
+              "currentWinStreak": 1,
+              "maxWinStreak": 1,
+              "skin": {
+                "id": 29001757,
+                "name": "VINCE"
+              },
+              "gadgets": [],
+              "gears": [],
+              "starPowers": [],
+              "hyperCharges": [
+                {
+                  "id": 23001528,
+                  "name": "BUG SWARM"
+                }
+              ],
+              "buffies": {
+                "gadget": false,
+                "starPower": false,
+                "hyperCharge": false
+              }
+            },
+            {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "rank": 1,
+              "trophies": 0,
+              "highestTrophies": 0,
+              "prestigeLevel": 0,
+              "currentWinStreak": 0,
+              "maxWinStreak": 0,
+              "skin": {
+                "id": 29001883,
+                "name": "THUNDER FROGS"
+              },
+              "gadgets": [],
+              "gears": [],
+              "starPowers": [],
+              "hyperCharges": [
+                {
+                  "id": 23001500,
+                  "name": "TRIPLE THE TRICKS"
+                }
+              ],
+              "buffies": {
+                "gadget": false,
+                "starPower": false,
+                "hyperCharge": false
+              }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.317001+01:00"
+          "timestamp": "2026-12-19T00:15:17.000763+01:00"
         },
         {
           "tag": "#2L0U0PGRL",
@@ -18928,15 +18988,15 @@
           "icon": {
             "id": 28000545
           },
-          "trophies": 88377,
-          "highestTrophies": 88377,
+          "trophies": 88382,
+          "highestTrophies": 88387,
           "totalPrestigeLevel": 46,
-          "fame": 85312,
+          "fame": 85322,
           "fameTierName": "SOLAR FAME III",
           "expLevel": 194,
-          "expPoints": 194770,
+          "expPoints": 194862,
           "isQualifiedFromChampionshipChallenge": false,
-          "3vs3Victories": 8697,
+          "3vs3Victories": 8702,
           "soloVictories": 1486,
           "duoVictories": 1244,
           "bestRoboRumbleTime": 14,
@@ -19008,10 +19068,10 @@
               "name": "COLT",
               "power": 11,
               "rank": 5,
-              "trophies": 1219,
-              "highestTrophies": 1226,
+              "trophies": 1237,
+              "highestTrophies": 1237,
               "prestigeLevel": 1,
-              "currentWinStreak": 0,
+              "currentWinStreak": 1,
               "maxWinStreak": 7,
               "skin": {
                 "id": 29001018,
@@ -19160,8 +19220,8 @@
               "name": "RICO",
               "power": 11,
               "rank": 5,
-              "trophies": 1119,
-              "highestTrophies": 1125,
+              "trophies": 1110,
+              "highestTrophies": 1129,
               "prestigeLevel": 1,
               "currentWinStreak": 0,
               "maxWinStreak": 10,
@@ -19199,7 +19259,7 @@
               "buffies": {
                 "gadget": true,
                 "starPower": false,
-                "hyperCharge": false
+                "hyperCharge": true
               }
             },
             {
@@ -19596,7 +19656,7 @@
               "name": "POCO",
               "power": 11,
               "rank": 5,
-              "trophies": 1397,
+              "trophies": 1387,
               "highestTrophies": 1404,
               "prestigeLevel": 1,
               "currentWinStreak": 0,
@@ -19895,7 +19955,7 @@
               "name": "PENNY",
               "power": 11,
               "rank": 5,
-              "trophies": 1188,
+              "trophies": 1181,
               "highestTrophies": 1197,
               "prestigeLevel": 1,
               "currentWinStreak": 0,
@@ -20216,10 +20276,10 @@
               "name": "CARL",
               "power": 11,
               "rank": 5,
-              "trophies": 1163,
-              "highestTrophies": 1163,
+              "trophies": 1179,
+              "highestTrophies": 1179,
               "prestigeLevel": 1,
-              "currentWinStreak": 1,
+              "currentWinStreak": 2,
               "maxWinStreak": 9,
               "skin": {
                 "id": 29001289,
@@ -22812,7 +22872,7 @@
               "name": "SHADE",
               "power": 11,
               "rank": 5,
-              "trophies": 1046,
+              "trophies": 1040,
               "highestTrophies": 1051,
               "prestigeLevel": 1,
               "currentWinStreak": 0,
@@ -22888,10 +22948,10 @@
               "name": "MEEPLE",
               "power": 11,
               "rank": 4,
-              "trophies": 897,
-              "highestTrophies": 901,
+              "trophies": 907,
+              "highestTrophies": 907,
               "prestigeLevel": 0,
-              "currentWinStreak": 0,
+              "currentWinStreak": 1,
               "maxWinStreak": 11,
               "skin": {
                 "id": 29001106,
@@ -23306,7 +23366,7 @@
               "name": "PIERCE",
               "power": 11,
               "rank": 5,
-              "trophies": 1176,
+              "trophies": 1169,
               "highestTrophies": 1208,
               "prestigeLevel": 1,
               "currentWinStreak": 0,
@@ -23929,7 +23989,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.317039+01:00"
+          "timestamp": "2026-12-19T00:15:17.000807+01:00"
         },
         {
           "tag": "#Q0CQLYCVL",
@@ -28771,7 +28831,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.317077+01:00"
+          "timestamp": "2026-12-19T00:15:17.000847+01:00"
         },
         {
           "tag": "#YR8L09PRC",
@@ -28780,17 +28840,17 @@
           "icon": {
             "id": 28001239
           },
-          "trophies": 77622,
-          "highestTrophies": 77622,
+          "trophies": 77630,
+          "highestTrophies": 77647,
           "totalPrestigeLevel": 48,
-          "fame": 73928,
+          "fame": 73933,
           "fameTierName": "SOLAR FAME II",
           "expLevel": 189,
-          "expPoints": 184247,
+          "expPoints": 184333,
           "isQualifiedFromChampionshipChallenge": false,
-          "3vs3Victories": 8931,
+          "3vs3Victories": 8934,
           "soloVictories": 1053,
-          "duoVictories": 1694,
+          "duoVictories": 1695,
           "bestRoboRumbleTime": 14,
           "bestTimeAsBigBrawler": 0,
           "rankedSeasonId": 52,
@@ -29307,12 +29367,12 @@
             {
               "id": 16000010,
               "name": "EL PRIMO",
-              "power": 9,
+              "power": 11,
               "rank": 5,
-              "trophies": 1004,
-              "highestTrophies": 1004,
+              "trophies": 1019,
+              "highestTrophies": 1025,
               "prestigeLevel": 1,
-              "currentWinStreak": 1,
+              "currentWinStreak": 0,
               "maxWinStreak": 8,
               "skin": {
                 "id": 29000744,
@@ -29907,7 +29967,7 @@
               "name": "TICK",
               "power": 11,
               "rank": 5,
-              "trophies": 1498,
+              "trophies": 1492,
               "highestTrophies": 1507,
               "prestigeLevel": 1,
               "currentWinStreak": 0,
@@ -30406,7 +30466,7 @@
               "buffies": {
                 "gadget": false,
                 "starPower": false,
-                "hyperCharge": false
+                "hyperCharge": true
               }
             },
             {
@@ -32484,8 +32544,8 @@
               "name": "MELODIE",
               "power": 11,
               "rank": 4,
-              "trophies": 872,
-              "highestTrophies": 880,
+              "trophies": 871,
+              "highestTrophies": 884,
               "prestigeLevel": 0,
               "currentWinStreak": 0,
               "maxWinStreak": 13,
@@ -33796,7 +33856,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.317115+01:00"
+          "timestamp": "2026-12-19T00:15:17.000891+01:00"
         },
         {
           "tag": "#VQ9GJGL2",
@@ -38130,7 +38190,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.317148+01:00"
+          "timestamp": "2026-12-19T00:15:17.000928+01:00"
         },
         {
           "tag": "#Y9G0QL9GL",
@@ -41077,7 +41137,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.317172+01:00"
+          "timestamp": "2026-12-19T00:15:17.000958+01:00"
         },
         {
           "tag": "#JJ8P8URQC",
@@ -43172,7 +43232,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.317188+01:00"
+          "timestamp": "2026-12-19T00:15:17.000978+01:00"
         },
         {
           "tag": "#Y808UYR2",
@@ -47190,7 +47250,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.317218+01:00"
+          "timestamp": "2026-12-19T00:15:17.001009+01:00"
         },
         {
           "tag": "#P29UQJUGL",
@@ -50407,7 +50467,7 @@
               }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.317270+01:00"
+          "timestamp": "2026-12-19T00:15:17.001037+01:00"
         },
         {
           "tag": "#LPLYLJGGP",
@@ -53402,11 +53462,11 @@
               }
             }
           ],
-          "timestamp": "2026-12-18T00:15:17.317293+01:00"
+          "timestamp": "2026-12-19T00:15:17.001063+01:00"
         }
       ],
       "isFamilyFriendly": true,
-      "timestamp": "2026-12-18T00:15:17.317296+01:00"
+      "timestamp": "2026-12-19T00:15:17.001067+01:00"
     }
   ],
   "individual_players": [
@@ -56180,7 +56240,7 @@
           }
         }
       ],
-      "timestamp": "2026-12-18T00:15:17.317318+01:00"
+      "timestamp": "2026-12-19T00:15:17.001087+01:00"
     },
     {
       "tag": "#Q0CQLYCVL",
@@ -61022,7 +61082,7 @@
           }
         }
       ],
-      "timestamp": "2026-12-18T00:15:17.317357+01:00"
+      "timestamp": "2026-12-19T00:15:17.001127+01:00"
     },
     {
       "tag": "#PPYVYGRGV",
@@ -61037,9 +61097,9 @@
       "fame": 0,
       "fameTierName": "GLOBAL FAME I",
       "expLevel": 78,
-      "expPoints": 33072,
+      "expPoints": 33128,
       "isQualifiedFromChampionshipChallenge": false,
-      "3vs3Victories": 1571,
+      "3vs3Victories": 1573,
       "soloVictories": 270,
       "duoVictories": 300,
       "bestRoboRumbleTime": 2,
@@ -61047,7 +61107,7 @@
       "rankedSeasonId": 52,
       "rankedRank": 10,
       "rankedRankName": "DIAMOND I",
-      "rankedElo": 3467,
+      "rankedElo": 3369,
       "highestSeasonRankedRank": 11,
       "highestSeasonRankedRankName": "DIAMOND II",
       "highestSeasonRankedElo": 3613,
@@ -61881,7 +61941,7 @@
           ],
           "buffies": {
             "gadget": false,
-            "starPower": false,
+            "starPower": true,
             "hyperCharge": false
           }
         },
@@ -63798,7 +63858,7 @@
           }
         }
       ],
-      "timestamp": "2026-12-18T00:15:17.317368+01:00"
+      "timestamp": "2026-12-19T00:15:17.001138+01:00"
     }
   ]
 }
