@@ -606038,5 +606038,448 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261218T162429.000Z",
+    "event": {
+      "id": 15001107,
+      "mode": "duoShowdown",
+      "modeId": 9,
+      "map": "Truth"
+    },
+    "battle": {
+      "mode": "duoShowdown",
+      "type": "ranked",
+      "rank": 1,
+      "trophyChange": 12,
+      "teams": [
+        [
+          {
+            "tag": "#Y2RPU8UQ9",
+            "name": "¥CZ$",
+            "brawler": {
+              "id": 16000094,
+              "name": "KAZE",
+              "power": 11,
+              "trophies": 721
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 11,
+              "trophies": 872
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#UURRJL9U0",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000034,
+              "name": "JACKY",
+              "power": 11,
+              "trophies": 753
+            }
+          },
+          {
+            "tag": "#2J8R809R22",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 807
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YUQVJY898",
+            "name": "c0de: aurum",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 10,
+              "trophies": 817
+            }
+          },
+          {
+            "tag": "#2G29VUQL00",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 798
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2QR980URRL",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000016,
+              "name": "PAM",
+              "power": 11,
+              "trophies": 817
+            }
+          },
+          {
+            "tag": "#2J8Y2CCPYC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000017,
+              "name": "TARA",
+              "power": 11,
+              "trophies": 824
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#JR0P0Q8G0",
+            "name": "lakspaksoa",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 750
+            }
+          },
+          {
+            "tag": "#JPLGJ8C0J",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000035,
+              "name": "GALE",
+              "power": 11,
+              "trophies": 836
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261218T162719.000Z",
+    "event": {
+      "id": 15001270,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Bustling Business"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 101,
+      "trophyChange": -4,
+      "starPlayer": {
+        "tag": "#YR8L09PRC",
+        "name": "JOEL | Mommy",
+        "brawler": {
+          "id": 16000078,
+          "name": "MELODIE",
+          "power": 11,
+          "trophies": 884
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 1122
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 52444,
+              "healing": 10140,
+              "damageTaken": 14224,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 11,
+              "trophies": 884
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 1,
+              "damageDealt": 36656,
+              "healing": 9568,
+              "damageTaken": 23739,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2RJJG92QYU",
+            "name": "Pech gehabt",
+            "brawler": {
+              "id": 16000038,
+              "name": "SURGE",
+              "power": 11,
+              "trophies": 1118
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 25550,
+              "healing": 6672,
+              "damageTaken": 27558,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#R90GVQURQ",
+            "name": "FT|YAYA",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 9,
+              "trophies": 1144
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 26667,
+              "healing": 1000,
+              "damageTaken": 44790,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#GRCUV0VRQ",
+            "name": "Ken Kaneki",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 2090
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 6300,
+              "healing": 9700,
+              "damageTaken": 41700,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2Q9P2UQY2",
+            "name": "Takamura",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 1459
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 32554,
+              "healing": 2360,
+              "damageTaken": 28160,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261218T162958.000Z",
+    "event": {
+      "id": 15001270,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Bustling Business"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 120,
+      "trophyChange": -4,
+      "starPlayer": {
+        "tag": "#2LJL080JVC",
+        "name": "DAK",
+        "brawler": {
+          "id": 16000013,
+          "name": "POCO",
+          "power": 11,
+          "trophies": 1254
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#9CCYP8J8P",
+            "name": "Локомотив",
+            "brawler": {
+              "id": 16000041,
+              "name": "LOU",
+              "power": 11,
+              "trophies": 2000
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 24710,
+              "healing": 9100,
+              "damageTaken": 31723,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2LUQRR29P",
+            "name": "Vlospass",
+            "brawler": {
+              "id": 16000084,
+              "name": "MOE",
+              "power": 11,
+              "trophies": 2008
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 32484,
+              "healing": 12959,
+              "damageTaken": 33844,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2LJL080JVC",
+            "name": "DAK",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 1254
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 36390,
+              "healing": 39840,
+              "damageTaken": 39180,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 1116
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 54520,
+              "healing": 2340,
+              "damageTaken": 24698,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 11,
+              "trophies": 880
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 17608,
+              "healing": 4320,
+              "damageTaken": 36320,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2ULVCY8LP",
+            "name": "ostorsuna",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 1163
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 32619,
+              "healing": 7598,
+              "damageTaken": 32566,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
