@@ -589902,5 +589902,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261219T105927.000Z",
+    "event": {
+      "id": 15001242,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Silver Highlands"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 258,
+      "trophyChange": -8,
+      "starPlayer": {
+        "tag": "#UL99Y2LV",
+        "name": "изи лега",
+        "brawler": {
+          "id": 16000039,
+          "name": "COLETTE",
+          "power": 11,
+          "trophies": 1683
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#29YPVUPPU",
+            "name": "RAVEN✨🐦‍⬛",
+            "brawler": {
+              "id": 16000098,
+              "name": "ZIGGY",
+              "power": 11,
+              "trophies": 1014
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 0,
+              "damageDealt": 384871,
+              "healing": 50026,
+              "damageTaken": 60980
+            }
+          },
+          {
+            "tag": "#2YV0Q8V9CP",
+            "name": "Максим 228",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 2557
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 280394,
+              "healing": 22960,
+              "damageTaken": 50873
+            }
+          },
+          {
+            "tag": "#UL99Y2LV",
+            "name": "изи лега",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": 11,
+              "trophies": 1683
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 444272,
+              "healing": 30053,
+              "damageTaken": 59748
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000075,
+              "name": "MICO",
+              "power": 11,
+              "trophies": 1284
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 239891,
+              "healing": 68280,
+              "damageTaken": 121480
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 11,
+              "trophies": 1259
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 354639,
+              "healing": 30762,
+              "damageTaken": 85712
+            }
+          },
+          {
+            "tag": "#820QJUJ0CV",
+            "name": "САМОРОДОК ГАС",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 2551
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 6,
+              "damageDealt": 334000,
+              "healing": 13983,
+              "damageTaken": 69461
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
