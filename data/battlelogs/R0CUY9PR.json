@@ -113193,5 +113193,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261220T173348.000Z",
+    "event": {
+      "id": 15001249,
+      "mode": "airHockey",
+      "modeId": 45,
+      "map": "Arabesque"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 127,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#R0CUY9PR",
+        "name": "JOEL | Sobsh",
+        "brawler": {
+          "id": 16000106,
+          "name": "BOLT",
+          "power": 11,
+          "trophies": 239
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#R0CUY9PR",
+            "name": "JOEL | Sobsh",
+            "brawler": {
+              "id": 16000106,
+              "name": "BOLT",
+              "power": 11,
+              "trophies": 239
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 1,
+              "damageDealt": 58473,
+              "healing": 18744,
+              "damageTaken": 52545,
+              "modeStat": {
+                "type": "goals",
+                "value": 3
+              }
+            }
+          },
+          {
+            "tag": "#2UCUJGRGVC",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 252
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 49238,
+              "healing": 3934,
+              "damageTaken": 50542,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2CPL220822",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 10,
+              "trophies": 252
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 6,
+              "damageDealt": 29230,
+              "healing": 2223,
+              "damageTaken": 41243,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2CRLQ9QCY2",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 10,
+              "trophies": 240
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 42482,
+              "healing": 4815,
+              "damageTaken": 45050,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#2QQ0R2YCCY",
+            "name": "safeee",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 11,
+              "trophies": 234
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 3,
+              "damageDealt": 50035,
+              "healing": 12451,
+              "damageTaken": 53088,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2CQ00R000G",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000109,
+              "name": "COSMO",
+              "power": 11,
+              "trophies": 240
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 51813,
+              "healing": 2808,
+              "damageTaken": 38803,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
