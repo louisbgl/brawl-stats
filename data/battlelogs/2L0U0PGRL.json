@@ -596359,5 +596359,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261221T115637.000Z",
+    "event": {
+      "id": 15001054,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Match 1123581321"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 48,
+      "trophyChange": 14,
+      "starPlayer": {
+        "tag": "#9YYRGLL0U",
+        "name": "Leonz.-",
+        "brawler": {
+          "id": 16000036,
+          "name": "NANI",
+          "power": 11,
+          "trophies": 1341
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#20VQLC989P",
+            "name": "꧁ঔৣ☬$HĄĐØW☬ঔৣ꧂",
+            "brawler": {
+              "id": 16000037,
+              "name": "SPROUT",
+              "power": 10,
+              "trophies": 836
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 18764,
+              "healing": 2387,
+              "damageTaken": 6448,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000080,
+              "name": "DRACO",
+              "power": 9,
+              "trophies": 359
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 13561,
+              "healing": 11782,
+              "damageTaken": 17874,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#9YYRGLL0U",
+            "name": "Leonz.-",
+            "brawler": {
+              "id": 16000036,
+              "name": "NANI",
+              "power": 11,
+              "trophies": 1341
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 25540,
+              "healing": 2592,
+              "damageTaken": 12592,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2U90GQG988",
+            "name": "Baka prase",
+            "brawler": {
+              "id": 16000012,
+              "name": "CROW",
+              "power": 9,
+              "trophies": 828
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 12673,
+              "healing": 0,
+              "damageTaken": 15120,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2GQ98PLYU8",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 10,
+              "trophies": 869
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 9879,
+              "healing": 2455,
+              "damageTaken": 23545,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#VP2P8RGJ0",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 10,
+              "trophies": 872
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 14362,
+              "healing": 1530,
+              "damageTaken": 19200,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
