@@ -941846,5 +941846,162 @@
         }
       ]
     }
+  },
+  {
+    "battleTime": "20261221T144106.000Z",
+    "event": {
+      "id": 15000050,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Sneaky Fields"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 112,
+      "starPlayer": {
+        "tag": "#PVVGYRGQ8",
+        "name": "FUT|SHADOW",
+        "brawler": {
+          "id": 16000050,
+          "name": "GRIFF",
+          "power": 11,
+          "trophies": 2007
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#PYL980JC0",
+            "name": "D A Z L A K",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 1380
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 40716,
+              "healing": 0,
+              "damageTaken": 30000,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#9L0JJR09L",
+            "name": "Rip snakeThug",
+            "brawler": {
+              "id": 16000086,
+              "name": "SHADE",
+              "power": 11,
+              "trophies": 1368
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 44816,
+              "healing": 10966,
+              "damageTaken": 44966,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 1325
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 4,
+              "damageDealt": 39201,
+              "healing": 7920,
+              "damageTaken": 31920,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2LLCJQU0C",
+            "name": "davi-01",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 774
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 4,
+              "damageDealt": 56607,
+              "healing": 8240,
+              "damageTaken": 55780,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#PVVGYRGQ8",
+            "name": "FUT|SHADOW",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 2007
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 44674,
+              "healing": 7696,
+              "damageTaken": 36818,
+              "modeStat": {
+                "type": "goals",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#2V809YRQLY",
+            "name": "Mikki",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 9,
+              "trophies": 1331
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 5605,
+              "healing": 5495,
+              "damageTaken": 32135,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
