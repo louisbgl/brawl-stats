@@ -6946,7 +6946,12 @@
           "name": "EN PASSANT"
         }
       ],
-      "hyperCharges": [],
+      "hyperCharges": [
+        {
+          "id": 23001526,
+          "name": "WINNING POSITION"
+        }
+      ],
       "gears": [
         {
           "id": 62000000,
@@ -7003,7 +7008,12 @@
           "name": "DOUBLE OR NOTHING"
         }
       ],
-      "hyperCharges": [],
+      "hyperCharges": [
+        {
+          "id": 23001517,
+          "name": "ALL IN!"
+        }
+      ],
       "gears": [
         {
           "id": 62000000,
