@@ -113611,5 +113611,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261222T042948.000Z",
+    "event": {
+      "id": 15001054,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Match 1123581321"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 97,
+      "trophyChange": 11,
+      "starPlayer": {
+        "tag": "#9JPQJ8J9J",
+        "name": "MariusPro_364",
+        "brawler": {
+          "id": 16000110,
+          "name": "VINCE",
+          "power": 11,
+          "trophies": 1237
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2UP2QLJ089",
+            "name": "nightwing",
+            "brawler": {
+              "id": 16000102,
+              "name": "SIRIUS",
+              "power": 10,
+              "trophies": 940
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 28225,
+              "healing": 11919,
+              "damageTaken": 29711,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#YGJLVRQV2",
+            "name": "ゴJoReaperゴ",
+            "brawler": {
+              "id": 16000054,
+              "name": "FANG",
+              "power": 11,
+              "trophies": 696
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 23780,
+              "healing": 10561,
+              "damageTaken": 39361,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2UVUP9VRJV",
+            "name": "FROSIK / BS",
+            "brawler": {
+              "id": 16000083,
+              "name": "CLANCY",
+              "power": 7,
+              "trophies": 282
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 34911,
+              "healing": 7110,
+              "damageTaken": 19270,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#9JPQJ8J9J",
+            "name": "MariusPro_364",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 11,
+              "trophies": 1237
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 0,
+              "damageDealt": 56755,
+              "healing": 17638,
+              "damageTaken": 19114,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#PPYVYGRGV",
+            "name": "spiky",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 347
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 1,
+              "damageDealt": 14790,
+              "healing": 13070,
+              "damageTaken": 21500,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#80QRP09QY2",
+            "name": "{£golaa}",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 11,
+              "trophies": 635
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 16797,
+              "healing": 29050,
+              "damageTaken": 46302,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
