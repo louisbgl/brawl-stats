@@ -601492,5 +601492,929 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261223T180122.000Z",
+    "event": {
+      "id": 15001380,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Front Tackle"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 65,
+      "trophyChange": 11,
+      "starPlayer": {
+        "tag": "#2L0U0PGRL",
+        "name": "JOEL | FREEED🐸",
+        "brawler": {
+          "id": 16000078,
+          "name": "MELODIE",
+          "power": 11,
+          "trophies": 669
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000078,
+              "name": "MELODIE",
+              "power": 11,
+              "trophies": 669
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 24060,
+              "healing": 8320,
+              "damageTaken": 12400,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2CY09YC9QY",
+            "name": "bs|daviti12",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 4,
+              "trophies": 219
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 13617,
+              "healing": 3512,
+              "damageTaken": 12650,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#Y8YQL9YLQ",
+            "name": "MaljkiWuzHier🤍",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 1327
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 24406,
+              "healing": 0,
+              "damageTaken": 9280,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#20UQV8U2LU",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 698
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 15000,
+              "healing": 3120,
+              "damageTaken": 15120,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2QUGJYLVVP",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 705
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 7410,
+              "healing": 2451,
+              "damageTaken": 20293,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2QV802UPPU",
+            "name": "黑仔",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 774
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 2,
+              "damageDealt": 11920,
+              "healing": 10231,
+              "damageTaken": 26670,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261223T180404.000Z",
+    "event": {
+      "id": 15001023,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "In the Liminal"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 89,
+      "trophyChange": 12,
+      "starPlayer": {
+        "tag": "#P9V080YL8",
+        "name": "Shadowtail",
+        "brawler": {
+          "id": 16000110,
+          "name": "VINCE",
+          "power": 11,
+          "trophies": 297
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#P9V080YL8",
+            "name": "Shadowtail",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 11,
+              "trophies": 297
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 0,
+              "damageDealt": 41652,
+              "healing": 15853,
+              "damageTaken": 19763,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 28
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000059,
+              "name": "OTIS",
+              "power": 9,
+              "trophies": 347
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 30135,
+              "healing": 6736,
+              "damageTaken": 13216,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 34
+              }
+            }
+          },
+          {
+            "tag": "#PULR9PPJ2",
+            "name": "SK|93140🇩🇿☠️",
+            "brawler": {
+              "id": 16000016,
+              "name": "PAM",
+              "power": 11,
+              "trophies": 585
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 22823,
+              "healing": 18510,
+              "damageTaken": 34600,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 37
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YRC2208LL",
+            "name": "ZOUZOI_KUJO",
+            "brawler": {
+              "id": 16000041,
+              "name": "LOU",
+              "power": 11,
+              "trophies": 733
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 20801,
+              "healing": 5460,
+              "damageTaken": 39330,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 6
+              }
+            }
+          },
+          {
+            "tag": "#220CGV2L9Y",
+            "name": "sudy",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 551
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 6,
+              "damageDealt": 29326,
+              "healing": 3120,
+              "damageTaken": 31920,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 14
+              }
+            }
+          },
+          {
+            "tag": "#2RGPVPGRVV",
+            "name": "✌️dydy✌️",
+            "brawler": {
+              "id": 16000035,
+              "name": "GALE",
+              "power": 11,
+              "trophies": 519
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 17452,
+              "healing": 12480,
+              "damageTaken": 23360,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261223T180605.000Z",
+    "event": {
+      "id": 15001023,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "In the Liminal"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 71,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#2L0U0PGRL",
+        "name": "JOEL | FREEED🐸",
+        "brawler": {
+          "id": 16000046,
+          "name": "BELLE",
+          "power": 9,
+          "trophies": 338
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000046,
+              "name": "BELLE",
+              "power": 9,
+              "trophies": 338
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 0,
+              "damageDealt": 51152,
+              "healing": 0,
+              "damageTaken": 7573,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 52
+              }
+            }
+          },
+          {
+            "tag": "#GLGYR89LP",
+            "name": "🌌SALEM🌌",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 9,
+              "trophies": 394
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 21819,
+              "healing": 22285,
+              "damageTaken": 7758,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 52
+              }
+            }
+          },
+          {
+            "tag": "#QY0C0QGVR",
+            "name": "🇻🇪KEIS🇻🇪",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 9,
+              "trophies": 401
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 0,
+              "damageDealt": 50385,
+              "healing": 0,
+              "damageTaken": 9663,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 53
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#UL09UGUV0",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 7,
+              "trophies": 342
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 7951,
+              "healing": 9729,
+              "damageTaken": 38187,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 5
+              }
+            }
+          },
+          {
+            "tag": "#2GC9Y9P920",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 7,
+              "trophies": 423
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 6,
+              "damageDealt": 3580,
+              "healing": 0,
+              "damageTaken": 48000,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 7
+              }
+            }
+          },
+          {
+            "tag": "#GU9J8GL0R",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 8,
+              "trophies": 423
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 13463,
+              "healing": 5719,
+              "damageTaken": 37169,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 2
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261223T181018.000Z",
+    "event": {
+      "id": 15001023,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "In the Liminal"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 92,
+      "trophyChange": -1,
+      "starPlayer": {
+        "tag": "#2UCPGCQCQG",
+        "name": "Axel 63",
+        "brawler": {
+          "id": 16000076,
+          "name": "KIT",
+          "power": 11,
+          "trophies": 286
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2UCPGCQCQG",
+            "name": "Axel 63",
+            "brawler": {
+              "id": 16000076,
+              "name": "KIT",
+              "power": 11,
+              "trophies": 286
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 3,
+              "damageDealt": 31620,
+              "healing": 7553,
+              "damageTaken": 27693,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 5
+              }
+            }
+          },
+          {
+            "tag": "#2R202J8UGL",
+            "name": "porkipik63",
+            "brawler": {
+              "id": 16000016,
+              "name": "PAM",
+              "power": 11,
+              "trophies": 670
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 32052,
+              "healing": 27131,
+              "damageTaken": 77573,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 30
+              }
+            }
+          },
+          {
+            "tag": "#2VJCUCJ8G",
+            "name": "keromi",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 9,
+              "trophies": 547
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 10512,
+              "healing": 39590,
+              "damageTaken": 32368,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 38
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000098,
+              "name": "ZIGGY",
+              "power": 9,
+              "trophies": 230
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 52316,
+              "healing": 2244,
+              "damageTaken": 22584,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 8
+              }
+            }
+          },
+          {
+            "tag": "#8L98VJUQ0",
+            "name": "MarcinMotyka",
+            "brawler": {
+              "id": 16000046,
+              "name": "BELLE",
+              "power": 11,
+              "trophies": 888
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 52068,
+              "healing": 0,
+              "damageTaken": 34800,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 7
+              }
+            }
+          },
+          {
+            "tag": "#GV0RL9CUQ",
+            "name": "MMM_gatofe",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 5,
+              "trophies": 388
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 33250,
+              "healing": 0,
+              "damageTaken": 16800,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 2
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261223T181215.000Z",
+    "event": {
+      "id": 15001023,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "In the Liminal"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 89,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#92JR9V0U9",
+        "name": "PRIO|Aggressor",
+        "brawler": {
+          "id": 16000113,
+          "name": "RUBY",
+          "power": 11,
+          "trophies": 228
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#L28QC29PR",
+            "name": "Pigoni",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 285
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 0,
+              "damageDealt": 42781,
+              "healing": 8384,
+              "damageTaken": 8384,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000098,
+              "name": "ZIGGY",
+              "power": 9,
+              "trophies": 229
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 31835,
+              "healing": 3740,
+              "damageTaken": 8492,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 56
+              }
+            }
+          },
+          {
+            "tag": "#92JR9V0U9",
+            "name": "PRIO|Aggressor",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 11,
+              "trophies": 228
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 1,
+              "damageDealt": 46894,
+              "healing": 8273,
+              "damageTaken": 14873,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 16
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2G0YLYU9YV",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 10,
+              "trophies": 241
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 7120,
+              "healing": 11165,
+              "damageTaken": 32030,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2GUCPL0VGL",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 9,
+              "trophies": 257
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 7,
+              "damageDealt": 12734,
+              "healing": 0,
+              "damageTaken": 37800,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 4
+              }
+            }
+          },
+          {
+            "tag": "#2C88QRYU8G",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000047,
+              "name": "SQUEAK",
+              "power": 8,
+              "trophies": 235
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 8,
+              "damageDealt": 11895,
+              "healing": 0,
+              "damageTaken": 51680,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 3
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261223T181643.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 215,
+      "trophyChange": 16,
+      "starPlayer": {
+        "tag": "#2YU98P2R",
+        "name": "jhonnyJR",
+        "brawler": {
+          "id": 16000026,
+          "name": "BIBI",
+          "power": 11,
+          "trophies": 1195
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Y88CPQGGU",
+            "name": "FCF|Sebi",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 9,
+              "trophies": 533
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 7,
+              "damageDealt": 219783,
+              "healing": 32660,
+              "damageTaken": 81393
+            }
+          },
+          {
+            "tag": "#800YQ8RQV8",
+            "name": "GGEZ/~FACİYA~",
+            "brawler": {
+              "id": 16000059,
+              "name": "OTIS",
+              "power": 11,
+              "trophies": 901
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 6,
+              "damageDealt": 221437,
+              "healing": 12138,
+              "damageTaken": 75078
+            }
+          },
+          {
+            "tag": "#2G08GCUVJ",
+            "name": "♤ULU KURT♤",
+            "brawler": {
+              "id": 16000073,
+              "name": "CHUCK",
+              "power": 11,
+              "trophies": 146
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 8,
+              "damageDealt": 139861,
+              "healing": 14081,
+              "damageTaken": 114968
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#P8Q28R22J",
+            "name": "shadowdestructo",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 1455
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 291706,
+              "healing": 14944,
+              "damageTaken": 57033
+            }
+          },
+          {
+            "tag": "#2YU98P2R",
+            "name": "jhonnyJR",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 1195
+            },
+            "stats": {
+              "kills": 12,
+              "deaths": 2,
+              "damageDealt": 337529,
+              "healing": 96282,
+              "damageTaken": 127532
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000098,
+              "name": "ZIGGY",
+              "power": 9,
+              "trophies": 239
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 1,
+              "damageDealt": 291303,
+              "healing": 8949,
+              "damageTaken": 29910
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
