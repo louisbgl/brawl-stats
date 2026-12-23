@@ -254331,5 +254331,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261223T210416.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 290,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000100,
+          "name": "GIGI",
+          "power": 11,
+          "trophies": 641
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#20PUCLUYJ",
+            "name": "JuicyVi",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 9,
+              "trophies": 278
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 11,
+              "damageDealt": 215687,
+              "healing": 32410,
+              "damageTaken": 87214
+            }
+          },
+          {
+            "tag": "#2UG0GGPQLR",
+            "name": "çınarbabapro",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 1240
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 381338,
+              "healing": 44656,
+              "damageTaken": 75508
+            }
+          },
+          {
+            "tag": "#2GRJY20888",
+            "name": "AnyaAronHero",
+            "brawler": {
+              "id": 16000025,
+              "name": "CARL",
+              "power": 9,
+              "trophies": 287
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 8,
+              "damageDealt": 386858,
+              "healing": 16116,
+              "damageTaken": 107870
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#GLV9UYUC8",
+            "name": "ztMalek",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 988
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 4,
+              "damageDealt": 299229,
+              "healing": 34662,
+              "damageTaken": 85727
+            }
+          },
+          {
+            "tag": "#P2G00JQ0V",
+            "name": "aura_berry!",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 11,
+              "trophies": 533
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 4,
+              "damageDealt": 171333,
+              "healing": 33843,
+              "damageTaken": 71937
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 641
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 0,
+              "damageDealt": 553678,
+              "healing": 103735,
+              "damageTaken": 117692
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
