@@ -943091,5 +943091,162 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261223T110224.000Z",
+    "event": {
+      "id": 15000082,
+      "mode": "bounty",
+      "modeId": 3,
+      "map": "Layer Cake"
+    },
+    "battle": {
+      "mode": "bounty",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 73,
+      "starPlayer": {
+        "tag": "#2LL2P8LC",
+        "name": "егор шип 777",
+        "brawler": {
+          "id": 16000043,
+          "name": "EDGAR",
+          "power": 11,
+          "trophies": 1190
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q22VR8LLP",
+            "name": "mnomesyn",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 510
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 21925,
+              "healing": 3356,
+              "damageTaken": 40040,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#2CU8Q2UQQ8",
+            "name": "SixSeven67",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 1815
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 24717,
+              "healing": 5898,
+              "damageTaken": 31920,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 5
+              }
+            }
+          },
+          {
+            "tag": "#28YPV9G2G2",
+            "name": "JHE_16",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 1035
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 21162,
+              "healing": 46198,
+              "damageTaken": 42320,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 2
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000076,
+              "name": "KIT",
+              "power": 11,
+              "trophies": 1158
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 1,
+              "damageDealt": 34580,
+              "healing": 13135,
+              "damageTaken": 14470,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 2
+              }
+            }
+          },
+          {
+            "tag": "#89P98C8LQ",
+            "name": "Dodo_",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 1009
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 44912,
+              "healing": 8826,
+              "damageTaken": 8826,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 3
+              }
+            }
+          },
+          {
+            "tag": "#2LL2P8LC",
+            "name": "егор шип 777",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 1190
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 3,
+              "damageDealt": 34788,
+              "healing": 12509,
+              "damageTaken": 44508,
+              "modeStat": {
+                "type": "bountyStars",
+                "value": 16
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
