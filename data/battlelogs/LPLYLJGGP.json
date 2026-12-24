@@ -18251,5 +18251,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261224T120020.000Z",
+    "event": {
+      "id": 15001023,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "In the Liminal"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 73,
+      "trophyChange": 14,
+      "starPlayer": {
+        "tag": "#LPLYLJGGP",
+        "name": "JOEL | roro",
+        "brawler": {
+          "id": 16000018,
+          "name": "DARRYL",
+          "power": 9,
+          "trophies": 367
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2UPP88UQP0",
+            "name": "SOUFOURRY",
+            "brawler": {
+              "id": 16000014,
+              "name": "BO",
+              "power": 11,
+              "trophies": 159
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 0,
+              "damageDealt": 26570,
+              "healing": 1472,
+              "damageTaken": 2144,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 35
+              }
+            }
+          },
+          {
+            "tag": "#2YVJPYQCVR",
+            "name": "NeXoR",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 9,
+              "trophies": 235
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 32558,
+              "healing": 1122,
+              "damageTaken": 1122,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 37
+              }
+            }
+          },
+          {
+            "tag": "#LPLYLJGGP",
+            "name": "JOEL | roro",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 9,
+              "trophies": 367
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 0,
+              "damageDealt": 30820,
+              "healing": 8724,
+              "damageTaken": 10968,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 39
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GQCGYRLGU",
+            "name": "walter.it.1105",
+            "brawler": {
+              "id": 16000082,
+              "name": "BERRY",
+              "power": 8,
+              "trophies": 252
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 7128,
+              "healing": 3570,
+              "damageTaken": 24548,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2GR8YGCLV8",
+            "name": "авпллмдпдпжпзжа",
+            "brawler": {
+              "id": 16000058,
+              "name": "BONNIE",
+              "power": 9,
+              "trophies": 255
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 3,
+              "damageDealt": 4392,
+              "healing": 12870,
+              "damageTaken": 40992,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 3
+              }
+            }
+          },
+          {
+            "tag": "#2QP88LUGUQ",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 9,
+              "trophies": 238
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 2714,
+              "healing": 2808,
+              "damageTaken": 24408,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 3
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]

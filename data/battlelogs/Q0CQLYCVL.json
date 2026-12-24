@@ -945946,5 +945946,319 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261224T122553.000Z",
+    "event": {
+      "id": 15000011,
+      "mode": "gemGrab",
+      "modeId": 0,
+      "map": "Undermine"
+    },
+    "battle": {
+      "mode": "gemGrab",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 85,
+      "starPlayer": {
+        "tag": "#2Q92GC8G08",
+        "name": "xsantrix|kb",
+        "brawler": {
+          "id": 16000030,
+          "name": "EMZ",
+          "power": 11,
+          "trophies": 202
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000023,
+              "name": "LEON",
+              "power": 11,
+              "trophies": 256
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 67452,
+              "healing": 8900,
+              "damageTaken": 20008,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2UU0Y8PCP2",
+            "name": "brawlzecs007",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 241
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 19632,
+              "healing": 4488,
+              "damageTaken": 20052,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2Q92GC8G08",
+            "name": "xsantrix|kb",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 202
+            },
+            "stats": {
+              "kills": 12,
+              "deaths": 1,
+              "damageDealt": 61373,
+              "healing": 13716,
+              "damageTaken": 21516,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 13
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2CQ09R0PYQ",
+            "name": "@talebrawl",
+            "brawler": {
+              "id": 16000018,
+              "name": "DARRYL",
+              "power": 11,
+              "trophies": 232
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 7,
+              "damageDealt": 11762,
+              "healing": 0,
+              "damageTaken": 73150,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2U8J0GGU90",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000048,
+              "name": "GROM",
+              "power": 11,
+              "trophies": 229
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 6,
+              "damageDealt": 19232,
+              "healing": 0,
+              "damageTaken": 36805,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#298902L9C2",
+            "name": "tg bladebots_bs",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": 11,
+              "trophies": 234
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 7,
+              "damageDealt": 30582,
+              "healing": 702,
+              "damageTaken": 38502,
+              "modeStat": {
+                "type": "gemsHeld",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261224T122905.000Z",
+    "event": {
+      "id": 15000050,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Sneaky Fields"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 144,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000050,
+          "name": "GRIFF",
+          "power": 11,
+          "trophies": 1294
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2VGRQUY0YU",
+            "name": "brawl star",
+            "brawler": {
+              "id": 16000075,
+              "name": "MICO",
+              "power": 11,
+              "trophies": 361
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 4,
+              "damageDealt": 40464,
+              "healing": 17001,
+              "damageTaken": 49522,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#8GG9GP00J",
+            "name": "Atahan",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 11,
+              "trophies": 24
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 6,
+              "damageDealt": 29299,
+              "healing": 4329,
+              "damageTaken": 49200,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 1294
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 2,
+              "damageDealt": 96159,
+              "healing": 24964,
+              "damageTaken": 45968,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2VPQL0L9R2",
+            "name": "tomson",
+            "brawler": {
+              "id": 16000094,
+              "name": "KAZE",
+              "power": 11,
+              "trophies": 1002
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 7,
+              "damageDealt": 52287,
+              "healing": 14654,
+              "damageTaken": 72054,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2VLL2UC020",
+            "name": "Smartix 33",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 210
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 9,
+              "damageDealt": 46797,
+              "healing": 8308,
+              "damageTaken": 62308,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#J8J8QL80",
+            "name": "magic",
+            "brawler": {
+              "id": 16000009,
+              "name": "DYNAMIKE",
+              "power": 11,
+              "trophies": 1009
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 5,
+              "damageDealt": 45606,
+              "healing": 1560,
+              "damageTaken": 31560,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
