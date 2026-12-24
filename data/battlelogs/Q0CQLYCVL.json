@@ -946260,5 +946260,295 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261224T123127.000Z",
+    "event": {
+      "id": 15000527,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Open Zone"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 85,
+      "starPlayer": {
+        "tag": "#YUJGRLGJY",
+        "name": "Тихон",
+        "brawler": {
+          "id": 16000094,
+          "name": "KAZE",
+          "power": 11,
+          "trophies": 1182
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2Y290Q9QP",
+            "name": "Tornado",
+            "brawler": {
+              "id": 16000025,
+              "name": "CARL",
+              "power": 11,
+              "trophies": 500
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 13543,
+              "healing": 15788,
+              "damageTaken": 32588,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 45
+              }
+            }
+          },
+          {
+            "tag": "#YUJGRLGJY",
+            "name": "Тихон",
+            "brawler": {
+              "id": 16000094,
+              "name": "KAZE",
+              "power": 11,
+              "trophies": 1182
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 4,
+              "damageDealt": 38523,
+              "healing": 0,
+              "damageTaken": 38396,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 8
+              }
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000031,
+              "name": "MR. P",
+              "power": 11,
+              "trophies": 1007
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 0,
+              "damageDealt": 33483,
+              "healing": 13917,
+              "damageTaken": 13917,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 27
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2UVR2VVJJQ",
+            "name": "merlogem",
+            "brawler": {
+              "id": 16000012,
+              "name": "CROW",
+              "power": 11,
+              "trophies": 593
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 19880,
+              "healing": 3220,
+              "damageTaken": 29820,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 4
+              }
+            }
+          },
+          {
+            "tag": "#2CJRRYJ2CR",
+            "name": "brawl stars",
+            "brawler": {
+              "id": 16000023,
+              "name": "LEON",
+              "power": 11,
+              "trophies": 1308
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 31486,
+              "healing": 3402,
+              "damageTaken": 26242,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 7
+              }
+            }
+          },
+          {
+            "tag": "#2RRQQYGCPG",
+            "name": "SK /Hyra",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 458
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 33535,
+              "healing": 12003,
+              "damageTaken": 29487,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 3
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261224T123433.000Z",
+    "event": {
+      "id": 15001364,
+      "mode": "searchAndDestroy",
+      "modeId": 85,
+      "map": "Brawlidays Miracle"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 149,
+      "starPlayer": {
+        "tag": "#Q0CQLYCVL",
+        "name": "JOEL | Nexlein",
+        "brawler": {
+          "id": 16000076,
+          "name": "KIT",
+          "power": 11,
+          "trophies": 1161
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2UCLYVPR8C",
+            "name": "81",
+            "brawler": {
+              "id": 16000069,
+              "name": "HANK",
+              "power": 11,
+              "trophies": 317
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 5,
+              "damageDealt": 24328,
+              "healing": 17498,
+              "damageTaken": 83498
+            }
+          },
+          {
+            "tag": "#22V2P92Y8",
+            "name": "Kevin",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 1457
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 3,
+              "damageDealt": 53279,
+              "healing": 25087,
+              "damageTaken": 50522
+            }
+          },
+          {
+            "tag": "#2LRRJVR8VP",
+            "name": "Wafl🥞",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 1069
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 7,
+              "damageDealt": 44858,
+              "healing": 0,
+              "damageTaken": 54600
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2CLL8PQULQ",
+            "name": "CODE: Gameing",
+            "brawler": {
+              "id": 16000038,
+              "name": "SURGE",
+              "power": 11,
+              "trophies": 1302
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 5,
+              "damageDealt": 83902,
+              "healing": 4390,
+              "damageTaken": 40625
+            }
+          },
+          {
+            "tag": "#2JGVUP80CY",
+            "name": "🔵_DANGOD_🔵",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 11,
+              "trophies": 113
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 45457,
+              "healing": 14610,
+              "damageTaken": 48210
+            }
+          },
+          {
+            "tag": "#Q0CQLYCVL",
+            "name": "JOEL | Nexlein",
+            "brawler": {
+              "id": 16000076,
+              "name": "KIT",
+              "power": 11,
+              "trophies": 1161
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 4,
+              "damageDealt": 59261,
+              "healing": 8830,
+              "damageTaken": 33630
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
