@@ -224311,5 +224311,138 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261225T110821.000Z",
+    "event": {
+      "id": 15001241,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Crimson Divide"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 203,
+      "starPlayer": {
+        "tag": "#CPRQ88PL",
+        "name": "luc",
+        "brawler": {
+          "id": 16000063,
+          "name": "CHESTER",
+          "power": 7,
+          "trophies": 66
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#CPRQ88PL",
+            "name": "luc",
+            "brawler": {
+              "id": 16000063,
+              "name": "CHESTER",
+              "power": 7,
+              "trophies": 66
+            },
+            "stats": {
+              "kills": 17,
+              "deaths": 0,
+              "damageDealt": 277535,
+              "healing": 27701,
+              "damageTaken": 33241
+            }
+          },
+          {
+            "tag": "#22928CPV0Y",
+            "name": "013",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 1,
+              "trophies": 44
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 114693,
+              "healing": 3962,
+              "damageTaken": 20160
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 15
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 126033,
+              "healing": 17722,
+              "damageTaken": 37522
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2Q9VCGRQLC",
+            "name": "victoria",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 5,
+              "trophies": 47
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 9,
+              "damageDealt": 63294,
+              "healing": 9610,
+              "damageTaken": 67526
+            }
+          },
+          {
+            "tag": "#2P0RC2LJ80",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000093,
+              "name": "JAE-YONG",
+              "power": 7,
+              "trophies": 47
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 7,
+              "damageDealt": 107296,
+              "healing": 4538,
+              "damageTaken": 54918
+            }
+          },
+          {
+            "tag": "#2G9YQ9RQ9J",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 6,
+              "trophies": 49
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 10,
+              "damageDealt": 72642,
+              "healing": 1092,
+              "damageTaken": 60642
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
