@@ -620353,5 +620353,163 @@
         }
       ]
     }
+  },
+  {
+    "battleTime": "20261225T165924.000Z",
+    "event": {
+      "id": 15000025,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Triple Dribble"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 100,
+      "trophyChange": 10,
+      "starPlayer": {
+        "tag": "#QRGQG8UPG",
+        "name": "samfobar",
+        "brawler": {
+          "id": 16000063,
+          "name": "CHESTER",
+          "power": 11,
+          "trophies": 1298
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000061,
+              "name": "GUS",
+              "power": 11,
+              "trophies": 646
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 1,
+              "damageDealt": 53626,
+              "healing": 22656,
+              "damageTaken": 30624,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#QRGQG8UPG",
+            "name": "samfobar",
+            "brawler": {
+              "id": 16000063,
+              "name": "CHESTER",
+              "power": 11,
+              "trophies": 1298
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 0,
+              "damageDealt": 57780,
+              "healing": 4267,
+              "damageTaken": 8544,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 9,
+              "trophies": 891
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 1,
+              "damageDealt": 47314,
+              "healing": 9639,
+              "damageTaken": 19418,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2RP2PVJRG2",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 10,
+              "trophies": 958
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 2,
+              "damageDealt": 24306,
+              "healing": 24117,
+              "damageTaken": 45289,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#JGL0Q0JQU",
+            "name": "zer0_bot",
+            "brawler": {
+              "id": 16000010,
+              "name": "EL PRIMO",
+              "power": 9,
+              "trophies": 932
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 17887,
+              "healing": 10647,
+              "damageTaken": 69147,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2QRPQGLUQJ",
+            "name": "lalo",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 10,
+              "trophies": 941
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 4,
+              "damageDealt": 16393,
+              "healing": 16164,
+              "damageTaken": 44284,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
