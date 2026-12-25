@@ -224712,5 +224712,138 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261225T131032.000Z",
+    "event": {
+      "id": 15001241,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Crimson Divide"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 182,
+      "starPlayer": {
+        "tag": "#2U9RL0UYCL",
+        "name": "Krzysztof",
+        "brawler": {
+          "id": 16000091,
+          "name": "LUMI",
+          "power": 7,
+          "trophies": 93
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#22QUJYCC8",
+            "name": "Zhivko",
+            "brawler": {
+              "id": 16000101,
+              "name": "GLOWY",
+              "power": 8,
+              "trophies": 67
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 1,
+              "damageDealt": 83347,
+              "healing": 74795,
+              "damageTaken": 40226
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 48
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 122277,
+              "healing": 4734,
+              "damageTaken": 44064
+            }
+          },
+          {
+            "tag": "#2U9RL0UYCL",
+            "name": "Krzysztof",
+            "brawler": {
+              "id": 16000091,
+              "name": "LUMI",
+              "power": 7,
+              "trophies": 93
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 182338,
+              "healing": 0,
+              "damageTaken": 47949
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2GC0890VV8",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000008,
+              "name": "NITA",
+              "power": 8,
+              "trophies": 77
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 6,
+              "damageDealt": 134606,
+              "healing": 6672,
+              "damageTaken": 55215
+            }
+          },
+          {
+            "tag": "#UPPRLQPU9",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000017,
+              "name": "TARA",
+              "power": 7,
+              "trophies": 55
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 8,
+              "damageDealt": 126556,
+              "healing": 6888,
+              "damageTaken": 59028
+            }
+          },
+          {
+            "tag": "#2RGJVJUCRQ",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000028,
+              "name": "SANDY",
+              "power": 8,
+              "trophies": 60
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 6,
+              "damageDealt": 185307,
+              "healing": 10000,
+              "damageTaken": 67806
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
