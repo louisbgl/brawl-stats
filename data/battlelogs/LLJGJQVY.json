@@ -954295,5 +954295,319 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261226T215512.000Z",
+    "event": {
+      "id": 15000292,
+      "mode": "hotZone",
+      "modeId": 17,
+      "map": "Open Business"
+    },
+    "battle": {
+      "mode": "hotZone",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 125,
+      "starPlayer": {
+        "tag": "#20U9UY2LR",
+        "name": "Myaradise🌙",
+        "brawler": {
+          "id": 16000047,
+          "name": "SQUEAK",
+          "power": 11,
+          "trophies": 2172
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#20U9UY2LR",
+            "name": "Myaradise🌙",
+            "brawler": {
+              "id": 16000047,
+              "name": "SQUEAK",
+              "power": 11,
+              "trophies": 2172
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 2,
+              "damageDealt": 76639,
+              "healing": 5928,
+              "damageTaken": 25572,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 39
+              }
+            }
+          },
+          {
+            "tag": "#PLVLJJJ22",
+            "name": "Kageyoshii",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 1101
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 5,
+              "damageDealt": 50190,
+              "healing": 32447,
+              "damageTaken": 74803,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 19
+              }
+            }
+          },
+          {
+            "tag": "#9LCY22QVU",
+            "name": "Anamatu07",
+            "brawler": {
+              "id": 16000014,
+              "name": "BO",
+              "power": 11,
+              "trophies": 506
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 49056,
+              "healing": 7410,
+              "damageTaken": 44738,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 47
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000073,
+              "name": "CHUCK",
+              "power": 11,
+              "trophies": 1492
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 5,
+              "damageDealt": 50513,
+              "healing": 3536,
+              "damageTaken": 56610,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 29
+              }
+            }
+          },
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000039,
+              "name": "COLETTE",
+              "power": 11,
+              "trophies": 2004
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 5,
+              "damageDealt": 55818,
+              "healing": 7985,
+              "damageTaken": 48515,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 20
+              }
+            }
+          },
+          {
+            "tag": "#P0JJRG2V9",
+            "name": "Detka🦋",
+            "brawler": {
+              "id": 16000013,
+              "name": "POCO",
+              "power": 11,
+              "trophies": 2016
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 38782,
+              "healing": 44364,
+              "damageTaken": 70760,
+              "modeStat": {
+                "type": "hotZoneTime",
+                "value": 17
+              }
+            }
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "battleTime": "20261226T215830.000Z",
+    "event": {
+      "id": 15000019,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "Safe Zone"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 150,
+      "starPlayer": {
+        "tag": "#802CYVRCV",
+        "name": "Xtores",
+        "brawler": {
+          "id": 16000007,
+          "name": "JESSIE",
+          "power": 11,
+          "trophies": 498
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2CQQ9Y898R",
+            "name": "Твой папочка",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 1613
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 6,
+              "damageDealt": 50171,
+              "healing": 5630,
+              "damageTaken": 41630,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 15500
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 11,
+              "trophies": 1253
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 6,
+              "damageDealt": 50901,
+              "healing": 4030,
+              "damageTaken": 41230,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 7085
+              }
+            }
+          },
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 1040
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 2,
+              "damageDealt": 39646,
+              "healing": 8242,
+              "damageTaken": 24922,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 42180
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#JPPRQV2C8",
+            "name": "The G.O.A.T $$$",
+            "brawler": {
+              "id": 16000015,
+              "name": "PIPER",
+              "power": 11,
+              "trophies": 1061
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 7,
+              "damageDealt": 24643,
+              "healing": 5346,
+              "damageTaken": 44546,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 3600
+              }
+            }
+          },
+          {
+            "tag": "#802CYVRCV",
+            "name": "Xtores",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 498
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 6,
+              "damageDealt": 59522,
+              "healing": 12752,
+              "damageTaken": 52352,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 48834
+              }
+            }
+          },
+          {
+            "tag": "#P2CG98LJ2",
+            "name": "Tewllu",
+            "brawler": {
+              "id": 16000041,
+              "name": "LOU",
+              "power": 11,
+              "trophies": 1002
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 6,
+              "damageDealt": 23617,
+              "healing": 1820,
+              "damageTaken": 43820,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 13376
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
