@@ -620133,5 +620133,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261226T123215.000Z",
+    "event": {
+      "id": 15000026,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinhole Punt"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 168,
+      "trophyChange": 11,
+      "starPlayer": {
+        "tag": "#2L0U0PGRL",
+        "name": "JOEL | FREEED🐸",
+        "brawler": {
+          "id": 16000040,
+          "name": "AMBER",
+          "power": 11,
+          "trophies": 656
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2GGG8RJ0RV",
+            "name": "SRN|Yòichi?",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 1829
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 5,
+              "damageDealt": 41175,
+              "healing": 25922,
+              "damageTaken": 73914,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2QURGJY99",
+            "name": "seemmiill",
+            "brawler": {
+              "id": 16000063,
+              "name": "CHESTER",
+              "power": 9,
+              "trophies": 312
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 6,
+              "damageDealt": 39162,
+              "healing": 11203,
+              "damageTaken": 52243,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#PVCVLGRLR",
+            "name": "†𝕹𝖔𝖆𝖍🩸💉",
+            "brawler": {
+              "id": 16000098,
+              "name": "ZIGGY",
+              "power": 11,
+              "trophies": 478
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 7,
+              "damageDealt": 39860,
+              "healing": 5712,
+              "damageTaken": 51427,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#292YVRL22",
+            "name": "Xerad",
+            "brawler": {
+              "id": 16000001,
+              "name": "COLT",
+              "power": 9,
+              "trophies": 578
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 6,
+              "damageDealt": 51970,
+              "healing": 12555,
+              "damageTaken": 48053,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#228R229QYG",
+            "name": "bilinmeyen333",
+            "brawler": {
+              "id": 16000061,
+              "name": "GUS",
+              "power": 11,
+              "trophies": 1323
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 60986,
+              "healing": 20860,
+              "damageTaken": 34158,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000040,
+              "name": "AMBER",
+              "power": 11,
+              "trophies": 656
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 3,
+              "damageDealt": 64628,
+              "healing": 16942,
+              "damageTaken": 37986,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
