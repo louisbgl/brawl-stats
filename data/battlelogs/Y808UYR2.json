@@ -225944,5 +225944,162 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261226T170215.000Z",
+    "event": {
+      "id": 15000018,
+      "mode": "heist",
+      "modeId": 2,
+      "map": "Kaboom Canyon"
+    },
+    "battle": {
+      "mode": "heist",
+      "type": "soloRanked",
+      "result": "victory",
+      "duration": 83,
+      "starPlayer": {
+        "tag": "#Y808UYR2",
+        "name": "JOEL|MissANG3ll",
+        "brawler": {
+          "id": 16000043,
+          "name": "EDGAR",
+          "power": 11,
+          "trophies": 6
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#8CL02V9L8",
+            "name": "MKS;EGE",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 7
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 24953,
+              "healing": 8430,
+              "damageTaken": 36430,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 26719
+              }
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 6
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 30203,
+              "healing": 12366,
+              "damageTaken": 41966,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 51921
+              }
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 6
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 0,
+              "damageDealt": 37687,
+              "healing": 11930,
+              "damageTaken": 11930,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 1360
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#20CPJPYQJ",
+            "name": "ВАФЛО",
+            "brawler": {
+              "id": 16000092,
+              "name": "FINX",
+              "power": 11,
+              "trophies": 4
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 35782,
+              "healing": 12987,
+              "damageTaken": 35715,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 9438
+              }
+            }
+          },
+          {
+            "tag": "#9PY8VCY8",
+            "name": "messi",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 7
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 22989,
+              "healing": 11860,
+              "damageTaken": 15560,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 18800
+              }
+            }
+          },
+          {
+            "tag": "#28LGG28UQR",
+            "name": "the best",
+            "brawler": {
+              "id": 16000000,
+              "name": "SHELLY",
+              "power": 11,
+              "trophies": 7
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 31555,
+              "healing": 19620,
+              "damageTaken": 41568,
+              "modeStat": {
+                "type": "safeDamage",
+                "value": 2040
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
