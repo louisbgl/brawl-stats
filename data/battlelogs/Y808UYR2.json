@@ -227131,5 +227131,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261229T215814.000Z",
+    "event": {
+      "id": 15000997,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Mirage Arena"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 140,
+      "trophyChange": 15,
+      "starPlayer": {
+        "tag": "#PPPJVUY08",
+        "name": "s3dluS Michi",
+        "brawler": {
+          "id": 16000098,
+          "name": "ZIGGY",
+          "power": 11,
+          "trophies": 48
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#PPPJVUY08",
+            "name": "s3dluS Michi",
+            "brawler": {
+              "id": 16000098,
+              "name": "ZIGGY",
+              "power": 11,
+              "trophies": 48
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 0,
+              "damageDealt": 132936,
+              "healing": 5499,
+              "damageTaken": 12106
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000052,
+              "name": "MEG",
+              "power": 11,
+              "trophies": 97
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 0,
+              "damageDealt": 115830,
+              "healing": 30038,
+              "damageTaken": 33081
+            }
+          },
+          {
+            "tag": "#2Y89QRGUCL",
+            "name": "🇷🇸sulimun🇷🇸",
+            "brawler": {
+              "id": 16000054,
+              "name": "FANG",
+              "power": 1,
+              "trophies": 0
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 3,
+              "damageDealt": 80478,
+              "healing": 7791,
+              "damageTaken": 29891
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YUUL2Q89Y",
+            "name": "🇹🇷TÜRKÌYE🇹🇷",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 6,
+              "trophies": 63
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 5,
+              "damageDealt": 88177,
+              "healing": 4940,
+              "damageTaken": 40684
+            }
+          },
+          {
+            "tag": "#2QVU9QYY2C",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 7,
+              "trophies": 38
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 8,
+              "damageDealt": 63770,
+              "healing": 0,
+              "damageTaken": 54620
+            }
+          },
+          {
+            "tag": "#2CLRCG99Y9",
+            "name": "@talebrawl",
+            "brawler": {
+              "id": 16000058,
+              "name": "BONNIE",
+              "power": 6,
+              "trophies": 58
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 80384,
+              "healing": 1144,
+              "damageTaken": 55194
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
