@@ -966752,5 +966752,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261230T125722.000Z",
+    "event": {
+      "id": 15000118,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinball Dreams"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 74,
+      "trophyChange": 14,
+      "starPlayer": {
+        "tag": "#Q88LQCJYY",
+        "name": "SkL𝐵𝑢𝒛𝑖𝑋🥀",
+        "brawler": {
+          "id": 16000086,
+          "name": "SHADE",
+          "power": 11,
+          "trophies": 907
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#YL2J9YJJR",
+            "name": "riccardomilos😏",
+            "brawler": {
+              "id": 16000085,
+              "name": "KENJI",
+              "power": 11,
+              "trophies": 1632
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 23506,
+              "healing": 11892,
+              "damageTaken": 51892,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2ULU8UP9L",
+            "name": "road to 100k 🏆",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 713
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 21292,
+              "healing": 6734,
+              "damageTaken": 26334,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#2QU9JC09JQ",
+            "name": "InfernoBlitz⚡",
+            "brawler": {
+              "id": 16000064,
+              "name": "GRAY",
+              "power": 11,
+              "trophies": 288
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 13866,
+              "healing": 0,
+              "damageTaken": 28248,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#PP00RV2QL",
+            "name": "zoxdsz",
+            "brawler": {
+              "id": 16000105,
+              "name": "STARR NOVA",
+              "power": 10,
+              "trophies": 246
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 3,
+              "damageDealt": 19321,
+              "healing": 2812,
+              "damageTaken": 28806,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#Q88LQCJYY",
+            "name": "SkL𝐵𝑢𝒛𝑖𝑋🥀",
+            "brawler": {
+              "id": 16000086,
+              "name": "SHADE",
+              "power": 11,
+              "trophies": 907
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 42563,
+              "healing": 6420,
+              "damageTaken": 21839,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 11,
+              "trophies": 1139
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 44590,
+              "healing": 1003,
+              "damageTaken": 8019,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
