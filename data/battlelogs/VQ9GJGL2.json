@@ -257957,5 +257957,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261230T200806.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 180,
+      "trophyChange": 18,
+      "starPlayer": {
+        "tag": "#2UVGVLQ9G8",
+        "name": "Suecos",
+        "brawler": {
+          "id": 16000043,
+          "name": "EDGAR",
+          "power": 11,
+          "trophies": 1528
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#PL9QCCUQL",
+            "name": "Ranalous",
+            "brawler": {
+              "id": 16000094,
+              "name": "KAZE",
+              "power": 11,
+              "trophies": 368
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 10,
+              "damageDealt": 126028,
+              "healing": 11589,
+              "damageTaken": 111623
+            }
+          },
+          {
+            "tag": "#2QJ8RRGQ29",
+            "name": "pau",
+            "brawler": {
+              "id": 16000030,
+              "name": "EMZ",
+              "power": 11,
+              "trophies": 2048
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 8,
+              "damageDealt": 190285,
+              "healing": 0,
+              "damageTaken": 73600
+            }
+          },
+          {
+            "tag": "#P8YLCUPPP",
+            "name": "Goblinfou",
+            "brawler": {
+              "id": 16000102,
+              "name": "SIRIUS",
+              "power": 11,
+              "trophies": 392
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 4,
+              "damageDealt": 124247,
+              "healing": 0,
+              "damageTaken": 33682
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 744
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 1,
+              "damageDealt": 332557,
+              "healing": 58086,
+              "damageTaken": 73731
+            }
+          },
+          {
+            "tag": "#2UVGVLQ9G8",
+            "name": "Suecos",
+            "brawler": {
+              "id": 16000043,
+              "name": "EDGAR",
+              "power": 11,
+              "trophies": 1528
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 2,
+              "damageDealt": 308544,
+              "healing": 98388,
+              "damageTaken": 124822
+            }
+          },
+          {
+            "tag": "#LP898RVG",
+            "name": "yolbe",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 11,
+              "trophies": 436
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 145209,
+              "healing": 11970,
+              "damageTaken": 29236
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
