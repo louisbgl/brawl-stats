@@ -967068,5 +967068,163 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261230T160053.000Z",
+    "event": {
+      "id": 15000118,
+      "mode": "brawlBall",
+      "modeId": 5,
+      "map": "Pinball Dreams"
+    },
+    "battle": {
+      "mode": "brawlBall",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 104,
+      "trophyChange": 16,
+      "starPlayer": {
+        "tag": "#2L0U0PGRL",
+        "name": "JOEL | FREEED🐸",
+        "brawler": {
+          "id": 16000100,
+          "name": "GIGI",
+          "power": 11,
+          "trophies": 559
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2L0U0PGRL",
+            "name": "JOEL | FREEED🐸",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 559
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 2,
+              "damageDealt": 54373,
+              "healing": 26804,
+              "damageTaken": 52396,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          },
+          {
+            "tag": "#YR8L09PRC",
+            "name": "JOEL | Mommy",
+            "brawler": {
+              "id": 16000027,
+              "name": "8-BIT",
+              "power": 11,
+              "trophies": 638
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 2,
+              "damageDealt": 41326,
+              "healing": 10816,
+              "damageTaken": 33114,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#LLJGJQVY",
+            "name": "JOEL | Escorte",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 11,
+              "trophies": 1168
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 24699,
+              "healing": 1768,
+              "damageTaken": 29732,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#CP09QRQV",
+            "name": "ryn_67k",
+            "brawler": {
+              "id": 16000045,
+              "name": "STU",
+              "power": 11,
+              "trophies": 211
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 31896,
+              "healing": 2590,
+              "damageTaken": 37590,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#908JUJ8Q9",
+            "name": "SLslayders_-_#",
+            "brawler": {
+              "id": 16000002,
+              "name": "BULL",
+              "power": 11,
+              "trophies": 1095
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 2,
+              "damageDealt": 38398,
+              "healing": 31665,
+              "damageTaken": 51665,
+              "modeStat": {
+                "type": "goals",
+                "value": 0
+              }
+            }
+          },
+          {
+            "tag": "#PQ2CVV9PQ",
+            "name": "🉐️Marz0x🉐️",
+            "brawler": {
+              "id": 16000111,
+              "name": "THUNDER FROGS",
+              "power": 11,
+              "trophies": 10
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 44948,
+              "healing": 13812,
+              "damageTaken": 31143,
+              "modeStat": {
+                "type": "goals",
+                "value": 1
+              }
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
