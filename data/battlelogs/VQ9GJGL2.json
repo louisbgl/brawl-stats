@@ -258091,5 +258091,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261230T203231.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 306,
+      "trophyChange": 19,
+      "starPlayer": {
+        "tag": "#2UYR2G09CV",
+        "name": "генерал",
+        "brawler": {
+          "id": 16000022,
+          "name": "TICK",
+          "power": 11,
+          "trophies": 290
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 762
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 6,
+              "damageDealt": 378128,
+              "healing": 93537,
+              "damageTaken": 162687
+            }
+          },
+          {
+            "tag": "#2UYR2G09CV",
+            "name": "генерал",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 290
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 6,
+              "damageDealt": 363502,
+              "healing": 21368,
+              "damageTaken": 95668
+            }
+          },
+          {
+            "tag": "#2CPLV0GC0Y",
+            "name": "🤫dead pool 🤫",
+            "brawler": {
+              "id": 16000099,
+              "name": "PIERCE",
+              "power": 11,
+              "trophies": 470
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 5,
+              "damageDealt": 441243,
+              "healing": 36054,
+              "damageTaken": 96554
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2U0VYVPVVU",
+            "name": "D2RK",
+            "brawler": {
+              "id": 16000006,
+              "name": "BARLEY",
+              "power": 11,
+              "trophies": 1135
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 6,
+              "damageDealt": 450385,
+              "healing": 108736,
+              "damageTaken": 163148
+            }
+          },
+          {
+            "tag": "#PG9Y0Q",
+            "name": "qwerty",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 11,
+              "trophies": 416
+            },
+            "stats": {
+              "kills": 11,
+              "deaths": 6,
+              "damageDealt": 351296,
+              "healing": 29664,
+              "damageTaken": 115348
+            }
+          },
+          {
+            "tag": "#99YQJ220P",
+            "name": "NANO KİLLER",
+            "brawler": {
+              "id": 16000083,
+              "name": "CLANCY",
+              "power": 7,
+              "trophies": 259
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 11,
+              "damageDealt": 110645,
+              "healing": 11827,
+              "damageTaken": 102411
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
