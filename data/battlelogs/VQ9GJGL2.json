@@ -257823,5 +257823,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261230T154244.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 286,
+      "trophyChange": 17,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000100,
+          "name": "GIGI",
+          "power": 11,
+          "trophies": 727
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#80UPUPQG2C",
+            "name": "Scarlet Novaaa!",
+            "brawler": {
+              "id": 16000024,
+              "name": "ROSA",
+              "power": 11,
+              "trophies": 1298
+            },
+            "stats": {
+              "kills": 8,
+              "deaths": 2,
+              "damageDealt": 494491,
+              "healing": 91788,
+              "damageTaken": 136004
+            }
+          },
+          {
+            "tag": "#2LP9JP2PGR",
+            "name": "DUARTE",
+            "brawler": {
+              "id": 16000023,
+              "name": "LEON",
+              "power": 11,
+              "trophies": 989
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 8,
+              "damageDealt": 374606,
+              "healing": 35814,
+              "damageTaken": 143064
+            }
+          },
+          {
+            "tag": "#P0CJUJ88Y",
+            "name": "leha",
+            "brawler": {
+              "id": 16000110,
+              "name": "VINCE",
+              "power": 11,
+              "trophies": 422
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 10,
+              "damageDealt": 88910,
+              "healing": 1635,
+              "damageTaken": 96270
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2YQ9GUUVG0",
+            "name": "Fatican8",
+            "brawler": {
+              "id": 16000020,
+              "name": "FRANK",
+              "power": 11,
+              "trophies": 1016
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 8,
+              "damageDealt": 186387,
+              "healing": 10097,
+              "damageTaken": 170138
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 727
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 2,
+              "damageDealt": 558039,
+              "healing": 95939,
+              "damageTaken": 125051
+            }
+          },
+          {
+            "tag": "#2YVV2LVCR",
+            "name": "🔥ᴰᴰ| Ʀⅈc𝕜𝘺🔥",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 651
+            },
+            "stats": {
+              "kills": 11,
+              "deaths": 5,
+              "damageDealt": 436131,
+              "healing": 32503,
+              "damageTaken": 124703
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
