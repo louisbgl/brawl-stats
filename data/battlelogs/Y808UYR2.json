@@ -229141,5 +229141,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261231T110345.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 314,
+      "trophyChange": -2,
+      "starPlayer": {
+        "tag": "#2220QYYUL2",
+        "name": "Sharky",
+        "brawler": {
+          "id": 16000112,
+          "name": "REY",
+          "power": 11,
+          "trophies": 906
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000050,
+              "name": "GRIFF",
+              "power": 11,
+              "trophies": 599
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 7,
+              "damageDealt": 354947,
+              "healing": 28888,
+              "damageTaken": 127924
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 901
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 5,
+              "damageDealt": 288825,
+              "healing": 73090,
+              "damageTaken": 132640
+            }
+          },
+          {
+            "tag": "#2YGY0R29",
+            "name": "[SK|NOAH]💀",
+            "brawler": {
+              "id": 16000107,
+              "name": "NORI",
+              "power": 9,
+              "trophies": 229
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 13,
+              "damageDealt": 281116,
+              "healing": 12256,
+              "damageTaken": 140506
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#P8YGQLP0L",
+            "name": "наташапро0073",
+            "brawler": {
+              "id": 16000084,
+              "name": "MOE",
+              "power": 11,
+              "trophies": 752
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 3,
+              "damageDealt": 310912,
+              "healing": 48561,
+              "damageTaken": 91711
+            }
+          },
+          {
+            "tag": "#2YYQG29UQQ",
+            "name": "111111111",
+            "brawler": {
+              "id": 16000026,
+              "name": "BIBI",
+              "power": 11,
+              "trophies": 455
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 5,
+              "damageDealt": 253184,
+              "healing": 34608,
+              "damageTaken": 123331
+            }
+          },
+          {
+            "tag": "#2220QYYUL2",
+            "name": "Sharky",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 906
+            },
+            "stats": {
+              "kills": 15,
+              "deaths": 1,
+              "damageDealt": 549771,
+              "healing": 60616,
+              "damageTaken": 74132
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
