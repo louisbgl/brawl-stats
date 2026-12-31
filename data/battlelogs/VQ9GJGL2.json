@@ -258225,5 +258225,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261231T000501.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "victory",
+      "duration": 326,
+      "trophyChange": 20,
+      "starPlayer": {
+        "tag": "#VQ9GJGL2",
+        "name": "JOEL | OrDos_",
+        "brawler": {
+          "id": 16000100,
+          "name": "GIGI",
+          "power": 11,
+          "trophies": 781
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#802QQYGGRC",
+            "name": "Андрей Смаев",
+            "brawler": {
+              "id": 16000025,
+              "name": "CARL",
+              "power": 11,
+              "trophies": 1005
+            },
+            "stats": {
+              "kills": 6,
+              "deaths": 5,
+              "damageDealt": 461875,
+              "healing": 23902,
+              "damageTaken": 99652
+            }
+          },
+          {
+            "tag": "#YU9P29QY8",
+            "name": "bag pula💥💥",
+            "brawler": {
+              "id": 16000032,
+              "name": "MAX",
+              "power": 11,
+              "trophies": 1166
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 12,
+              "damageDealt": 204185,
+              "healing": 15558,
+              "damageTaken": 135258
+            }
+          },
+          {
+            "tag": "#2GLYPP0Y",
+            "name": "Wichola🇮🇨🇪🇸",
+            "brawler": {
+              "id": 16000112,
+              "name": "REY",
+              "power": 11,
+              "trophies": 293
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 2,
+              "damageDealt": 409688,
+              "healing": 56221,
+              "damageTaken": 84521
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 781
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 503548,
+              "healing": 97081,
+              "damageTaken": 159847
+            }
+          },
+          {
+            "tag": "#P2G988U8Q",
+            "name": "HT|Berlink",
+            "brawler": {
+              "id": 16000022,
+              "name": "TICK",
+              "power": 11,
+              "trophies": 1000
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 4,
+              "damageDealt": 343153,
+              "healing": 10616,
+              "damageTaken": 50336
+            }
+          },
+          {
+            "tag": "#PQY2R0LYJ",
+            "name": "tuborosho",
+            "brawler": {
+              "id": 16000054,
+              "name": "FANG",
+              "power": 11,
+              "trophies": 295
+            },
+            "stats": {
+              "kills": 11,
+              "deaths": 2,
+              "damageDealt": 451610,
+              "healing": 90894,
+              "damageTaken": 130740
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
