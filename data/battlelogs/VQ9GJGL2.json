@@ -259431,5 +259431,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261231T113407.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 306,
+      "trophyChange": -5,
+      "starPlayer": {
+        "tag": "#2CR09L0C8C",
+        "name": "🎀𝔓𝔢𝔱𝔯𝔞🎀",
+        "brawler": {
+          "id": 16000040,
+          "name": "AMBER",
+          "power": 11,
+          "trophies": 1398
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#2CR09L0C8C",
+            "name": "🎀𝔓𝔢𝔱𝔯𝔞🎀",
+            "brawler": {
+              "id": 16000040,
+              "name": "AMBER",
+              "power": 11,
+              "trophies": 1398
+            },
+            "stats": {
+              "kills": 5,
+              "deaths": 1,
+              "damageDealt": 492212,
+              "healing": 49414,
+              "damageTaken": 58464
+            }
+          },
+          {
+            "tag": "#2UY89JJGRR",
+            "name": "shadw",
+            "brawler": {
+              "id": 16000024,
+              "name": "ROSA",
+              "power": 11,
+              "trophies": 489
+            },
+            "stats": {
+              "kills": 4,
+              "deaths": 4,
+              "damageDealt": 340535,
+              "healing": 83648,
+              "damageTaken": 148797
+            }
+          },
+          {
+            "tag": "#R8P0CQL2",
+            "name": "Brawler",
+            "brawler": {
+              "id": 16000063,
+              "name": "CHESTER",
+              "power": 11,
+              "trophies": 355
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 4,
+              "damageDealt": 254342,
+              "healing": 51997,
+              "damageTaken": 92897
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#P8YLCUPPP",
+            "name": "Goblinfou",
+            "brawler": {
+              "id": 16000102,
+              "name": "SIRIUS",
+              "power": 11,
+              "trophies": 605
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 434472,
+              "healing": 37123,
+              "damageTaken": 75973
+            }
+          },
+          {
+            "tag": "#L0VRV02QP",
+            "name": "qk puppet",
+            "brawler": {
+              "id": 16000046,
+              "name": "BELLE",
+              "power": 8,
+              "trophies": 269
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 11,
+              "damageDealt": 194867,
+              "healing": 10007,
+              "damageTaken": 91737
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 896
+            },
+            "stats": {
+              "kills": 7,
+              "deaths": 5,
+              "damageDealt": 376312,
+              "healing": 70768,
+              "damageTaken": 135918
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
