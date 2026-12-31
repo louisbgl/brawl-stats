@@ -258359,5 +258359,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20261231T095749.000Z",
+    "event": {
+      "id": 15001324,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Brawler's Rift"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 377,
+      "trophyChange": -5,
+      "starPlayer": {
+        "tag": "#9CJ8GRPU",
+        "name": "broc",
+        "brawler": {
+          "id": 16000113,
+          "name": "RUBY",
+          "power": 11,
+          "trophies": 885
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#9CJ8GRPU",
+            "name": "broc",
+            "brawler": {
+              "id": 16000113,
+              "name": "RUBY",
+              "power": 11,
+              "trophies": 885
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 3,
+              "damageDealt": 716316,
+              "healing": 50704,
+              "damageTaken": 99867
+            }
+          },
+          {
+            "tag": "#LJJ8RCYGV",
+            "name": "Davo",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 9,
+              "trophies": 415
+            },
+            "stats": {
+              "kills": 10,
+              "deaths": 7,
+              "damageDealt": 455320,
+              "healing": 82622,
+              "damageTaken": 163264
+            }
+          },
+          {
+            "tag": "#8LCJ0V09Q",
+            "name": "chesterqrs",
+            "brawler": {
+              "id": 16000098,
+              "name": "ZIGGY",
+              "power": 11,
+              "trophies": 494
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 6,
+              "damageDealt": 481412,
+              "healing": 54856,
+              "damageTaken": 112606
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#2Y2V9UUU2U",
+            "name": "🇧🇷B R A Z I L",
+            "brawler": {
+              "id": 16000048,
+              "name": "GROM",
+              "power": 11,
+              "trophies": 251
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 4,
+              "damageDealt": 556804,
+              "healing": 38464,
+              "damageTaken": 100414
+            }
+          },
+          {
+            "tag": "#2CYYPG2G",
+            "name": "BRATAN",
+            "brawler": {
+              "id": 16000011,
+              "name": "MORTIS",
+              "power": 11,
+              "trophies": 359
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 11,
+              "damageDealt": 240938,
+              "healing": 74955,
+              "damageTaken": 204455
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000100,
+              "name": "GIGI",
+              "power": 11,
+              "trophies": 801
+            },
+            "stats": {
+              "kills": 11,
+              "deaths": 5,
+              "damageDealt": 623266,
+              "healing": 134720,
+              "damageTaken": 205820
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
