@@ -232555,5 +232555,139 @@
         ]
       ]
     }
+  },
+  {
+    "battleTime": "20270101T133044.000Z",
+    "event": {
+      "id": 15001241,
+      "mode": "brawlArena",
+      "modeId": 48,
+      "map": "Crimson Divide"
+    },
+    "battle": {
+      "mode": "siege",
+      "type": "ranked",
+      "result": "defeat",
+      "duration": 216,
+      "trophyChange": -12,
+      "starPlayer": {
+        "tag": "#P8PVPVJG9",
+        "name": "sltq|синус",
+        "brawler": {
+          "id": 16000019,
+          "name": "PENNY",
+          "power": 11,
+          "trophies": 1319
+        }
+      },
+      "teams": [
+        [
+          {
+            "tag": "#9R8J2PVG9",
+            "name": "乂 █▬█ █ ▀█▀™乂",
+            "brawler": {
+              "id": 16000003,
+              "name": "BROCK",
+              "power": 11,
+              "trophies": 1251
+            },
+            "stats": {
+              "kills": 1,
+              "deaths": 0,
+              "damageDealt": 242377,
+              "healing": 35945,
+              "damageTaken": 39984
+            }
+          },
+          {
+            "tag": "#2QQVVVG92Q",
+            "name": "PAYİTAHT🇹🇷",
+            "brawler": {
+              "id": 16000065,
+              "name": "MANDY",
+              "power": 11,
+              "trophies": 1142
+            },
+            "stats": {
+              "kills": 3,
+              "deaths": 3,
+              "damageDealt": 128506,
+              "healing": 13734,
+              "damageTaken": 46423
+            }
+          },
+          {
+            "tag": "#P8PVPVJG9",
+            "name": "sltq|синус",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 1319
+            },
+            "stats": {
+              "kills": 9,
+              "deaths": 1,
+              "damageDealt": 312812,
+              "healing": 26789,
+              "damageTaken": 38339
+            }
+          }
+        ],
+        [
+          {
+            "tag": "#9U2QP9RG2",
+            "name": "Juju",
+            "brawler": {
+              "id": 16000004,
+              "name": "RICO",
+              "power": 11,
+              "trophies": 1136
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 5,
+              "damageDealt": 261478,
+              "healing": 16517,
+              "damageTaken": 53660
+            }
+          },
+          {
+            "tag": "#VQ9GJGL2",
+            "name": "JOEL | OrDos_",
+            "brawler": {
+              "id": 16000019,
+              "name": "PENNY",
+              "power": 11,
+              "trophies": 1557
+            },
+            "stats": {
+              "kills": 2,
+              "deaths": 3,
+              "damageDealt": 329765,
+              "healing": 20959,
+              "damageTaken": 58661
+            }
+          },
+          {
+            "tag": "#Y808UYR2",
+            "name": "JOEL|MissANG3ll",
+            "brawler": {
+              "id": 16000007,
+              "name": "JESSIE",
+              "power": 11,
+              "trophies": 1917
+            },
+            "stats": {
+              "kills": 0,
+              "deaths": 5,
+              "damageDealt": 194116,
+              "healing": 21892,
+              "damageTaken": 58892
+            }
+          }
+        ]
+      ]
+    }
   }
 ]
